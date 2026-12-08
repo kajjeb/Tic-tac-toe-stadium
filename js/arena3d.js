@@ -258,6 +258,9 @@ export function buildArena(canvas) {
     const want = c[name] || (name === "victory" && c.running) || c.walking || Object.values(c)[0];
     if (!want) return;
     for (const a of Object.values(c)) if (a !== want) a.fadeOut(0.2);
+    // A fall ("defeat") plays once and stays down; the others loop.
+    want.setLoop(name === "defeat" ? THREE.LoopOnce : THREE.LoopRepeat, Infinity);
+    want.clampWhenFinished = name === "defeat";
     want.reset().fadeIn(0.2).play();
     want.timeScale = c[name] ? speed : name === "idle" || name === "defeat" ? 0 : speed;
   }
@@ -320,10 +323,13 @@ export function buildArena(canvas) {
     fighters.forEach((g, s) => {
       const a = anim[s];
       a.jump = Math.max(0, a.jump - dt * 2.2);
-      const hop = Math.sin(a.jump * Math.PI) * 1.4 + (a.cheer > 0 ? Math.abs(Math.sin(t * 7)) * 1.2 : 0);
+      // With real Victory / Defeat clips the model does the acting, so the
+      // simple bounce and lean only run for the shape fighters.
+      const acted = !!clips[s].victory;
+      const hop = Math.sin(a.jump * Math.PI) * 1.4 + (a.cheer > 0 && !acted ? Math.abs(Math.sin(t * 7)) * 1.2 : 0);
       a.cheer = Math.max(0, a.cheer - dt);
       g.position.z = hop + Math.sin(t * 2 + s) * 0.05;
-      g.rotation.x = a.slump > 0 ? -0.25 : 0; a.slump = Math.max(0, a.slump - dt);
+      g.rotation.x = a.slump > 0 && !acted ? -0.25 : 0; a.slump = Math.max(0, a.slump - dt);
       g.userData.staff.rotation.y = a.cheer > 0 ? Math.sin(t * 10) * 0.6 : 0.2;
       if (mixers[s]) mixers[s].update(dt);
       if (a.until && t > a.until) { a.until = 0; pose(s, "idle"); }   // back to idle after a clip
@@ -386,7 +392,7 @@ export function buildArena(canvas) {
     },
     win(cells, team) {
       excite = 1; winCells = cells; anim[team].cheer = 2.4; anim[1 - team].slump = 2.4;
-      pose(team, "victory", 1.6); pose(1 - team, "defeat"); anim[team].until = anim[1 - team].until = clock.elapsedTime + 2.4;
+      pose(team, "victory"); pose(1 - team, "defeat"); anim[team].until = anim[1 - team].until = clock.elapsedTime + 2.4;
       if (Math.random() < 0.4) { wave = 0; waveLeft = 1; }
       if (cells) {
         const a = V(...cellXY(cells[0]), BH + 1.4), b = V(...cellXY(cells[2]), BH + 1.4);
@@ -397,7 +403,7 @@ export function buildArena(canvas) {
     },
     draw() { excite = 0.45; },
     score() {},
-    end(team) { excite = 1; if (team !== null) { wave = 0; waveLeft = 3; anim[team].cheer = 8; confetti(team); pose(team, "victory", 1.6); anim[team].until = clock.elapsedTime + 8; } },
+    end(team) { excite = 1; if (team !== null) { wave = 0; waveLeft = 3; anim[team].cheer = 8; confetti(team); pose(team, "victory"); anim[team].until = clock.elapsedTime + 8; } },
   };
 
   function nameSprite() {
