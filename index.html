@@ -20,8 +20,12 @@
     <div class="side right"><span class="score" id="scoreO">0</span><span class="name" id="nameO">...</span></div>
   </section>
 
-  <!-- Arena: stands, crowd and pitch are all drawn in js/stadium.js. -->
-  <canvas id="arena" width="960" height="600" aria-label="Stadium with the game board and a live crowd"></canvas>
+  <!-- Arena: the fighters, board, stands and crowd are 3D, drawn in js/arena3d.js. -->
+  <div class="arena">
+    <canvas id="arena" aria-label="Arena floor seen from behind the red fighter: the board, the blue fighter and a cheering sci-fi crowd"></canvas>
+    <p id="arenaNote" hidden>This browser can't draw 3D (WebGL), so only the scoreboard runs.</p>
+  </div>
+  <p class="hint">Move the mouse over the arena to look around the stands.</p>
 
   <p id="announcer" aria-live="polite">The crowd is finding its seats...</p>
 
@@ -44,6 +48,7 @@
 </footer>
 
 <script src="js/lines.js"></script>
+<script src="js/arena3d.bundle.js"></script>
 <script src="js/stadium.js"></script>
 </body>
 </html>
