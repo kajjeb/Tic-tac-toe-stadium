@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tic Tac Toe Stadium</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Tic Tac Toe Stadium</h1>
+  <p class="tag">Two ESP32 boards. Two evolving brains. One arena.</p>
+</header>
+
+<main>
+  <!-- The big screen above the pitch: names, score and tournament number. -->
+  <section id="scoreboard" aria-live="polite">
+    <div class="side left"><span class="name" id="nameX">...</span><span class="score" id="scoreX">0</span></div>
+    <div class="mid"><span id="tourney">Tournament ...</span><span id="gameNo">Game ...</span></div>
+    <div class="side right"><span class="score" id="scoreO">0</span><span class="name" id="nameO">...</span></div>
+  </section>
+
+  <!-- Arena: stands, crowd and pitch are all drawn in js/stadium.js. -->
+  <canvas id="arena" width="960" height="600" aria-label="Stadium with the game board and a live crowd"></canvas>
+
+  <p id="announcer" aria-live="polite">The crowd is finding its seats...</p>
+
+  <section id="fighters">
+    <h2>Fighters</h2>
+    <div id="cards"></div>
+  </section>
+
+  <section id="interviews">
+    <h2>Post-match interview</h2>
+    <blockquote id="interview">Waiting for the winner to reach the microphone.</blockquote>
+  </section>
+</main>
+
+<footer>
+  <p>Results come straight from the tournament gateway after every tournament.
+     Raw data: <a href="data/index.json">data/index.json</a>.
+     Engine: <a href="https://github.com/kajjeb/NeuroEvo">NeuroEvo</a> (MIT).</p>
+  <p id="sampleNote" hidden>Showing a sample tournament until the gateway sends real ones.</p>
+</footer>
+
+<script src="js/lines.js"></script>
+<script src="js/stadium.js"></script>
+</body>
+</html>
