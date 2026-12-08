@@ -28,7 +28,7 @@ python -m http.server 8000
 then open http://localhost:8000.
 
 ## Turn on GitHub Pages (once)
-Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`. The site appears at https://kajjeb.github.io/tic-tac-toe-stadium/.
+Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`. The site appears at https://kajjeb.github.io/Tic-tac-toe-stadium/.
 
 ## Security
 The gateway writes here with a fine-grained GitHub token limited to this repo and "Contents: read and write". The token is typed into the gateway over serial and saved in its flash (NVS). It is never committed to any repo. If a gateway is lost, delete the token on GitHub.
