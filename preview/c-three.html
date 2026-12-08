@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option C: retro isometric (three.js)</title>
+<link rel="stylesheet" href="shared/frame.css">
+<style>.arena canvas{image-rendering:pixelated}</style>
+</head>
+<body>
+<main>
+  <h1>Tic Tac Toe Stadium <small>Option C: retro isometric, chunky pixels</small></h1>
+  <section id="scoreboard" aria-live="polite">
+    <div class="side left"><span class="name" id="nameX">...</span><span class="score" id="scoreX">0</span></div>
+    <div class="mid"><span id="tourney">Tournament ...</span><span id="gameNo">Game ...</span></div>
+    <div class="side right"><span class="score" id="scoreO">0</span><span class="name" id="nameO">...</span></div>
+  </section>
+  <div class="arena"><canvas id="arena" aria-label="Stadium with the game board and a live crowd"></canvas></div>
+  <p id="announcer" aria-live="polite">The crowd is finding its seats...</p>
+  <p class="hint">Sample tournament. Same 3D scene as B, drawn at low resolution with flat colours and a fixed camera.</p>
+</main>
+<script src="shared/sample.js"></script>
+<script src="shared/lines.js"></script>
+<script src="shared/replay.js"></script>
+<script src="stadium3d.bundle.js"></script>
+<script>startReplay(window.SAMPLE, Stadium3D.buildStadium(document.getElementById("arena"), "retro"));</script>
+</body>
+</html>
