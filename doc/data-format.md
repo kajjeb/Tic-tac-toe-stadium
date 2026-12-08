@@ -1,0 +1,46 @@
+# Tournament file format (format 1)
+
+One file per tournament, written by the gateway once and never changed afterwards: `data/YYYY/MM/DD/HH.json` (UTC time of the tournament's start). Missing values are `null`, never 0, so a lost packet stays visible. When fields are added, `format` goes up; old files keep their number.
+
+## Top level
+| Field | Type | Meaning |
+|---|---|---|
+| `format` | number | Version of this format. Now 1. |
+| `sample` | true or absent | Only in hand-made test files. The page then says it shows a sample. |
+| `firmware` | text | Gateway firmware version (`FW_VERSION`, e.g. `1.7.0`). |
+| `tournament` | number | Tournament counter kept by the gateway. With `firmware`, lets a retried upload be spotted as a duplicate. |
+| `start`, `end` | text | UTC times, ISO 8601 (`2026-12-08T14:00:00Z`). `null` if the gateway had no clock yet. |
+| `kind` | text | `round-robin` now. Step 1h will add `pyramid`. |
+| `players` | list | Every node that took part (below). Any number of players. |
+| `games` | list | Every game in order (below). |
+| `standings` | list | One row per player, best first (below). |
+| `winner` | text or null | Id of the tournament winner; `null` for a tie at the top. |
+| `reports` | list | What each node said about itself after the tournament (below). Filled in step 1f. |
+| `story` | object | The gateway's own words: `{"en": "...", "fr": "..."}`; `null` until written. Facts above, story here, never mixed. |
+| `notes` | list of text | Things that explain gaps: restarts, lost WiFi, failed uploads. |
+
+## A player
+| Field | Meaning |
+|---|---|
+| `id` | Last 4 hex digits of the node's MAC address, e.g. `1b88`. Stays the same across reboots. |
+| `name` | Display name, e.g. `vegeta`. |
+| `fw` | Node firmware version. |
+| `generation` | Generations its network has evolved so far. |
+| `vary` | Percent chance it plays its second-best move (node setting). |
+
+## A game
+| Field | Meaning |
+|---|---|
+| `round` | Round number (always 1 in a round-robin; used by the pyramid later). |
+| `x`, `o` | Ids of the players with X (moves first) and O. |
+| `moves` | Cells played in order, 0 to 8, row by row from the top left. |
+| `winner` | Id of the game's winner, or `null` for a draw. |
+
+## A standings row
+`id`, `won`, `drawn`, `lost`, `missed` (games lost because the node did not answer).
+
+## A report
+`id`, `mood` (-100 to 100), `streak` (tournament wins in a row). More fields come with step 1f.
+
+## data/index.json
+`{"format": 1, "latest": "2026/12/08/14.json", "files": [...]}`. Written by the GitHub Action (step to come), so the gateway only ever adds one file.
