@@ -2,7 +2,7 @@
 
 The results site for Project 1 of [NeuroEvo](https://github.com/kajjeb/NeuroEvo): two ESP32-S3 player nodes, each running a small neural network that keeps evolving, play tic-tac-toe tournaments refereed by an ESP32-S3 gateway over ESP-NOW. After every tournament the gateway sends one JSON file here, and this site replays it in a stadium with a live crowd.
 
-The arena is 3D, seen from the sand behind the red fighter: the board, the blue rival, and steep stands full of chibi fans (original sci-fi types: space knights, desert nomads, spiky-haired brawlers, caped heroes, robots, aliens, manga pilots). All art is built in code from simple shapes with [three.js](https://threejs.org) (MIT). There are no image files and nothing taken from other games or films.
+The arena is 3D, seen from the sand behind the red fighter: the board, the blue rival, and steep stands full of chibi fans (original sci-fi types: space knights, desert nomads, spiky-haired brawlers, caped heroes, robots, aliens, manga pilots). The fighters and fans are original characters Karl made with [Meshy AI](https://www.meshy.ai) (Pro plan, so the models are his) from prompts written for this site; nothing is taken from other games or films. The stadium itself is built in code with [three.js](https://threejs.org) (MIT). If a model can't load, simple shapes drawn in code stand in.
 
 ## How it works
 1. The gateway finishes a tournament, joins the WiFi router and writes one file, `data/YYYY/MM/DD/HH.json`, through the GitHub Contents API.
@@ -18,6 +18,8 @@ There is no server and no database. The data format is in [doc/data-format.md](d
 | `js/stadium.js` | Loads the latest tournament, replays the games, fills the scoreboard, cards and interview. |
 | `js/arena3d.js` | The 3D arena: fighters, crowd, board, lights. Readable source. |
 | `js/arena3d.bundle.js` | `arena3d.js` plus the parts of three.js it uses, minified. This is what the page loads. Rebuild it after changing `arena3d.js` (below). |
+| `models/` | The characters as GLB files (binary glTF): `fighter_red`, `fighter_blue` (rigged, with Walking, Running, Idle, Victory, Defeat clips) and seven `crowd_*` fan types. 2 MB in all. |
+| `tools/merge-clips.mjs` | Adds Meshy animation exports to a fighter file. |
 | `package.json` | Pins three.js and esbuild (the bundler) for the rebuild. |
 | `js/lines.js` | Announcer and interview lines, written in advance; the results pick one. |
 | `data/` | Tournament files from the gateway, plus `index.json`. The first file is a sample (`"sample": true`). |
@@ -37,6 +39,13 @@ npm install
 npm run build
 ```
 and commit `js/arena3d.bundle.js` with your change.
+
+## Add or replace a character
+Meshy exports are huge (50 to 100 MB, millions of triangles, 4K textures). Shrink them with [glTF-Transform](https://gltf-transform.dev) (MIT) before adding them to `models/`:
+```
+npx @gltf-transform/cli optimize in.glb models/crowd_NAME.glb --compress meshopt --texture-compress webp --texture-size 256 --simplify-ratio 0.0007 --simplify-error 0.03
+```
+For a fighter use `--texture-size 1024` and no simplify options. Then bump `?v=` in `index.html`.
 
 ## Turn on GitHub Pages (once)
 Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`. The site appears at https://kajjeb.github.io/Tic-tac-toe-stadium/.
