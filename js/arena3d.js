@@ -199,6 +199,13 @@ export function buildArena(canvas) {
   const CROWD_MODELS = ["space_knight", "desert_nomad", "spiky_brawler", "caped_hero", "robot_fan", "alien_fan", "manga_pilot"];
   const FIG_H = 2.0;   // height of a crowd figure before SCALE, same as the simple chibis
 
+  // The shapes stay hidden while the models load (no flash of the old look),
+  // and come back only for what fails to load. Flags wait for the crowd.
+  const shapeGroups = groups.slice();
+  for (const gr of shapeGroups) gr.mesh.visible = false;
+  const fighterShapes = (g, on) => { for (const c of g.children) if (c !== g.userData.label) c.visible = on; };
+  fighters.forEach((g) => fighterShapes(g, false));
+
   Promise.all(CROWD_MODELS.map((n) => loadModel("crowd_" + n))).then((models) => {
     const kinds = [];
     for (const gltf of models) {
@@ -221,10 +228,10 @@ export function buildArena(canvas) {
       geo.translate(-(b.min.x + b.max.x) / 2, -(b.min.y + b.max.y) / 2, -b.min.z).scale(k, k, k);
       kinds.push({ geo, mat: mesh.material });
     }
-    if (!kinds.length) return;
+    for (const gr of shapeGroups) gr.mesh.visible = gr.slot === "P" || gr.slot === "T";   // flags
+    if (!kinds.length) { for (const gr of shapeGroups) gr.mesh.visible = true; return; }   // no models: shapes
     // Only fans the camera can see get a model; the stand behind the camera stays empty.
     const seen = fans.filter((f) => f.y > -12);
-    for (const gr of groups) if (gr.slot !== "P" && gr.slot !== "T") gr.mesh.visible = false;   // keep only the flags
     kinds.forEach((kd, n) => {
       const owners = seen.filter((f, i) => i % kinds.length === n);
       const m = new THREE.InstancedMesh(kd.geo, kd.mat, owners.length);
@@ -236,7 +243,7 @@ export function buildArena(canvas) {
   // Walking is used for a move, and Idle / Victory / Defeat when they exist.
   const mixers = [null, null], clips = [{}, {}], FIGHTER_TURN = [Math.PI, Math.PI];
   ["fighter_red", "fighter_blue"].forEach((name, s) => loadModel(name).then((gltf) => {
-    if (!gltf) return;
+    if (!gltf) { fighterShapes(fighters[s], true); return; }
     const g = fighters[s], model = gltf.scene;
     const box = new THREE.Box3().setFromObject(model), k = (FIG_H * 1.15) / (box.max.y - box.min.y);
     model.scale.setScalar(k); model.position.y = -box.min.y * k;
@@ -246,7 +253,6 @@ export function buildArena(canvas) {
     turn.rotation.z = FIGHTER_TURN[s];
     const up = new THREE.Group(); up.rotation.x = Math.PI / 2;       // y-up model in this z-up world
     up.add(model); turn.add(up);
-    for (const c of g.children) if (c !== g.userData.label) c.visible = false;
     g.add(turn);
     const mixer = new THREE.AnimationMixer(model); mixers[s] = mixer;
     for (const clip of gltf.animations) clips[s][clip.name.toLowerCase()] = mixer.clipAction(clip);
