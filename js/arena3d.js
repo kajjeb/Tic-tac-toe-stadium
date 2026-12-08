@@ -8,6 +8,8 @@
 // Build: "npm run build" bundles this file and the parts of three.js it uses
 // into js/arena3d.bundle.js, which the page loads (see README).
 import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 
 export function buildArena(canvas) {
   const TEAM = ["#ff5a4f", "#3fa8ff"]; // first player red, second blue (same as style.css)
@@ -145,7 +147,7 @@ export function buildArena(canvas) {
     const m = new THREE.InstancedMesh(p.geo, p.slot === "G" ? glowM("#ffffff") : std("#ffffff"), owners.length);
     owners.forEach((f, i) => m.setColorAt(i, new THREE.Color(p.slot === "T" ? TEAM[f.side] : p.slot === "P" ? "#ddd" : f.col[p.slot])));
     m.castShadow = p.slot === "A"; root.add(m);
-    groups.push({ mesh: m, owners, local: localOf(p), isFlag: p.slot === "T" });
+    groups.push({ mesh: m, owners, local: localOf(p), isFlag: p.slot === "T", slot: p.slot });
   };
   for (const type of Object.values(TYPES)) {
     const owners = fans.filter((f) => f.type === type);
@@ -183,6 +185,82 @@ export function buildArena(canvas) {
   fighters[0].position.set(-4.5, -10.5, 0); fighters[0].rotation.z = 0;           // faces +y, towards the board
   fighters[1].position.set(3.5, 10.5, 0); fighters[1].rotation.z = Math.PI;
   const anim = [{ jump: 0, cheer: 0, slump: 0 }, { jump: 0, cheer: 0, slump: 0 }];
+
+
+  // ---- Sculpted characters (models/*.glb, made with Meshy AI) ---------------
+  // The simple shapes above show at once; these models replace them when they
+  // have loaded. If a file is missing the simple shapes stay, so the page
+  // never breaks. GLB = binary glTF, the standard 3D model file for the web.
+  // The files are compressed with meshopt, so the loader needs its decoder.
+  const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder);
+  const loadModel = (name) => new Promise((ok) => loader.load(`models/${name}.glb`, ok, undefined, () => ok(null)));
+  // glTF is y-up and faces +z; this stadium is z-up and figures face +y.
+  const YUP_TO_ZUP = new THREE.Matrix4().makeRotationZ(Math.PI).multiply(new THREE.Matrix4().makeRotationX(Math.PI / 2));
+  const CROWD_MODELS = ["space_knight", "desert_nomad", "spiky_brawler", "caped_hero", "robot_fan", "alien_fan", "manga_pilot"];
+  const FIG_H = 2.0;   // height of a crowd figure before SCALE, same as the simple chibis
+
+  Promise.all(CROWD_MODELS.map((n) => loadModel("crowd_" + n))).then((models) => {
+    const kinds = [];
+    for (const gltf of models) {
+      if (!gltf) continue;
+      let mesh = null; gltf.scene.updateMatrixWorld(true);
+      gltf.scene.traverse((o) => { if (o.isMesh && !mesh) mesh = o; });
+      if (!mesh) continue;
+      // Bake the model's own placement, turn it z-up, stand it on z = 0 at FIG_H tall.
+      // The compressed files store positions as small integers; turn them back
+      // into plain floats first, or moving the points would clip them.
+      const geo = new THREE.BufferGeometry();
+      for (const [key, a] of Object.entries(mesh.geometry.attributes)) {
+        const f = new Float32Array(a.count * a.itemSize);
+        for (let i = 0; i < a.count; i++) for (let c = 0; c < a.itemSize; c++) f[i * a.itemSize + c] = a.getComponent(i, c);
+        geo.setAttribute(key, new THREE.BufferAttribute(f, a.itemSize));
+      }
+      geo.setIndex(mesh.geometry.index);
+      geo.applyMatrix4(mesh.matrixWorld).applyMatrix4(YUP_TO_ZUP);
+      geo.computeBoundingBox(); const b = geo.boundingBox, k = FIG_H / (b.max.z - b.min.z);
+      geo.translate(-(b.min.x + b.max.x) / 2, -(b.min.y + b.max.y) / 2, -b.min.z).scale(k, k, k);
+      kinds.push({ geo, mat: mesh.material });
+    }
+    if (!kinds.length) return;
+    // Only fans the camera can see get a model; the stand behind the camera stays empty.
+    const seen = fans.filter((f) => f.y > -12);
+    for (const gr of groups) if (gr.slot !== "P" && gr.slot !== "T") gr.mesh.visible = false;   // keep only the flags
+    kinds.forEach((kd, n) => {
+      const owners = seen.filter((f, i) => i % kinds.length === n);
+      const m = new THREE.InstancedMesh(kd.geo, kd.mat, owners.length);
+      root.add(m); groups.push({ mesh: m, owners, local: new THREE.Matrix4(), isFlag: false });
+    });
+  });
+
+  // Fighters: rigged models with animation clips. Clips are picked by name;
+  // Walking is used for a move, and Idle / Victory / Defeat when they exist.
+  const mixers = [null, null], clips = [{}, {}], FIGHTER_TURN = [Math.PI, Math.PI];
+  ["fighter_red", "fighter_blue"].forEach((name, s) => loadModel(name).then((gltf) => {
+    if (!gltf) return;
+    const g = fighters[s], model = gltf.scene;
+    const box = new THREE.Box3().setFromObject(model), k = (FIG_H * 1.15) / (box.max.y - box.min.y);
+    model.scale.setScalar(k); model.position.y = -box.min.y * k;
+    model.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.frustumCulled = false; } });
+    const turn = new THREE.Group();
+    // glTF figures face +z; once stood up they face -y, so turn them round.
+    turn.rotation.z = FIGHTER_TURN[s];
+    const up = new THREE.Group(); up.rotation.x = Math.PI / 2;       // y-up model in this z-up world
+    up.add(model); turn.add(up);
+    for (const c of g.children) if (c !== g.userData.label) c.visible = false;
+    g.add(turn);
+    const mixer = new THREE.AnimationMixer(model); mixers[s] = mixer;
+    for (const clip of gltf.animations) clips[s][clip.name.toLowerCase()] = mixer.clipAction(clip);
+    pose(s, "idle");
+  }));
+  // Plays one clip on fighter s; with no clip of that name, Walking stands still.
+  function pose(s, name, speed = 1) {
+    const c = clips[s]; if (!mixers[s]) return;
+    const want = c[name] || (name === "victory" && c.running) || c.walking || Object.values(c)[0];
+    if (!want) return;
+    for (const a of Object.values(c)) if (a !== want) a.fadeOut(0.2);
+    want.reset().fadeIn(0.2).play();
+    want.timeScale = c[name] ? speed : name === "idle" || name === "defeat" ? 0 : speed;
+  }
 
   // ---- Board on the floor between them --------------------------------------
   const CELL = 3.6, BH = 0.5;
@@ -247,6 +325,8 @@ export function buildArena(canvas) {
       g.position.z = hop + Math.sin(t * 2 + s) * 0.05;
       g.rotation.x = a.slump > 0 ? -0.25 : 0; a.slump = Math.max(0, a.slump - dt);
       g.userData.staff.rotation.y = a.cheer > 0 ? Math.sin(t * 10) * 0.6 : 0.2;
+      if (mixers[s]) mixers[s].update(dt);
+      if (a.until && t > a.until) { a.until = 0; pose(s, "idle"); }   // back to idle after a clip
     });
     for (const p of pieces) {
       p.vz -= 40 * dt; p.z += p.vz * dt;
@@ -273,7 +353,7 @@ export function buildArena(canvas) {
     // Over-the-shoulder camera; it slowly looks around the stands (or follows the mouse).
     const look = lookX || Math.sin(t * 0.13) * 0.8;
     camera.position.copy(toWorld(-11 + look * 2, -21, 8.5));
-    camera.lookAt(toWorld(look * 24, 14, 5 + Math.sin(t * 0.21) * 1.2));
+    camera.lookAt(toWorld(look * 15, 14, 5 + Math.sin(t * 0.21) * 1.2));
     renderer.render(scene, camera);
     requestAnimationFrame(tick);
   }
@@ -301,10 +381,12 @@ export function buildArena(canvas) {
     reset() { for (const p of pieces) root.remove(p.obj); pieces.length = 0; beam.visible = false; winCells = null; },
     move(cell, mark, team) {
       const obj = makePiece(mark, team), [x, y] = cellXY(cell); obj.position.set(x, y, 0); root.add(obj);
-      pieces.push({ obj, z: 10, vz: 0, spin: (Math.random() - 0.5) * 0.6 }); anim[team].jump = 1; excite = Math.min(1, excite + 0.08);
+      pieces.push({ obj, z: 10, vz: 0, spin: (Math.random() - 0.5) * 0.6 }); anim[team].jump = 1;
+      pose(team, "walking"); anim[team].until = clock.elapsedTime + 0.7; excite = Math.min(1, excite + 0.08);
     },
     win(cells, team) {
       excite = 1; winCells = cells; anim[team].cheer = 2.4; anim[1 - team].slump = 2.4;
+      pose(team, "victory", 1.6); pose(1 - team, "defeat"); anim[team].until = anim[1 - team].until = clock.elapsedTime + 2.4;
       if (Math.random() < 0.4) { wave = 0; waveLeft = 1; }
       if (cells) {
         const a = V(...cellXY(cells[0]), BH + 1.4), b = V(...cellXY(cells[2]), BH + 1.4);
@@ -315,7 +397,7 @@ export function buildArena(canvas) {
     },
     draw() { excite = 0.45; },
     score() {},
-    end(team) { excite = 1; if (team !== null) { wave = 0; waveLeft = 3; anim[team].cheer = 8; confetti(team); } },
+    end(team) { excite = 1; if (team !== null) { wave = 0; waveLeft = 3; anim[team].cheer = 8; confetti(team); pose(team, "victory", 1.6); anim[team].until = clock.elapsedTime + 8; } },
   };
 
   function nameSprite() {
