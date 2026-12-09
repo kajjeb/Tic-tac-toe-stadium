@@ -1,7 +1,7 @@
 // Announcer and interview lines, written in advance (no AI service).
 // The results pick a line; {w} = winner, {l} = loser, {n} = game number.
 // Later the gateway sends its own story in the tournament file ("story"),
-// and the page shows that instead. French comes after English (Karl's plan).
+// and the page shows that instead. French comes after English (kajjeb's plan).
 const LINES = {
   start: [
     "Welcome to Tic Tac Toe Stadium! {x} takes X, {o} takes O. Game {n}!",

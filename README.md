@@ -2,7 +2,7 @@
 
 The results site for Project 1 of [NeuroEvo](https://github.com/kajjeb/NeuroEvo): two ESP32-S3 player nodes, each running a small neural network that keeps evolving, play tic-tac-toe tournaments refereed by an ESP32-S3 gateway over ESP-NOW. After every tournament the gateway sends one JSON file here, and this site replays it in a stadium with a live crowd.
 
-The arena is 3D, seen from the sand behind the red fighter: the board, the blue rival, and steep stands full of chibi fans (original sci-fi types: space knights, desert nomads, spiky-haired brawlers, caped heroes, robots, aliens, manga pilots). The fighters and fans are original characters Karl made with [Meshy AI](https://www.meshy.ai) (Pro plan, so the models are his) from prompts written for this site; nothing is taken from other games or films. The stadium itself is built in code with [three.js](https://threejs.org) (MIT). If a model can't load, simple shapes drawn in code stand in.
+The arena is 3D, seen from the sand behind the red fighter: the board, the blue rival, and steep stands full of chibi fans (original sci-fi types: space knights, desert nomads, spiky-haired brawlers, caped heroes, robots, aliens, manga pilots). The fighters and fans are original characters kajjeb made with [Meshy AI](https://www.meshy.ai) (Pro plan, so the models are his) from prompts written for this site; nothing is taken from other games or films. The stadium itself is built in code with [three.js](https://threejs.org) (MIT). If a model can't load, simple shapes drawn in code stand in.
 
 ## How it works
 1. The gateway finishes a tournament, joins the WiFi router and writes one file, `data/YYYY/MM/DD/HH.json`, through the GitHub Contents API.
