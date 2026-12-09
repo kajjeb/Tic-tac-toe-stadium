@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stadium 3D options</title>
+<meta name="claude:search" content="Three preview arenas for a tic-tac-toe results site: a night stadium with tiered stands, a cheering crowd, floodlights and a raised game board. Each option replays a sample tournament live. Option A is drawn on a plain canvas, B is full 3D, C is a retro low-resolution isometric look, D is a floor-level view with chibi fighters and a sci-fi crowd.">
+<link rel="stylesheet" href="shared/frame.css">
+<style>
+  .opts { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:1rem; margin-top:1rem; }
+  .opt { background:var(--panel); border-radius:12px; overflow:hidden; color:var(--text); text-decoration:none; display:flex; flex-direction:column; }
+  .opt img { width:100%; aspect-ratio:16/10; object-fit:cover; object-position:center 55%; display:block; }
+  .opt div { padding:.8rem 1rem 1rem; }
+  .opt h2 { margin:0 0 .3rem; color:var(--light); font-size:1.15rem; }
+  .opt p { margin:.25rem 0; color:var(--muted); font-size:.95rem; }
+  .opt:hover, .opt:focus-visible { outline:3px solid var(--light); }
+  .open { color:var(--light); font-weight:bold; margin-top:.4rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tic Tac Toe Stadium <small>Four ways to add height. Click one to watch it replay the sample tournament.</small></h1>
+  <div class="opts">
+    <a class="opt" href="a-canvas.html"><img src="img/a-canvas.png" alt="Option A preview">
+      <div><h2>A. Tiered bowl, plain canvas</h2>
+        <p>Nine rows of stands climbing away from the pitch, a big screen, floodlight towers and a board whose pieces have thickness and bounce in. The camera drifts a little.</p>
+        <p>No library, about 15 KB. Closest to today's site.</p><p class="open">Open A</p></div></a>
+    <a class="opt" href="b-three.html"><img src="img/b-three.png" alt="Option B preview">
+      <div><h2>B. Full 3D (three.js)</h2>
+        <p>A real 3D model: shadows, floodlights, pieces that drop and bounce, a glowing winning beam and confetti. You can drag to turn the camera and zoom.</p>
+        <p>three.js (MIT), about 150 KB once compressed.</p><p class="open">Open B</p></div></a>
+    <a class="opt" href="c-three.html"><img src="img/c-three.png" alt="Option C preview">
+      <div><h2>C. Retro isometric</h2>
+        <p>The same 3D scene, drawn at low resolution with flat colours, a fixed diagonal camera and chunky pixels: a 1990s console arena feel.</p>
+        <p>Same code and size as B.</p><p class="open">Open C</p></div></a>
+    <a class="opt" href="d-floor.html"><img src="img/d-floor.png" alt="Option D preview">
+      <div><h2>D. The warrior's view</h2>
+        <p>Down on the sand behind the red fighter, looking across the board at the rival and up at steep stands. Chibi fighters, and a chibi crowd of original sci-fi types: space knights, desert nomads, spiky-haired brawlers, caped heroes, robots, aliens and manga pilots, some waving team flags.</p>
+        <p>three.js (MIT), about 150 KB compressed. Move the mouse to look around.</p><p class="open">Open D</p></div></a>
+  </div>
+  <p class="hint">All art is drawn in code. The tournament is the sample file; the data format does not change.</p>
+</main>
+</body>
+</html>

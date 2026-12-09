@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option A: Tiered bowl (canvas)</title>
+<link rel="stylesheet" href="shared/frame.css">
+</head>
+<body>
+<main>
+  <h1>Tic Tac Toe Stadium <small>Option A: tiered bowl, plain canvas, no library</small></h1>
+  <section id="scoreboard" aria-live="polite">
+    <div class="side left"><span class="name" id="nameX">...</span><span class="score" id="scoreX">0</span></div>
+    <div class="mid"><span id="tourney">Tournament ...</span><span id="gameNo">Game ...</span></div>
+    <div class="side right"><span class="score" id="scoreO">0</span><span class="name" id="nameO">...</span></div>
+  </section>
+  <div class="arena"><canvas id="arena" aria-label="Stadium with the game board and a live crowd"></canvas></div>
+  <p id="announcer" aria-live="polite">The crowd is finding its seats...</p>
+  <p class="hint">Sample tournament. The camera drifts slowly to show the depth.</p>
+</main>
+<script src="shared/sample.js"></script>
+<script src="shared/lines.js"></script>
+<script src="shared/replay.js"></script>
+<script src="a-canvas.js"></script>
+</body>
+</html>
