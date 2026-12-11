@@ -54,7 +54,44 @@ async function replay(data) {
   else say(line("endDraw", {}));
   arena.end(data.winner ? team(data.winner) : null);
   showInterview(data, name);
+  showResults(data, name);
   await sleep(9000);
+}
+
+// Standings and the gateway's own words, shown while the champion cheers and kept on screen afterwards.
+function showResults(data, name) {
+  $("results").hidden = false;
+  const total = data.gameCount ?? data.games.length;
+  const when = data.start ? new Date(data.start).toLocaleString() : "time unknown";
+  $("resultsMeta").textContent = `Tournament ${data.tournament}, ${when}: ${total} games` +
+    (total > data.games.length ? ` (the replay shows the first ${data.games.length})` : "") + ".";
+  const body = $("standings").querySelector("tbody"); body.innerHTML = "";
+  const show = (v) => (v === null || v === undefined ? "–" : v);
+  for (const s of data.standings) {
+    const tr = document.createElement("tr");
+    for (const v of [name(s.id), show(s.won), show(s.drawn), show(s.lost), show(s.missed)]) {
+      const td = document.createElement("td"); td.textContent = v; tr.appendChild(td);   // text, never HTML
+    }
+    body.appendChild(tr);
+  }
+  $("story").textContent = (data.story && data.story.en) || "";
+}
+
+// The journal: one line per tournament, newest first (data/journal.json is built by the GitHub Action).
+async function showJournal() {
+  try {
+    const j = await (await fetch("data/journal.json", { cache: "no-store" })).json();
+    const list = $("journalList"); list.innerHTML = "";
+    for (const e of j.entries) {
+      const li = document.createElement("li");
+      const when = e.start ? new Date(e.start).toLocaleString() : "time unknown";
+      const score = e.standings.map((s) => `${s.name} ${s.won}`).join(" – ");
+      li.textContent = `${when}, tournament ${e.tournament}: ${score}, ${e.winner ? e.winner + " wins" : "level"}. ` +
+        ((e.story && e.story.en) || "");
+      list.appendChild(li);
+    }
+    if (!j.entries.length) list.innerHTML = "<li>No tournaments yet.</li>";
+  } catch (e) { /* no journal file yet: leave the placeholder */ }
 }
 
 function showInterview(data, name) {
@@ -91,11 +128,22 @@ async function main() {
   try { arena = Arena3D.buildArena($("arena")); }
   catch (e) { $("arenaNote").hidden = false; }
   try {
-    const index = await (await fetch("data/index.json", { cache: "no-store" })).json();
-    const data = await (await fetch("data/" + index.latest, { cache: "no-store" })).json();
-    $("sampleNote").hidden = !data.sample;
-    showCards(data);
-    for (;;) await replay(data);                    // replay the latest tournament forever
+    let shown = null;
+    for (;;) {
+      const index = await (await fetch("data/index.json", { cache: "no-store" })).json();
+      if (index.latest && index.latest !== shown) {
+        // A new tournament: replay it once, show the results, then wait for the next one.
+        const data = await (await fetch("data/" + index.latest, { cache: "no-store" })).json();
+        shown = index.latest;
+        $("sampleNote").hidden = !data.sample;
+        showCards(data);
+        showJournal();
+        await replay(data);
+        say("The fighters are back in training. The next tournament starts within the hour.");
+      } else {
+        await sleep(60000);                         // nothing new: look again in a minute
+      }
+    }
   } catch (e) {
     say("The scoreboard lost its signal (" + e.message + "). Open the site through a web server, not as a file.");
   }
