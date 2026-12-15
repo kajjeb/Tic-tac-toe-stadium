@@ -54,3 +54,13 @@ h2 { color: var(--light); text-transform: uppercase; letter-spacing: 0.05em; fon
 blockquote { background: var(--panel); margin: 0; padding: 1rem 1.2rem; border-radius: 10px; font-style: italic; }
 footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 1rem; }
 a { color: var(--light); }
+
+/* Results table and journal */
+#results, #journal { margin-top: 1.2rem; }
+#standings { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: 10px; overflow: hidden; }
+#standings th, #standings td { padding: 0.5rem 0.8rem; text-align: right; }
+#standings th:first-child, #standings td:first-child { text-align: left; text-transform: uppercase; font-weight: bold; }
+#standings th { color: var(--muted); font-weight: normal; }
+#story { font-style: italic; }
+#journalList { padding-left: 1.2rem; }
+#journalList li { margin: 0.4rem 0; }

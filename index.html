@@ -6,7 +6,7 @@
 <title>Tic Tac Toe Stadium</title>
 <!-- "?v=2": bump this number whenever css or js change, so browsers fetch the new files
      instead of mixing a cached old script with the new page. -->
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header>
@@ -36,15 +36,30 @@
     <div id="cards"></div>
   </section>
 
+  <!-- Filled by js/stadium.js from the latest tournament file once its replay is over. -->
+  <section id="results" hidden>
+    <h2>Results</h2>
+    <p id="resultsMeta"></p>
+    <table id="standings">
+      <thead><tr><th>Fighter</th><th>Won</th><th>Drawn</th><th>Lost</th><th>Missed</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p id="story"></p>
+  </section>
+
   <section id="interviews">
     <h2>Post-match interview</h2>
     <blockquote id="interview">Waiting for the winner to reach the microphone.</blockquote>
+  </section>
+  <section id="journal">
+    <h2>Journal</h2>
+    <ol id="journalList"><li>No tournaments yet.</li></ol>
   </section>
 </main>
 
 <footer>
   <p>Results come straight from the tournament gateway after every tournament.
-     Raw data: <a href="data/index.json">data/index.json</a>.
+     Raw data: <a href="data/index.json">data/index.json</a>, <a href="data/journal.json">data/journal.json</a>.
      Engine: <a href="https://github.com/kajjeb/NeuroEvo">NeuroEvo</a> (MIT).
      3D characters made with <a href="https://www.meshy.ai">Meshy AI</a>.</p>
   <p id="sampleNote" hidden>Showing a sample tournament until the gateway sends real ones.</p>
@@ -52,6 +67,6 @@
 
 <script src="js/lines.js?v=2"></script>
 <script src="js/arena3d.bundle.js?v=6"></script>
-<script src="js/stadium.js?v=6"></script>
+<script src="js/stadium.js?v=7"></script>
 </body>
 </html>

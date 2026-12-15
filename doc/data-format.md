@@ -12,7 +12,8 @@ One file per tournament, written by the gateway once and never changed afterward
 | `start`, `end` | text | UTC times, ISO 8601 (`2026-12-08T14:00:00Z`). `null` if the gateway had no clock yet. |
 | `kind` | text | `round-robin` now. Step 1h will add `pyramid`. |
 | `players` | list | Every node that took part (below). Any number of players. |
-| `games` | list | Every game in order (below). |
+| `gameCount` | number | Games played in all. Added by gateway 1.7.0; older files lack it (use the length of `games`). |
+| `games` | list | Games move by move, in order (below). The gateway keeps only the first 20 so a file stays about 3 KB; `standings` count every game. |
 | `standings` | list | One row per player, best first (below). |
 | `winner` | text or null | Id of the tournament winner; `null` for a tie at the top. |
 | `reports` | list | What each node said about itself after the tournament (below). Filled in step 1f. |
@@ -43,4 +44,7 @@ One file per tournament, written by the gateway once and never changed afterward
 `id`, `mood` (-100 to 100), `streak` (tournament wins in a row). More fields come with step 1f.
 
 ## data/index.json
-`{"format": 1, "latest": "2026/12/08/14.json", "files": [...]}`. Written by the GitHub Action (step to come), so the gateway only ever adds one file.
+`{"format": 1, "latest": "2026/12/08/14.json", "files": [...]}`. Written by the GitHub Action (`.github/workflows/index.yml`, `tools/build-index.mjs`), so the gateway only ever adds one file.
+
+## data/journal.json
+`{"format": 1, "entries": [...]}`: the last 50 tournaments, newest first, without the games: `file`, `tournament`, `start`, `end`, `winner` (name), `gameCount`, `standings` (names), `story`, `interview`. Written by the same Action; the page's Journal list reads it.
