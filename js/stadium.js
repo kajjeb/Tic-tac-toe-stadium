@@ -17,14 +17,15 @@ async function replay(data) {
   const team = (id) => (id === p[0].id ? 0 : 1);   // red = first player, blue = second
   const names = [p[0].name, p[1] ? p[1].name : "?"];
   $("nameX").textContent = names[0]; $("nameO").textContent = names[1];
-  $("tourney").textContent = `Tournament ${data.tournament}`;
+  $("tourney").textContent = t("tourney", { n: data.tournament });
   arena.names(names);
   const wins = [0, 0];
   $("scoreX").textContent = 0; $("scoreO").textContent = 0;
   for (let n = 0; n < data.games.length; n++) {
     const game = data.games[n];
     arena.reset();
-    $("gameNo").textContent = `Game ${n + 1} of ${data.games.length}`;
+    curGame = [n + 1, data.games.length];
+    $("gameNo").textContent = t("gameNo", { n: n + 1, m: data.games.length });
     say(line("start", { x: name(game.x), o: name(game.o), n: n + 1 }));
     await sleep(1400);
     const cells = Array(9).fill(null);
@@ -53,18 +54,22 @@ async function replay(data) {
   if (data.winner) say(line("end", { w: name(data.winner), ww: top.won, lw: second.won }));
   else say(line("endDraw", {}));
   arena.end(data.winner ? team(data.winner) : null);
+  replayDone = true;
   showInterview(data, name);
   showResults(data, name);
   await sleep(9000);
 }
 
+// The gateway's own words in the page language, falling back to English.
+const storyText = (story) => (story && (story[lang] || story.en)) || "";
+
 // Standings and the gateway's own words, shown while the champion cheers and kept on screen afterwards.
 function showResults(data, name) {
   $("results").hidden = false;
   const total = data.gameCount ?? data.games.length;
-  const when = data.start ? new Date(data.start).toLocaleString() : "time unknown";
-  $("resultsMeta").textContent = `Tournament ${data.tournament}, ${when}: ${total} games` +
-    (total > data.games.length ? ` (the replay shows the first ${data.games.length})` : "") + ".";
+  const when = data.start ? new Date(data.start).toLocaleString(lang) : t("timeUnknown");
+  $("resultsMeta").textContent = t("resultsMeta", { n: data.tournament, when, total }) +
+    (total > data.games.length ? t("replayFirst", { m: data.games.length }) : "") + ".";
   const body = $("standings").querySelector("tbody"); body.innerHTML = "";
   const show = (v) => (v === null || v === undefined ? "–" : v);
   for (const s of data.standings) {
@@ -74,7 +79,7 @@ function showResults(data, name) {
     }
     body.appendChild(tr);
   }
-  $("story").textContent = (data.story && data.story.en) || "";
+  $("story").textContent = storyText(data.story);
 }
 
 // The journal: one line per tournament, newest first (data/journal.json is built by the GitHub Action).
@@ -84,23 +89,23 @@ async function showJournal() {
     const list = $("journalList"); list.innerHTML = "";
     for (const e of j.entries) {
       const li = document.createElement("li");
-      const when = e.start ? new Date(e.start).toLocaleString() : "time unknown";
+      const when = e.start ? new Date(e.start).toLocaleString(lang) : t("timeUnknown");
       const score = e.standings.map((s) => `${s.name} ${s.won}`).join(" – ");
-      li.textContent = `${when}, tournament ${e.tournament}: ${score}, ${e.winner ? e.winner + " wins" : "level"}. ` +
-        ((e.story && e.story.en) || "");
+      li.textContent = t("journalLine", { when, n: e.tournament, score, res: e.winner ? t("wins", { w: e.winner }) : t("level") }) +
+        storyText(e.story);
       list.appendChild(li);
     }
-    if (!j.entries.length) list.innerHTML = "<li>No tournaments yet.</li>";
+    if (!j.entries.length) list.innerHTML = `<li>${t("noTourneys")}</li>`;
   } catch (e) { /* no journal file yet: leave the placeholder */ }
 }
 
 function showInterview(data, name) {
   const q = $("interview");
-  if (data.story && data.story.en) { q.textContent = data.story.en; return; } // gateway's own words
-  if (!data.winner) { q.textContent = "No champion, no microphone. Both fighters went straight back to training."; return; }
+  if (storyText(data.story)) { q.textContent = storyText(data.story); return; } // gateway's own words
+  if (!data.winner) { q.textContent = t("noChampion"); return; }
   const rep = (data.reports || []).find((r) => r.id === data.winner) || {};
   const top = data.standings[0], loser = data.standings.find((s) => s.id !== data.winner) || { id: "?" };
-  const gen = (data.players.find((p) => p.id === data.winner) || {}).generation || "thousands of";
+  const gen = (data.players.find((p) => p.id === data.winner) || {}).generation || t("thousands");
   const hot = (rep.mood ?? 0) > 50 || (rep.streak ?? 0) >= 2;
   q.textContent = `${name(data.winner).toUpperCase()}: ` +
     line(hot ? "interviewHot" : "interviewCalm", { ww: top.won, l: name(loser.id), gen });
@@ -115,14 +120,26 @@ function showCards(data) {
     const card = document.createElement("div");
     card.className = "card " + (i === 0 ? "x" : i === 1 ? "o" : "");
     card.innerHTML = `<h3></h3><dl>
-      <dt>Won / drawn / lost</dt><dd>${show(s.won)} / ${show(s.drawn)} / ${show(s.lost)}</dd>
-      <dt>Streak</dt><dd>${show(r.streak)}</dd><dt>Mood</dt><dd>${show(r.mood)}</dd>
-      <dt>Generation</dt><dd>${show(p.generation)}</dd><dt>Firmware</dt><dd>${show(p.fw)}</dd>
-      <dt>Board</dt><dd>${p.id}</dd></dl>`;
+      <dt>${t("cWdl")}</dt><dd>${show(s.won)} / ${show(s.drawn)} / ${show(s.lost)}</dd>
+      <dt>${t("cStreak")}</dt><dd>${show(r.streak)}</dd><dt>${t("cMood")}</dt><dd>${show(r.mood)}</dd>
+      <dt>${t("cGen")}</dt><dd>${show(p.generation)}</dd><dt>${t("cFw")}</dt><dd>${show(p.fw)}</dd>
+      <dt>${t("cBoard")}</dt><dd>${p.id}</dd></dl>`;
     card.querySelector("h3").textContent = p.name;    // names as text, never as HTML
     box.appendChild(card);
   });
 }
+
+// Language switch: redraw the parts built by script from the last tournament shown.
+// The announcer line changes with the next game.
+let lastData = null, replayDone = false, curGame = null;
+onLangChange = () => {
+  if (!lastData) return;
+  const p = lastData.players, name = (id) => (p.find((q) => q.id === id) || { name: id }).name;
+  showCards(lastData); showJournal();
+  if (replayDone) { showResults(lastData, name); showInterview(lastData, name); }
+  $("tourney").textContent = t("tourney", { n: lastData.tournament });
+  if (curGame) $("gameNo").textContent = t("gameNo", { n: curGame[0], m: curGame[1] });
+};
 
 async function main() {
   try { arena = Arena3D.buildArena($("arena")); }
@@ -136,16 +153,18 @@ async function main() {
         const data = await (await fetch("data/" + index.latest, { cache: "no-store" })).json();
         shown = index.latest;
         $("sampleNote").hidden = !data.sample;
+        lastData = data;
         showCards(data);
         showJournal();
+        replayDone = false;
         await replay(data);
-        say("The fighters are back in training. The next tournament starts within the hour.");
+        say(t("backTraining"));
       } else {
         await sleep(60000);                         // nothing new: look again in a minute
       }
     }
   } catch (e) {
-    say("The scoreboard lost its signal (" + e.message + "). Open the site through a web server, not as a file.");
+    say(t("lost", { e: e.message }));
   }
 }
 main();
