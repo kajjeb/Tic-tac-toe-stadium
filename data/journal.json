@@ -2,6 +2,35 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/15/03.json",
+   "tournament": 1,
+   "start": "2026-12-15T03:40:41Z",
+   "end": "2026-12-15T03:43:21Z",
+   "winner": "goku",
+   "gameCount": 1000,
+   "standings": [
+    {
+     "name": "goku",
+     "won": 217,
+     "drawn": 599,
+     "lost": 184,
+     "missed": 0
+    },
+    {
+     "name": "vegeta",
+     "won": 184,
+     "drawn": 599,
+     "lost": 217,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament 1: goku beat vegeta by 217 wins to 184, with 599 draws in 1000 games.",
+    "fr": "Tournoi 1 : goku bat vegeta par 217 victoires à 184, avec 599 nuls en 1000 parties."
+   },
+   "interview": null
+  },
+  {
    "file": "2026/12/15/0220.json",
    "tournament": 1,
    "start": "2026-12-15T02:20:14Z",
