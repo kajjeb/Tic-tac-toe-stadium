@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Tic Tac Toe Stadium</title>
+  <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+  <atom:link href="https://kajjeb.github.io/tic-tac-toe-stadium/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Tournament results from two evolving ESP32 brains.</description>
+  <language>en</language>
+  <lastBuildDate>Tue, 15 Dec 2026 02:22:56 GMT</lastBuildDate>
+  <item>
+   <title>Tournament 1: goku wins (goku 227 – vegeta 194)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/15/0220.json</guid>
+   <pubDate>Tue, 15 Dec 2026 02:22:56 GMT</pubDate>
+   <description>Tournament 1: goku beat vegeta by 227 wins to 194, with 579 draws in 1000 games.</description>
+  </item>
+  <item>
+   <title>Tournament 1: goku wins (goku 212 – vegeta 174)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/15/02.json</guid>
+   <pubDate>Tue, 15 Dec 2026 02:09:36 GMT</pubDate>
+   <description>Tournament 1: goku beat vegeta by 212 wins to 174, with 614 draws in 1000 games.</description>
+  </item>
+ </channel>
+</rss>

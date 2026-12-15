@@ -6,67 +6,72 @@
 <title>Tic Tac Toe Stadium</title>
 <!-- "?v=2": bump this number whenever css or js change, so browsers fetch the new files
      instead of mixing a cached old script with the new page. -->
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
+<link rel="alternate" type="application/rss+xml" title="Tic Tac Toe Stadium (EN)" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Tic Tac Toe Stadium (FR)" href="feed-fr.xml">
 </head>
 <body>
 <header>
+  <div id="langSwitch" role="group" aria-label="Language / Langue"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="fr" aria-pressed="false">FR</button></div>
   <h1>Tic Tac Toe Stadium</h1>
-  <p class="tag">Two ESP32 boards. Two evolving brains. One arena.</p>
+  <p class="tag" data-i18n="tag">Two ESP32 boards. Two evolving brains. One arena.</p>
 </header>
 
 <main>
   <!-- The big screen above the pitch: names, score and tournament number. -->
   <section id="scoreboard" aria-live="polite">
     <div class="side left"><span class="name" id="nameX">...</span><span class="score" id="scoreX">0</span></div>
-    <div class="mid"><span id="tourney">Tournament ...</span><span id="gameNo">Game ...</span></div>
+    <div class="mid"><span id="tourney">...</span><span id="gameNo">...</span></div>
     <div class="side right"><span class="score" id="scoreO">0</span><span class="name" id="nameO">...</span></div>
   </section>
 
   <!-- Arena: the fighters, board, stands and crowd are 3D, drawn in js/arena3d.js. -->
   <div class="arena">
     <canvas id="arena" aria-label="Arena floor seen from behind the red fighter: the board, the blue fighter and a cheering sci-fi crowd"></canvas>
-    <p id="arenaNote" hidden>This browser can't draw 3D (WebGL), so only the scoreboard runs.</p>
+    <p id="arenaNote" data-i18n="noWebgl" hidden>This browser can't draw 3D (WebGL), so only the scoreboard runs.</p>
   </div>
-  <p class="hint">Move the mouse over the arena to look around the stands.</p>
+  <p class="hint" data-i18n="hint">Move the mouse over the arena to look around the stands.</p>
 
-  <p id="announcer" aria-live="polite">The crowd is finding its seats...</p>
+  <p id="announcer" aria-live="polite" data-i18n="seats">The crowd is finding its seats...</p>
 
   <section id="fighters">
-    <h2>Fighters</h2>
+    <h2 data-i18n="fighters">Fighters</h2>
     <div id="cards"></div>
   </section>
 
   <!-- Filled by js/stadium.js from the latest tournament file once its replay is over. -->
   <section id="results" hidden>
-    <h2>Results</h2>
+    <h2 data-i18n="results">Results</h2>
     <p id="resultsMeta"></p>
     <table id="standings">
-      <thead><tr><th>Fighter</th><th>Won</th><th>Drawn</th><th>Lost</th><th>Missed</th></tr></thead>
+      <thead><tr><th data-i18n="colFighter">Fighter</th><th data-i18n="colWon">Won</th><th data-i18n="colDrawn">Drawn</th><th data-i18n="colLost">Lost</th><th data-i18n="colMissed">Missed</th></tr></thead>
       <tbody></tbody>
     </table>
     <p id="story"></p>
   </section>
 
   <section id="interviews">
-    <h2>Post-match interview</h2>
-    <blockquote id="interview">Waiting for the winner to reach the microphone.</blockquote>
+    <h2 data-i18n="interviewH">Post-match interview</h2>
+    <blockquote id="interview" data-i18n="waitMic">Waiting for the winner to reach the microphone.</blockquote>
   </section>
   <section id="journal">
-    <h2>Journal</h2>
-    <ol id="journalList"><li>No tournaments yet.</li></ol>
+    <h2 data-i18n="journalH">Journal</h2>
+    <ol id="journalList"><li data-i18n="noTourneys">No tournaments yet.</li></ol>
   </section>
 </main>
 
 <footer>
-  <p>Results come straight from the tournament gateway after every tournament.
-     Raw data: <a href="data/index.json">data/index.json</a>, <a href="data/journal.json">data/journal.json</a>.
-     Engine: <a href="https://github.com/kajjeb/NeuroEvo">NeuroEvo</a> (MIT).
-     3D characters made with <a href="https://www.meshy.ai">Meshy AI</a>.</p>
-  <p id="sampleNote" hidden>Showing a sample tournament until the gateway sends real ones.</p>
+  <p><span data-i18n="footer"></span>
+     <span data-i18n="rawData"></span>: <a href="data/index.json">data/index.json</a>, <a href="data/journal.json">data/journal.json</a>,
+     <a id="rssLink" href="feed.xml" data-i18n="feed">RSS feed</a>.
+     <span data-i18n="engine"></span>: <a href="https://github.com/kajjeb/NeuroEvo">NeuroEvo</a> (MIT).
+     <span data-i18n="made"></span> <a href="https://www.meshy.ai">Meshy AI</a>.</p>
+  <p id="sampleNote" data-i18n="sample" hidden></p>
 </footer>
 
-<script src="js/lines.js?v=2"></script>
+<script src="js/i18n.js?v=1"></script>
+<script src="js/lines.js?v=3"></script>
 <script src="js/arena3d.bundle.js?v=6"></script>
-<script src="js/stadium.js?v=7"></script>
+<script src="js/stadium.js?v=8"></script>
 </body>
 </html>

@@ -64,3 +64,9 @@ a { color: var(--light); }
 #story { font-style: italic; }
 #journalList { padding-left: 1.2rem; }
 #journalList li { margin: 0.4rem 0; }
+
+/* EN / FR switch, top right of the header */
+header { position: relative; }
+#langSwitch { position: absolute; top: .5rem; right: .75rem; display: flex; gap: .25rem; }
+#langSwitch button { font: inherit; padding: .2rem .6rem; cursor: pointer; border: 1px solid currentColor; background: transparent; color: inherit; border-radius: 4px; }
+#langSwitch button[aria-pressed="true"] { background: #f2c230; color: #111; border-color: #f2c230; }
