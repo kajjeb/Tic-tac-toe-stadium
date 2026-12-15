@@ -6,7 +6,14 @@
   <atom:link href="https://kajjeb.github.io/tic-tac-toe-stadium/feed-fr.xml" rel="self" type="application/rss+xml"/>
   <description>Résultats des tournois de deux cerveaux ESP32 qui évoluent.</description>
   <language>fr</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:43:13 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 17:43:13 GMT</lastBuildDate>
+  <item>
+   <title>Tournoi 15 : goku gagne (goku 199 – vegeta 185)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/15/17.json</guid>
+   <pubDate>Tue, 15 Dec 2026 17:43:13 GMT</pubDate>
+   <description>Tournoi 15 : goku bat vegeta par 199 victoires à 185, avec 616 nuls en 1000 parties.</description>
+  </item>
   <item>
    <title>Tournoi 14 : goku gagne (goku 204 – vegeta 181)</title>
    <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
