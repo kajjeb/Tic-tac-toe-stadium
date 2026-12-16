@@ -14,15 +14,27 @@ let arena = NO_ARENA;
 
 async function replay(data) {
   const p = data.players, name = (id) => (p.find((q) => q.id === id) || { name: id }).name;
-  const team = (id) => (id === p[0].id ? 0 : 1);   // red = first player, blue = second
+  // Two players: red = first player, blue = second, for the whole tournament.
+  // Three or more (Tournament of Power): red = the game's X player, blue = its O player, names and
+  // the scoreboard follow each game, and the tally restarts with every match.
+  const many = p.length > 2;
+  const team = (id, game) => (many ? (id === game.x ? 0 : 1) : id === p[0].id ? 0 : 1);
   const names = [p[0].name, p[1] ? p[1].name : "?"];
   $("nameX").textContent = names[0]; $("nameO").textContent = names[1];
   $("tourney").textContent = t("tourney", { n: data.tournament });
   arena.names(names);
   const wins = [0, 0];
+  const tally = {};
+  let lastMatch = null;
   $("scoreX").textContent = 0; $("scoreO").textContent = 0;
   for (let n = 0; n < data.games.length; n++) {
     const game = data.games[n];
+    if (many) {
+      if (game.round !== lastMatch) { for (const k in tally) delete tally[k]; lastMatch = game.round; }
+      arena.names([name(game.x), name(game.o)]);
+      $("nameX").textContent = name(game.x); $("nameO").textContent = name(game.o);
+      $("scoreX").textContent = tally[game.x] || 0; $("scoreO").textContent = tally[game.o] || 0;
+    }
     arena.reset();
     curGame = [n + 1, data.games.length];
     $("gameNo").textContent = t("gameNo", { n: n + 1, m: data.games.length });
@@ -32,28 +44,29 @@ async function replay(data) {
     for (let i = 0; i < game.moves.length; i++) {
       const id = i % 2 === 0 ? game.x : game.o, mark = i % 2 === 0 ? "x" : "o";
       cells[game.moves[i]] = mark;
-      arena.move(game.moves[i], mark, team(id));
+      arena.move(game.moves[i], mark, team(id, game));
       await sleep(700);
     }
     if (game.winner) {
       const wm = game.winner === game.x ? "x" : "o";
-      arena.win(WIN_LINES.find((l) => l.every((c) => cells[c] === wm)) || null, team(game.winner));
-      wins[team(game.winner)]++;
+      arena.win(WIN_LINES.find((l) => l.every((c) => cells[c] === wm)) || null, team(game.winner, game));
+      wins[team(game.winner, game)]++;
+      if (many) tally[game.winner] = (tally[game.winner] || 0) + 1;
       const loser = game.winner === game.x ? game.o : game.x;
       say(line("win", { w: name(game.winner), l: name(loser), n: n + 1 }));
     } else {
       arena.draw();
       say(line("draw", { n: n + 1 }));
     }
-    $("scoreX").textContent = wins[0]; $("scoreO").textContent = wins[1];
-    arena.score(wins);
+    if (many) { $("scoreX").textContent = tally[game.x] || 0; $("scoreO").textContent = tally[game.o] || 0; arena.score([tally[game.x] || 0, tally[game.o] || 0]); }
+    else { $("scoreX").textContent = wins[0]; $("scoreO").textContent = wins[1]; arena.score(wins); }
     await sleep(2600);
   }
   // End of the tournament: the champion cheers, the crowd does a long wave.
   const top = data.standings[0], second = data.standings[1] || { won: 0, id: "?" };
   if (data.winner) say(line("end", { w: name(data.winner), ww: top.won, lw: second.won }));
   else say(line("endDraw", {}));
-  arena.end(data.winner ? team(data.winner) : null);
+  arena.end(data.winner ? (many ? 0 : team(data.winner)) : null);
   replayDone = true;
   showResults(data, name);
   await sleep(9000);

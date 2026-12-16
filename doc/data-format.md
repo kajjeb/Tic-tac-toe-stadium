@@ -10,7 +10,7 @@ One file per tournament, written by the gateway once and never changed afterward
 | `firmware` | text | Gateway firmware version (`FW_VERSION`, e.g. `1.7.0`). |
 | `tournament` | number | Tournament counter kept by the gateway. With `firmware`, lets a retried upload be spotted as a duplicate. |
 | `start`, `end` | text | UTC times, ISO 8601 (`2026-12-08T14:00:00Z`). `null` if the gateway had no clock yet. |
-| `kind` | text | `round-robin` now. Step 1h will add `pyramid`. |
+| `kind` | text | `round-robin` (two players, one match) or `bracket` (a "Tournament of Power": three to five players, prelim rounds then a playoff bracket; gateway 1.8.1 and later). |
 | `players` | list | Every node that took part (below). Any number of players. |
 | `gameCount` | number | Games played in all. Added by gateway 1.7.0; older files lack it (use the length of `games`). |
 | `games` | list | Games move by move, in order (below). The gateway keeps only the first 20 so a file stays about 3 KB; `standings` count every game. |
@@ -32,10 +32,19 @@ One file per tournament, written by the gateway once and never changed afterward
 ## A game
 | Field | Meaning |
 |---|---|
-| `round` | Round number (always 1 in a round-robin; used by the pyramid later). |
+| `round` | Round number (always 1 in a round-robin). In a `bracket` file: the match number, counted from 1, see `matches`. |
+| `stage` | Only in a `bracket` file: `prelim` or `playoff`. |
 | `x`, `o` | Ids of the players with X (moves first) and O. |
 | `moves` | Cells played in order, 0 to 8, row by row from the top left. |
 | `winner` | Id of the game's winner, or `null` for a draw. |
+
+## A bracket file (kind `bracket`)
+Same format 1; fields added, none removed.
+- `players`: 3 to 5 entries. `standings` has one row per player in place order, with `rank` (1 = champion; null if the tournament was cut short), `points` (win 2, draw 1) and `withdrawn` (true if the node stopped answering) next to the usual fields. `winner` is the champion.
+- `matches`: `n` (match number), `stage` (`prelim` or `playoff`), `round` (prelim round 1 to 5, null in the playoffs), `a`, `b` (player ids), `games` (played), `pointsA`, `pointsB`, `winner` (the player who went through, playoffs only; null in the prelims).
+- `games`: the first two games of each match move by move (at most 32 in all); `round` is the match number.
+- `reports`: one row per player with `mood` and `streak`; only the champion's `text` is filled.
+- The page replays each game with the X player in red and the O player in blue and keeps the score per match.
 
 ## A standings row
 `id`, `won`, `drawn`, `lost`, `missed` (games lost because the node did not answer).
