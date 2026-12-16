@@ -101,6 +101,10 @@ async function showJournal() {
 
 function showInterview(data, name) {
   const q = $("interview");
+  // The winner's own words, written by the gateway (step 1f); older files have none.
+  const mine = (data.reports || []).find((r) => r.id === data.winner);
+  const said = mine && storyText(mine.text);
+  if (said) { q.textContent = `${name(data.winner).toUpperCase()}: “${said}”`; return; }
   if (storyText(data.story)) { q.textContent = storyText(data.story); return; } // gateway's own words
   if (!data.winner) { q.textContent = t("noChampion"); return; }
   const rep = (data.reports || []).find((r) => r.id === data.winner) || {};
