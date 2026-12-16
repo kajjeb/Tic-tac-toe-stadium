@@ -15,6 +15,13 @@
    <description>Tournament 36: vegeta beat goku by 221 wins to 203, with 576 draws in 1000 games.</description>
   </item>
   <item>
+   <title>Tournament 1: goku wins (goku 198 – vegeta 197)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/16/1435.json</guid>
+   <pubDate>Wed, 16 Dec 2026 14:37:42 GMT</pubDate>
+   <description>Tournament 1: goku beat vegeta by 198 wins to 197, with 605 draws in 1000 games.</description>
+  </item>
+  <item>
    <title>Tournament 35: vegeta wins (vegeta 211 – goku 201)</title>
    <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
    <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/16/13.json</guid>
@@ -209,13 +216,6 @@
    <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/15/10.json</guid>
    <pubDate>Tue, 15 Dec 2026 10:43:19 GMT</pubDate>
    <description>Tournament 8: goku beat vegeta by 216 wins to 189, with 595 draws in 1000 games.</description>
-  </item>
-  <item>
-   <title>Tournament 7: goku wins (goku 209 – vegeta 198)</title>
-   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
-   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/15/09.json</guid>
-   <pubDate>Tue, 15 Dec 2026 09:43:19 GMT</pubDate>
-   <description>Tournament 7: goku beat vegeta by 209 wins to 198, with 593 draws in 1000 games.</description>
   </item>
  </channel>
 </rss>
