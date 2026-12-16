@@ -2,6 +2,50 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/16/23.json",
+   "tournament": 1,
+   "start": "2026-12-16T23:51:14Z",
+   "end": "2026-12-16T23:54:39Z",
+   "winner": "Ibby",
+   "gameCount": 1300,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 276,
+     "drawn": 715,
+     "lost": 209,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 127,
+     "drawn": 438,
+     "lost": 135,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 114,
+     "drawn": 413,
+     "lost": 173,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 1: Ibby is the champion after 1300 games among 3 players, beating Loza in the final.",
+    "fr": "Tournoi de la Puissance 1 : Ibby est sacré champion après 1300 parties entre 3 joueurs, en battant Loza en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 40,
+    "text": {
+     "en": "Write it down: the arena is mine, and Loza knows it. 276 wins, 715 draws and 209 losses in 1200 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "Notez-le : l'arène est à moi, et Loza le sait. 276 victoires, 715 nuls et 209 défaites en 1200 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/16/22.json",
    "tournament": 4,
    "start": "2026-12-16T22:41:58Z",
@@ -1538,35 +1582,6 @@
    "story": {
     "en": "Tournament 2: goku beat vegeta by 218 wins to 197, with 585 draws in 1000 games.",
     "fr": "Tournoi 2 : goku bat vegeta par 218 victoires à 197, avec 585 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/15/03.json",
-   "tournament": 1,
-   "start": "2026-12-15T03:40:41Z",
-   "end": "2026-12-15T03:43:21Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 217,
-     "drawn": 599,
-     "lost": 184,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 184,
-     "drawn": 599,
-     "lost": 217,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 1: goku beat vegeta by 217 wins to 184, with 599 draws in 1000 games.",
-    "fr": "Tournoi 1 : goku bat vegeta par 217 victoires à 184, avec 599 nuls en 1000 parties."
    },
    "interview": null
   }
