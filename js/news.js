@@ -41,6 +41,14 @@ function headlineFor(e) {
   return s;
 }
 
+// The winner's mood score (-100..100, from the gateway) as one of three words. The two
+// limits are the same as the gateway's (lib/Journal: kBoastful 40, kHumble 10), so the word
+// here always matches the sentence pool the gateway used. null = no mood (older files).
+function moodWord(mood) {
+  if (mood == null) return "";
+  return t(mood >= 40 ? "moodBoastful" : mood <= 10 ? "moodHumble" : "moodCalm");
+}
+
 let newsEntries = [], newsShown = 10;
 
 function articleFor(e) {
@@ -48,6 +56,9 @@ function articleFor(e) {
   art.className = "paper";
   const kick = document.createElement("p"); kick.className = "kicker";
   kick.textContent = t("tourneyHash", { n: e.tournament });
+  // Mood tag next to the edition number, only when the winner's interview carries one.
+  const mw = e.interview ? moodWord(e.interview.mood) : "";
+  if (mw) kick.textContent += " · " + t("moodWord", { m: mw });
   const h = document.createElement("h3"); h.textContent = headlineFor(e);
   const body = document.createElement("p"); body.className = "body";
   const said = e.interview && (e.interview.text[lang] || e.interview.text.en);
