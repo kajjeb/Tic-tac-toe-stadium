@@ -5,7 +5,16 @@
 
 const WIN_LINES = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
 const $ = (id) => document.getElementById(id);
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// Replay pacing. A Tournament of Power file has many players and 1300 games, so its replay runs fast;
+// the Skip button (or a new file) cuts any replay short and jumps to the results.
+let speed = 1, skipping = false;
+const waiting = new Set();
+const sleep = (ms) => new Promise((r) => {
+  if (skipping) return r();
+  const w = { r }; waiting.add(w);
+  w.id = setTimeout(() => { waiting.delete(w); r(); }, ms * speed);
+});
+function skipReplay() { skipping = true; for (const w of waiting) { clearTimeout(w.id); w.r(); } waiting.clear(); }
 function say(text) { $("announcer").textContent = text; }
 
 // If WebGL is missing the replay still runs, with the scoreboard and announcer only.
@@ -18,6 +27,10 @@ async function replay(data) {
   // Three or more (Tournament of Power): red = the game's X player, blue = its O player, names and
   // the scoreboard follow each game, and the tally restarts with every match.
   const many = p.length > 2;
+  speed = many ? 0.3 : 1; skipping = false;
+  $("skipBtn").hidden = false;
+  // Tournament of Power: results and bracket are shown at once, the replay is only the show.
+  if (many) showResults(data, name);
   const team = (id, game) => (many ? (id === game.x ? 0 : 1) : id === p[0].id ? 0 : 1);
   const names = [p[0].name, p[1] ? p[1].name : "?"];
   $("nameX").textContent = names[0]; $("nameO").textContent = names[1];
@@ -27,7 +40,7 @@ async function replay(data) {
   const tally = {};
   let lastMatch = null;
   $("scoreX").textContent = 0; $("scoreO").textContent = 0;
-  for (let n = 0; n < data.games.length; n++) {
+  for (let n = 0; n < data.games.length && !skipping; n++) {
     const game = data.games[n];
     if (many) {
       if (game.round !== lastMatch) { for (const k in tally) delete tally[k]; lastMatch = game.round; }
@@ -41,12 +54,13 @@ async function replay(data) {
     say(line("start", { x: name(game.x), o: name(game.o), n: n + 1 }));
     await sleep(1400);
     const cells = Array(9).fill(null);
-    for (let i = 0; i < game.moves.length; i++) {
+    for (let i = 0; i < game.moves.length && !skipping; i++) {
       const id = i % 2 === 0 ? game.x : game.o, mark = i % 2 === 0 ? "x" : "o";
       cells[game.moves[i]] = mark;
       arena.move(game.moves[i], mark, team(id, game));
       await sleep(700);
     }
+    if (skipping) break;   // cut short in the middle of a game: no result for it
     if (game.winner) {
       const wm = game.winner === game.x ? "x" : "o";
       arena.win(WIN_LINES.find((l) => l.every((c) => cells[c] === wm)) || null, team(game.winner, game));
@@ -62,6 +76,7 @@ async function replay(data) {
     else { $("scoreX").textContent = wins[0]; $("scoreO").textContent = wins[1]; arena.score(wins); }
     await sleep(2600);
   }
+  $("skipBtn").hidden = true;
   // End of the tournament: the champion cheers, the crowd does a long wave.
   const top = data.standings[0], second = data.standings[1] || { won: 0, id: "?" };
   if (data.winner) say(line("end", { w: name(data.winner), ww: top.won, lw: second.won }));
@@ -69,7 +84,8 @@ async function replay(data) {
   arena.end(data.winner ? (many ? 0 : team(data.winner)) : null);
   replayDone = true;
   showResults(data, name);
-  await sleep(9000);
+  skipping = false;
+  await sleep(many ? 3000 : 9000);
 }
 
 // The gateway's own words in the page language, falling back to English.
@@ -169,4 +185,5 @@ async function main() {
     say(t("lost", { e: e.message }));
   }
 }
+$("skipBtn").addEventListener("click", skipReplay);
 main();

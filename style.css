@@ -126,3 +126,6 @@ header { position: relative; }
   #bracket .matrix .seed { display: none; }
   #bracket .matrix td small { display: none; }
 }
+
+#skipBtn { display: block; margin: .4rem auto; padding: .3rem .9rem; font: bold .8rem "Courier New", monospace; letter-spacing: .08em; background: var(--panel); color: inherit; border: 1px solid var(--muted); border-radius: 8px; cursor: pointer; }
+#skipBtn[hidden] { display: none; }
