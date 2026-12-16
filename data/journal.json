@@ -2,6 +2,43 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/16/18.json",
+   "tournament": 3,
+   "start": "2026-12-16T18:31:43Z",
+   "end": "2026-12-16T18:34:21Z",
+   "winner": "vegeta",
+   "gameCount": 1000,
+   "standings": [
+    {
+     "name": "vegeta",
+     "won": 221,
+     "drawn": 600,
+     "lost": 179,
+     "missed": 0
+    },
+    {
+     "name": "goku",
+     "won": 179,
+     "drawn": 600,
+     "lost": 221,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament 3: vegeta beat goku by 221 wins to 179, with 600 draws in 1000 games.",
+    "fr": "Tournoi 3 : vegeta bat goku par 221 victoires à 179, avec 600 nuls en 1000 parties."
+   },
+   "interview": {
+    "name": "vegeta",
+    "streak": 1,
+    "mood": 44,
+    "text": {
+     "en": "My power level is over 9000, goku. 221 wins, 600 draws and 179 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "Mon niveau de puissance dépasse 9000, goku. 221 victoires, 600 nuls et 179 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/16/17.json",
    "tournament": 2,
    "start": "2026-12-16T17:31:43Z",
