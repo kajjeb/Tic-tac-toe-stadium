@@ -16,6 +16,7 @@ There is no server and no database. The data format is in [doc/data-format.md](d
 |---|---|
 | `index.html`, `style.css` | The page and its colours. |
 | `js/stadium.js` | Loads the latest tournament, replays the games, fills the scoreboard, cards and interview. |
+| `js/bracket.js` | Draws the Tournament of Power bracket (playoff pyramid and preliminary grid) for `kind: bracket` files; two-player files do not show it. |
 | `js/arena3d.js` | The 3D arena: fighters, crowd, board, lights. Readable source. |
 | `js/arena3d.bundle.js` | `arena3d.js` plus the parts of three.js it uses, minified. This is what the page loads. Rebuild it after changing `arena3d.js` (below). |
 | `models/` | The characters as GLB files (binary glTF): `fighter_red`, `fighter_blue` (rigged, with Walking, Running, Idle, Victory, Defeat clips) and seven `crowd_*` fan types. 2 MB in all. |

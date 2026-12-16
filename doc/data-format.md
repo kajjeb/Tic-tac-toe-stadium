@@ -44,7 +44,7 @@ Same format 1; fields added, none removed.
 - `matches`: `n` (match number), `stage` (`prelim` or `playoff`), `round` (prelim round 1 to 5, null in the playoffs), `a`, `b` (player ids), `games` (played), `pointsA`, `pointsB`, `winner` (the player who went through, playoffs only; null in the prelims).
 - `games`: the first two games of each match move by move (at most 32 in all); `round` is the match number.
 - `reports`: one row per player with `mood` and `streak`; only the champion's `text` is filled.
-- The page replays each game with the X player in red and the O player in blue and keeps the score per match.
+- The page replays each game with the X player in red and the O player in blue and keeps the score per match. Below the arena `js/bracket.js` draws the bracket from `matches` and `standings`: a vertical pyramid of the playoffs (champion on top, bye badges, the champion's path in gold) and the preliminary grid (seeds by prelim points, score and round per pairing, who rests each round). Two-player files do not show it.
 
 ## A standings row
 `id`, `won`, `drawn`, `lost`, `missed` (games lost because the node did not answer).
