@@ -2,6 +2,43 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/16/1953.json",
+   "tournament": 1,
+   "start": "2026-12-16T19:53:19Z",
+   "end": "2026-12-16T19:56:50Z",
+   "winner": "Ibby",
+   "gameCount": 1000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 217,
+     "drawn": 583,
+     "lost": 200,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 200,
+     "drawn": 583,
+     "lost": 217,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament 1: Ibby beat Loza by 217 wins to 200, with 583 draws in 1000 games.",
+    "fr": "Tournoi 1 : Ibby bat Loza par 217 victoires à 200, avec 583 nuls en 1000 parties."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 24,
+    "text": {
+     "en": "Write it down: the arena is mine, and Loza knows it. 217 wins, 583 draws and 200 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "Notez-le : l'arène est à moi, et Loza le sait. 217 victoires, 583 nuls et 200 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/16/1924.json",
    "tournament": 1,
    "start": "2026-12-16T19:24:06Z",
