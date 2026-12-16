@@ -92,6 +92,7 @@ function showResults(data, name) {
     body.appendChild(tr);
   }
   $("story").textContent = storyText(data.story);
+  drawBracket(data, name);   // js/bracket.js: only draws for a Tournament of Power file
 }
 
 // The journal: one line per tournament, newest first (data/journal.json is built by the GitHub Action).

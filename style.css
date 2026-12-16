@@ -84,3 +84,45 @@ header { position: relative; }
 .paper .body { margin: 0 0 .6rem; font: 1rem/1.5 Georgia, serif; color: var(--text); }
 .paper .byline { margin: 0; padding-top: .4rem; border-top: 1px solid rgba(154,163,199,.3); font: .78rem "Courier New", monospace; color: var(--muted); }
 #newsMore { margin-top: .8rem; font: inherit; padding: .4rem 1rem; cursor: pointer; background: transparent; color: var(--light); border: 1px solid var(--light); border-radius: 4px; }
+
+/* Tournament of Power: playoff pyramid and preliminary grid (js/bracket.js) */
+#bracket { margin-top: 1.2rem; }
+#bracket .bsub { margin: .9rem 0 .3rem; font: bold .8rem "Courier New", monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+#bracket .stage { position: relative; }
+.pyr { position: relative; display: flex; flex-direction: column; gap: 2.2rem; padding: .6rem 0 .2rem; }
+.pyr svg.lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.pyr svg.lines path { fill: none; stroke: #5a6aa8; stroke-width: 2; }
+.pyr svg.lines path.hot { stroke: var(--light); }
+.pyr .row { position: relative; display: flex; justify-content: space-around; gap: .8rem; }
+.pyr .grp { display: flex; gap: .4rem; justify-content: center; flex: 1 1 0; min-width: 0; }
+.pcard { position: relative; background: #0f1630; border: 2px solid #2a3560; border-radius: 8px; padding: .35rem .5rem; display: flex; align-items: center; gap: .4rem; white-space: nowrap; flex: 0 1 220px; min-width: 0; }
+.pcard .nm { font-weight: bold; text-transform: uppercase; font-size: .9rem; overflow: hidden; text-overflow: ellipsis; }
+.pcard .sc { margin-left: auto; font: bold .9rem "Courier New", monospace; color: var(--light); }
+.pcard.win { border-color: var(--light); box-shadow: 0 0 10px rgba(255, 213, 74, .35); }
+.pcard.lose { opacity: .5; }
+.pcard.champ { flex: 0 1 280px; justify-content: center; font-size: 1.1rem; padding: .6rem 1.2rem; border-color: var(--light); background: linear-gradient(#2b2a12, var(--panel)); box-shadow: 0 0 16px rgba(255, 213, 74, .5); }
+.pcard .bye { font: .6rem "Courier New", monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border: 1px dashed var(--muted); border-radius: 3px; padding: 0 .25rem; }
+.seed { display: inline-block; min-width: 1.3rem; text-align: center; font: bold .75rem "Courier New", monospace; color: #000; background: var(--muted); border-radius: 3px; margin-right: .3rem; }
+.seed.s1 { background: var(--light); }
+.pcard .seed { margin-right: 0; }
+#bracket table.matrix { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: 10px; overflow: hidden; font-size: .92rem; }
+#bracket .matrix th, #bracket .matrix td { padding: .3rem .4rem; text-align: center; border-bottom: 1px solid rgba(154, 163, 199, .2); }
+#bracket .matrix th { font: bold .72rem "Courier New", monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+#bracket .matrix td.who { text-align: left; text-transform: uppercase; font-weight: bold; white-space: nowrap; }
+#bracket .matrix td.me { background: #0b1226; color: var(--muted); }
+#bracket .matrix td.w { color: var(--light); font-weight: bold; }
+#bracket .matrix td.n, #bracket .matrix th.n { text-align: right; font-variant-numeric: tabular-nums; }
+#bracket .matrix td small { display: block; color: var(--muted); font: .65rem "Courier New", monospace; font-weight: normal; }
+#bracket .bnote { margin: .4rem 0 0; color: var(--muted); font-size: .85rem; }
+@media (max-width: 720px) {
+  .pyr svg.lines { display: none; }
+  .pyr .row { flex-wrap: wrap; }
+  .pyr .grp { flex-basis: 100%; }
+  .pcard { flex: 1 1 140px; }
+  #bracket .matrix { font-size: .6rem; }
+  #bracket .matrix th, #bracket .matrix td { padding: .25rem .15rem; white-space: nowrap; }
+  #bracket .matrix th { font-size: .55rem; letter-spacing: 0; }
+  #bracket .matrix td.who { font-size: .62rem; }
+  #bracket .matrix .seed { display: none; }
+  #bracket .matrix td small { display: none; }
+}

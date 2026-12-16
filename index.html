@@ -6,7 +6,7 @@
 <title>Tic Tac Toe Stadium</title>
 <!-- "?v=2": bump this number whenever css or js change, so browsers fetch the new files
      instead of mixing a cached old script with the new page. -->
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=9">
 <link rel="alternate" type="application/rss+xml" title="Tic Tac Toe Stadium (EN)" href="feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Tic Tac Toe Stadium (FR)" href="feed-fr.xml">
 </head>
@@ -50,6 +50,12 @@
     <p id="story"></p>
   </section>
 
+  <!-- Tournament of Power only (three or more players): playoff pyramid and prelim grid, drawn by js/bracket.js. -->
+  <section id="bracket" hidden>
+    <h2 data-i18n="bracketH">Tournament of Power</h2>
+    <div id="bracketBody"></div>
+  </section>
+
   <!-- Newspaper feed, drawn by js/news.js from data/journal.json; independent of the replay above. -->
   <section id="interviews">
     <h2 data-i18n="interviewH">Post-match interviews</h2>
@@ -74,7 +80,8 @@
 <script src="js/i18n.js?v=2"></script>
 <script src="js/lines.js?v=3"></script>
 <script src="js/arena3d.bundle.js?v=6"></script>
-<script src="js/stadium.js?v=10"></script>
+<script src="js/bracket.js?v=1"></script>
+<script src="js/stadium.js?v=11"></script>
 <script src="js/news.js?v=3"></script>
 </body>
 </html>
