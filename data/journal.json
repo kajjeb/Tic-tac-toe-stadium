@@ -57,7 +57,15 @@
     "en": "Tournament 1: goku beat vegeta by 198 wins to 197, with 605 draws in 1000 games.",
     "fr": "Tournoi 1 : goku bat vegeta par 198 victoires à 197, avec 605 nuls en 1000 parties."
    },
-   "interview": null
+   "interview": {
+    "name": "goku",
+    "streak": 1,
+    "mood": null,
+    "text": {
+     "en": "That was close, and vegeta deserves credit. 198 wins, 605 draws and 197 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. I will train harder before the next one.",
+     "fr": "C'était serré, et vegeta mérite du crédit. 198 victoires, 605 nuls et 197 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je m'entraînerai plus avant la prochaine."
+    }
+   }
   },
   {
    "file": "2026/12/16/13.json",

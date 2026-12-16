@@ -70,3 +70,16 @@ header { position: relative; }
 #langSwitch { position: absolute; top: .5rem; right: .75rem; display: flex; gap: .25rem; }
 #langSwitch button { font: inherit; padding: .2rem .6rem; cursor: pointer; border: 1px solid currentColor; background: transparent; color: inherit; border-radius: 4px; }
 #langSwitch button[aria-pressed="true"] { background: #f2c230; color: #111; border-color: #f2c230; }
+
+/* Post-match interviews as newspaper entries (js/news.js): paper boxes, serif headlines. */
+#interviews h2 {
+  font-family: Impact, "Arial Narrow Bold", sans-serif; font-size: 1.6rem; letter-spacing: .02em; color: var(--text);
+  border-top: 3px solid var(--text); padding-top: .5rem; margin-bottom: .8rem;
+}
+#newsFeed { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: .9rem; align-items: start; }
+.paper { background: #f1ead9; color: #1c1a16; padding: .8rem 1rem .7rem; border-radius: 3px; box-shadow: 3px 3px 0 rgba(0,0,0,.45); }
+.paper .kicker { margin: 0; font: bold .75rem "Courier New", monospace; letter-spacing: .12em; text-transform: uppercase; color: #1f5d46; }
+.paper h3 { margin: .25rem 0 .5rem; font: bold 1.4rem/1.15 Georgia, "Times New Roman", serif; }
+.paper .body { margin: 0 0 .6rem; font: 1rem/1.5 Georgia, serif; color: #3a362c; }
+.paper .byline { margin: 0; font: .78rem "Courier New", monospace; color: #6b6556; }
+#newsMore { margin-top: .8rem; font: inherit; padding: .4rem 1rem; cursor: pointer; background: transparent; color: var(--text); border: 1px solid var(--muted); border-radius: 4px; }
