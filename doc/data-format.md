@@ -41,7 +41,7 @@ One file per tournament, written by the gateway once and never changed afterward
 `id`, `won`, `drawn`, `lost`, `missed` (games lost because the node did not answer).
 
 ## A report
-`id`, `mood` (-100 to 100: the player's mood after the tournament, written by gateway 1.7.10 and later; `null` in older files and in a tournament cut short; the page names it boastful at 15 or more, humble at -5 or less, calm between), `streak` (tournaments won in a row, this one included; 0 if it did not win), `text` (`{"en": "...", "fr": "..."}`, the winner's interview, `null` for the other player and for a tie). Written by gateway 1.7.9 and later; older files have `reports: []`.
+`id`, `mood` (-100 to 100: the player's mood after the tournament, written by gateway 1.7.10 and later; `null` in older files and in a tournament cut short; the page names it boastful at 15 or more, humble at -5 or less, calm between), `streak` (tournaments won in a row, this one included; 0 if it did not win), `text` (`{"en": "...", "fr": "..."}`, the winner's interview, `null` for the other player and for a tie). Written by gateway 1.7.9 and later; older files have `reports: []`. Mood model (gateway 1.7.11): the win margin counts decisive games only (draws left out); gateway 1.7.12 has 8 openers and 8 closers per mood. Details: NeuroEvo `doc/gateway-journal.md`.
 
 ## data/index.json
 `{"format": 1, "latest": "2026/12/08/14.json", "files": [...]}`. Written by the GitHub Action (`.github/workflows/index.yml`, `tools/build-index.mjs`), so the gateway only ever adds one file.

@@ -6,8 +6,8 @@ The arena is 3D, seen from the sand behind the red fighter: the board, the blue 
 
 ## How it works
 1. The gateway finishes a tournament, joins the WiFi router and writes one file, `data/YYYY/MM/DD/HH.json`, through the GitHub Contents API.
-2. (Coming next) a GitHub Action updates `data/index.json` and the RSS feed.
-3. GitHub Pages serves the site; the page reads `data/index.json`, then the latest tournament file, and replays it.
+2. A GitHub Action updates `data/index.json`, `data/journal.json` and the RSS feeds.
+3. GitHub Pages serves the site; the page reads `data/index.json`, then the latest tournament file, and replays it in 3D. Apart from that, the winner's post-match interviews show as newspaper-style boxes read from `data/journal.json` (newest first, polled every minute), each with a mood tag (boastful, calm, humble) in its kicker line, the small line above the headline.
 
 There is no server and no database. The data format is in [doc/data-format.md](doc/data-format.md).
 
