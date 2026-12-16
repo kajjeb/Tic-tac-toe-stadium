@@ -48,3 +48,6 @@ One file per tournament, written by the gateway once and never changed afterward
 
 ## data/journal.json
 `{"format": 1, "entries": [...]}`: the last 50 tournaments, newest first, without the games: `file`, `tournament`, `start`, `end`, `winner` (name), `gameCount`, `standings` (names), `story`, `interview` (`{name, streak, mood, text: {en, fr}}` taken from the winner's report; `null` for a tie or an older file). Written by the same Action. The page's Journal list and the newspaper-style interview feed (`js/news.js`, polls every minute, independent of the 3D replay) both read it.
+
+## Licence
+The tournament files, `data/index.json` and `data/journal.json` are licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them freely, credit "kajjeb" and link to this repository. The code stays MIT.

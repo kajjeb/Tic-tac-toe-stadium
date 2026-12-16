@@ -23,7 +23,7 @@ There is no server and no database. The data format is in [doc/data-format.md](d
 | `package.json` | Pins three.js and esbuild (the bundler) for the rebuild. |
 | `js/news.js` | Post-match interviews as newspaper entries, fed by data/journal.json on its own timer. |
 | `js/lines.js` | Announcer and interview lines, written in advance; the results pick one. |
-| `data/` | Tournament files from the gateway, plus `index.json`. The first file is a sample (`"sample": true`). |
+| `data/` | Tournament files from the gateway, plus `index.json` and `journal.json`. |
 | `doc/data-format.md` | Every field of a tournament file. |
 
 ## See it on your PC
@@ -55,4 +55,5 @@ Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ 
 The gateway writes here with a fine-grained GitHub token limited to this repo and "Contents: read and write". The token is typed into the gateway over serial and saved in its flash (NVS). It is never committed to any repo. If a gateway is lost, delete the token on GitHub.
 
 ## Licence
-MIT, see [LICENSE](LICENSE).
+Code: MIT, see [LICENSE](LICENSE).
+Data (everything in `data/`, the tournament files, `index.json` and `journal.json`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it freely, even commercially, and credit "kajjeb" with a link to this repository.
