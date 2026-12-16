@@ -2,6 +2,43 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/16/15.json",
+   "tournament": 2,
+   "start": "2026-12-16T15:50:18Z",
+   "end": "2026-12-16T15:52:56Z",
+   "winner": "vegeta",
+   "gameCount": 1000,
+   "standings": [
+    {
+     "name": "vegeta",
+     "won": 212,
+     "drawn": 579,
+     "lost": 209,
+     "missed": 0
+    },
+    {
+     "name": "goku",
+     "won": 209,
+     "drawn": 579,
+     "lost": 212,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament 2: vegeta beat goku by 212 wins to 209, with 579 draws in 1000 games.",
+    "fr": "Tournoi 2 : vegeta bat goku par 212 victoires à 209, avec 579 nuls en 1000 parties."
+   },
+   "interview": {
+    "name": "vegeta",
+    "streak": 1,
+    "mood": null,
+    "text": {
+     "en": "Luck helped a little against goku, I admit it. 212 wins, 579 draws and 209 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. I will train harder before the next one.",
+     "fr": "La chance m'a un peu aidé contre goku, je l'avoue. 212 victoires, 579 nuls et 209 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je m'entraînerai plus avant la prochaine."
+    }
+   }
+  },
+  {
    "file": "2026/12/16/14.json",
    "tournament": 36,
    "start": "2026-12-16T14:40:41Z",
