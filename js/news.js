@@ -42,11 +42,11 @@ function headlineFor(e) {
 }
 
 // The winner's mood score (-100..100, from the gateway) as one of three words. The two
-// limits are the same as the gateway's (lib/Journal: kBoastful 40, kHumble 10), so the word
+// limits are the same as the gateway's (lib/Journal: kBoastful 15, kHumble -5), so the word
 // here always matches the sentence pool the gateway used. null = no mood (older files).
 function moodWord(mood) {
   if (mood == null) return "";
-  return t(mood >= 40 ? "moodBoastful" : mood <= 10 ? "moodHumble" : "moodCalm");
+  return t(mood >= 15 ? "moodBoastful" : mood <= -5 ? "moodHumble" : "moodCalm");
 }
 
 let newsEntries = [], newsShown = 10;
