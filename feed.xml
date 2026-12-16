@@ -6,7 +6,14 @@
   <atom:link href="https://kajjeb.github.io/tic-tac-toe-stadium/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tournament results from two evolving ESP32 brains.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 20:01:57 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 21:01:40 GMT</lastBuildDate>
+  <item>
+   <title>Tournament 2: Loza wins (Loza 204 – Ibby 174)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/16/20.json</guid>
+   <pubDate>Wed, 16 Dec 2026 21:01:40 GMT</pubDate>
+   <description>Tournament 2: Loza beat Ibby by 204 wins to 174, with 622 draws in 1000 games.</description>
+  </item>
   <item>
    <title>Tournament 1: Ibby wins (Ibby 203 – Loza 187)</title>
    <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
@@ -209,13 +216,6 @@
    <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/15/21.json</guid>
    <pubDate>Tue, 15 Dec 2026 21:43:15 GMT</pubDate>
    <description>Tournament 19: goku beat vegeta by 221 wins to 202, with 577 draws in 1000 games.</description>
-  </item>
-  <item>
-   <title>Tournament 18: vegeta wins (vegeta 205 – goku 190)</title>
-   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
-   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/15/20.json</guid>
-   <pubDate>Tue, 15 Dec 2026 20:43:16 GMT</pubDate>
-   <description>Tournament 18: vegeta beat goku by 205 wins to 190, with 605 draws in 1000 games.</description>
   </item>
  </channel>
 </rss>

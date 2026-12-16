@@ -6,7 +6,14 @@
   <atom:link href="https://kajjeb.github.io/tic-tac-toe-stadium/feed-fr.xml" rel="self" type="application/rss+xml"/>
   <description>Résultats des tournois de deux cerveaux ESP32 qui évoluent.</description>
   <language>fr</language>
-  <lastBuildDate>Wed, 16 Dec 2026 20:01:57 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 21:01:40 GMT</lastBuildDate>
+  <item>
+   <title>Tournoi 2 : Loza gagne (Loza 204 – Ibby 174)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/16/20.json</guid>
+   <pubDate>Wed, 16 Dec 2026 21:01:40 GMT</pubDate>
+   <description>Tournoi 2 : Loza bat Ibby par 204 victoires à 174, avec 622 nuls en 1000 parties.</description>
+  </item>
   <item>
    <title>Tournoi 1 : Ibby gagne (Ibby 203 – Loza 187)</title>
    <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
@@ -209,13 +216,6 @@
    <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/15/21.json</guid>
    <pubDate>Tue, 15 Dec 2026 21:43:15 GMT</pubDate>
    <description>Tournoi 19 : goku bat vegeta par 221 victoires à 202, avec 577 nuls en 1000 parties.</description>
-  </item>
-  <item>
-   <title>Tournoi 18 : vegeta gagne (vegeta 205 – goku 190)</title>
-   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
-   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/15/20.json</guid>
-   <pubDate>Tue, 15 Dec 2026 20:43:16 GMT</pubDate>
-   <description>Tournoi 18 : vegeta bat goku par 205 victoires à 190, avec 605 nuls en 1000 parties.</description>
   </item>
  </channel>
 </rss>
