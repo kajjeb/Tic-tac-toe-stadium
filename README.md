@@ -21,6 +21,7 @@ There is no server and no database. The data format is in [doc/data-format.md](d
 | `models/` | The characters as GLB files (binary glTF): `fighter_red`, `fighter_blue` (rigged, with Walking, Running, Idle, Victory, Defeat clips) and seven `crowd_*` fan types. 2 MB in all. |
 | `tools/merge-clips.mjs` | Adds Meshy animation exports to a fighter file. |
 | `package.json` | Pins three.js and esbuild (the bundler) for the rebuild. |
+| `js/news.js` | Post-match interviews as newspaper entries, fed by data/journal.json on its own timer. |
 | `js/lines.js` | Announcer and interview lines, written in advance; the results pick one. |
 | `data/` | Tournament files from the gateway, plus `index.json`. The first file is a sample (`"sample": true`). |
 | `doc/data-format.md` | Every field of a tournament file. |

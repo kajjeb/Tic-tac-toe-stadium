@@ -47,4 +47,4 @@ One file per tournament, written by the gateway once and never changed afterward
 `{"format": 1, "latest": "2026/12/08/14.json", "files": [...]}`. Written by the GitHub Action (`.github/workflows/index.yml`, `tools/build-index.mjs`), so the gateway only ever adds one file.
 
 ## data/journal.json
-`{"format": 1, "entries": [...]}`: the last 50 tournaments, newest first, without the games: `file`, `tournament`, `start`, `end`, `winner` (name), `gameCount`, `standings` (names), `story`, `interview`. Written by the same Action; the page's Journal list reads it.
+`{"format": 1, "entries": [...]}`: the last 50 tournaments, newest first, without the games: `file`, `tournament`, `start`, `end`, `winner` (name), `gameCount`, `standings` (names), `story`, `interview` (`{name, streak, mood, text: {en, fr}}` taken from the winner's report; `null` for a tie or an older file). Written by the same Action. The page's Journal list and the newspaper-style interview feed (`js/news.js`, polls every minute, independent of the 3D replay) both read it.

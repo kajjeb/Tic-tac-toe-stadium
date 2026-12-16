@@ -31,13 +31,21 @@ writeFileSync(join(root, "index.json"), JSON.stringify({
 }, null, 1) + "\n");
 
 const name = (d, id) => (d.players.find((p) => p.id === id) || { name: id }).name;
+// The winner's interview for the page's newspaper feed: who spoke, their streak and mood,
+// and the text in both languages. null for a tie, for older files (no reports) and when
+// the gateway wrote no text; the page then falls back to the story.
+function interviewOf(d) {
+  const r = (d.reports || []).find((x) => x.id === d.winner);
+  if (!r || !r.text) return null;
+  return { name: name(d, d.winner), streak: r.streak ?? null, mood: r.mood ?? null, text: r.text };
+}
 const journal = use.slice(-MAX_JOURNAL).reverse().map(({ path, d }) => ({
   file: path, tournament: d.tournament, start: d.start, end: d.end,
   winner: d.winner ? name(d, d.winner) : null,
   gameCount: d.gameCount ?? d.games.length,
   standings: d.standings.map((s) => ({ name: name(d, s.id), won: s.won, drawn: s.drawn, lost: s.lost, missed: s.missed ?? null })),
   story: d.story || null,
-  interview: d.interview || null,
+  interview: interviewOf(d),
 }));
 writeFileSync(join(root, "journal.json"), JSON.stringify({ format: 1, entries: journal }, null, 1) + "\n");
 console.log(`index: ${use.length} tournament file(s); journal: ${journal.length} entries`);

@@ -1,6 +1,6 @@
 // Tic Tac Toe Stadium: loads the latest tournament and replays it in the 3D
 // arena (js/arena3d.js). This file runs the clock, the scoreboard, the
-// announcer, the fighter cards and the interview; the arena only draws.
+// announcer and the fighter cards; the arena only draws.
 // Data: data/index.json names the latest tournament file (see doc/data-format.md).
 
 const WIN_LINES = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
@@ -55,7 +55,6 @@ async function replay(data) {
   else say(line("endDraw", {}));
   arena.end(data.winner ? team(data.winner) : null);
   replayDone = true;
-  showInterview(data, name);
   showResults(data, name);
   await sleep(9000);
 }
@@ -99,22 +98,6 @@ async function showJournal() {
   } catch (e) { /* no journal file yet: leave the placeholder */ }
 }
 
-function showInterview(data, name) {
-  const q = $("interview");
-  // The winner's own words, written by the gateway (step 1f); older files have none.
-  const mine = (data.reports || []).find((r) => r.id === data.winner);
-  const said = mine && storyText(mine.text);
-  if (said) { q.textContent = `${name(data.winner).toUpperCase()}: “${said}”`; return; }
-  if (storyText(data.story)) { q.textContent = storyText(data.story); return; } // gateway's own words
-  if (!data.winner) { q.textContent = t("noChampion"); return; }
-  const rep = (data.reports || []).find((r) => r.id === data.winner) || {};
-  const top = data.standings[0], loser = data.standings.find((s) => s.id !== data.winner) || { id: "?" };
-  const gen = (data.players.find((p) => p.id === data.winner) || {}).generation || t("thousands");
-  const hot = (rep.mood ?? 0) > 50 || (rep.streak ?? 0) >= 2;
-  q.textContent = `${name(data.winner).toUpperCase()}: ` +
-    line(hot ? "interviewHot" : "interviewCalm", { ww: top.won, l: name(loser.id), gen });
-}
-
 function showCards(data) {
   const box = $("cards"); box.innerHTML = "";
   data.players.forEach((p, i) => {
@@ -137,10 +120,11 @@ function showCards(data) {
 // The announcer line changes with the next game.
 let lastData = null, replayDone = false, curGame = null;
 onLangChange = () => {
+  drawNews();                                 // news.js: the feed does not depend on a replay
   if (!lastData) return;
   const p = lastData.players, name = (id) => (p.find((q) => q.id === id) || { name: id }).name;
   showCards(lastData); showJournal();
-  if (replayDone) { showResults(lastData, name); showInterview(lastData, name); }
+  if (replayDone) { showResults(lastData, name); }
   $("tourney").textContent = t("tourney", { n: lastData.tournament });
   if (curGame) $("gameNo").textContent = t("gameNo", { n: curGame[0], m: curGame[1] });
 };
