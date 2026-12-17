@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/17/11.json",
+   "tournament": 10,
+   "start": "2026-12-17T11:45:45Z",
+   "end": "2026-12-17T11:54:21Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 270,
+     "drawn": 893,
+     "lost": 237,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 350,
+     "drawn": 1172,
+     "lost": 378,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 194,
+     "drawn": 540,
+     "lost": 166,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 157,
+     "drawn": 582,
+     "lost": 161,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 167,
+     "drawn": 537,
+     "lost": 196,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 10: Ibby is the champion after 3000 games among 5 players, beating Loza in the final.",
+    "fr": "Tournoi de la Puissance 10 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Loza en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 52,
+    "text": {
+     "en": "I would say I felt sorry for Loza, but I did not. 270 wins, 893 draws and 237 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
+     "fr": "Je dirais que Loza me fait pitié, mais non. 270 victoires, 893 nuls et 237 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/17/10.json",
    "tournament": 9,
    "start": "2026-12-17T10:45:45Z",
@@ -1864,35 +1922,6 @@
    "story": {
     "en": "Tournament 14: goku beat vegeta by 204 wins to 181, with 615 draws in 1000 games.",
     "fr": "Tournoi 14 : goku bat vegeta par 204 victoires à 181, avec 615 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/15/15.json",
-   "tournament": 13,
-   "start": "2026-12-15T15:40:41Z",
-   "end": "2026-12-15T15:43:14Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 211,
-     "drawn": 603,
-     "lost": 186,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 186,
-     "drawn": 603,
-     "lost": 211,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 13: goku beat vegeta by 211 wins to 186, with 603 draws in 1000 games.",
-    "fr": "Tournoi 13 : goku bat vegeta par 211 victoires à 186, avec 603 nuls en 1000 parties."
    },
    "interview": null
   }
