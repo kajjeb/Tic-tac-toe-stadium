@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/17/18.json",
+   "tournament": 17,
+   "start": "2026-12-17T18:45:45Z",
+   "end": "2026-12-17T18:53:41Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 323,
+     "drawn": 794,
+     "lost": 283,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 309,
+     "drawn": 784,
+     "lost": 307,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 259,
+     "drawn": 868,
+     "lost": 273,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 196,
+     "drawn": 504,
+     "lost": 200,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 160,
+     "drawn": 556,
+     "lost": 184,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 17: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 17 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 2,
+    "mood": 66,
+    "text": {
+     "en": "Write it down: the arena is mine, and Laea knows it. 323 wins, 794 draws and 283 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. The crowd loves me, and so do I.",
+     "fr": "Notez-le : l'arène est à moi, et Laea le sait. 323 victoires, 794 nuls et 283 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. La foule m'adore, et moi aussi."
+    }
+   }
+  },
+  {
    "file": "2026/12/17/17.json",
    "tournament": 16,
    "start": "2026-12-17T17:45:45Z",
@@ -2067,35 +2125,6 @@
    "story": {
     "en": "Tournament 21: goku beat vegeta by 208 wins to 193, with 599 draws in 1000 games.",
     "fr": "Tournoi 21 : goku bat vegeta par 208 victoires à 193, avec 599 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/15/22.json",
-   "tournament": 20,
-   "start": "2026-12-15T22:40:41Z",
-   "end": "2026-12-15T22:43:14Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 230,
-     "drawn": 568,
-     "lost": 202,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 202,
-     "drawn": 568,
-     "lost": 230,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 20: goku beat vegeta by 230 wins to 202, with 568 draws in 1000 games.",
-    "fr": "Tournoi 20 : goku bat vegeta par 230 victoires à 202, avec 568 nuls en 1000 parties."
    },
    "interview": null
   }
