@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/17/20.json",
+   "tournament": 19,
+   "start": "2026-12-17T20:45:44Z",
+   "end": "2026-12-17T20:53:46Z",
+   "winner": "Laea",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 301,
+     "drawn": 844,
+     "lost": 255,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 279,
+     "drawn": 831,
+     "lost": 290,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 277,
+     "drawn": 852,
+     "lost": 271,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 175,
+     "drawn": 533,
+     "lost": 192,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 157,
+     "drawn": 562,
+     "lost": 181,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 19: Laea is the champion after 3000 games among 5 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 19 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 1,
+    "mood": 55,
+    "text": {
+     "en": "My power level is over 9000, Geta. 301 wins, 844 draws and 255 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. The crowd loves me, and so do I.",
+     "fr": "Mon niveau de puissance dépasse 9000, Geta. 301 victoires, 844 nuls et 255 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. La foule m'adore, et moi aussi."
+    }
+   }
+  },
+  {
    "file": "2026/12/17/19.json",
    "tournament": 18,
    "start": "2026-12-17T19:45:45Z",
@@ -2125,35 +2183,6 @@
    "story": {
     "en": "Tournament 23: goku beat vegeta by 206 wins to 194, with 600 draws in 1000 games.",
     "fr": "Tournoi 23 : goku bat vegeta par 206 victoires à 194, avec 600 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/16/00.json",
-   "tournament": 22,
-   "start": "2026-12-16T00:40:41Z",
-   "end": "2026-12-16T00:43:18Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 208,
-     "drawn": 609,
-     "lost": 183,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 183,
-     "drawn": 609,
-     "lost": 208,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 22: goku beat vegeta by 208 wins to 183, with 609 draws in 1000 games.",
-    "fr": "Tournoi 22 : goku bat vegeta par 208 victoires à 183, avec 609 nuls en 1000 parties."
    },
    "interview": null
   }
