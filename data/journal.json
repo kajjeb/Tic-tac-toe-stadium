@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/17/15.json",
+   "tournament": 14,
+   "start": "2026-12-17T15:45:44Z",
+   "end": "2026-12-17T15:53:56Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 424,
+     "drawn": 1118,
+     "lost": 358,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 278,
+     "drawn": 850,
+     "lost": 272,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 171,
+     "drawn": 570,
+     "lost": 159,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 172,
+     "drawn": 552,
+     "lost": 176,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 123,
+     "drawn": 574,
+     "lost": 203,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 14: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 14 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 2,
+    "mood": 72,
+    "text": {
+     "en": "Resistance is futile, Laea. 424 wins, 1118 draws and 358 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Bring your best. It will not be enough.",
+     "fr": "La résistance est inutile, Laea. 424 victoires, 1118 nuls et 358 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/17/14.json",
    "tournament": 13,
    "start": "2026-12-17T14:45:45Z",
@@ -1980,35 +2038,6 @@
    "story": {
     "en": "Tournament 18: vegeta beat goku by 205 wins to 190, with 605 draws in 1000 games.",
     "fr": "Tournoi 18 : vegeta bat goku par 205 victoires à 190, avec 605 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/15/19.json",
-   "tournament": 17,
-   "start": "2026-12-15T19:40:41Z",
-   "end": "2026-12-15T19:43:16Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 217,
-     "drawn": 592,
-     "lost": 191,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 191,
-     "drawn": 592,
-     "lost": 217,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 17: goku beat vegeta by 217 wins to 191, with 592 draws in 1000 games.",
-    "fr": "Tournoi 17 : goku bat vegeta par 217 victoires à 191, avec 592 nuls en 1000 parties."
    },
    "interview": null
   }

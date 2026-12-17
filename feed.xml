@@ -6,7 +6,14 @@
   <atom:link href="https://kajjeb.github.io/tic-tac-toe-stadium/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tournament results from two evolving ESP32 brains.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 14:53:45 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 15:53:56 GMT</lastBuildDate>
+  <item>
+   <title>Tournament 14: Ibby wins (Ibby 424 – Laea 278 – Geza 171 – Geta 172 – Loza 123)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/17/15.json</guid>
+   <pubDate>Thu, 17 Dec 2026 15:53:56 GMT</pubDate>
+   <description>Tournament of Power 14: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.</description>
+  </item>
   <item>
    <title>Tournament 13: Ibby wins (Ibby 285 – Laea 286 – Geza 290 – Loza 168 – Geta 166)</title>
    <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
@@ -209,13 +216,6 @@
    <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/16/15.json</guid>
    <pubDate>Wed, 16 Dec 2026 15:52:56 GMT</pubDate>
    <description>Tournament 2: vegeta beat goku by 212 wins to 209, with 579 draws in 1000 games.</description>
-  </item>
-  <item>
-   <title>Tournament 36: vegeta wins (vegeta 221 – goku 203)</title>
-   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
-   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/16/14.json</guid>
-   <pubDate>Wed, 16 Dec 2026 14:43:20 GMT</pubDate>
-   <description>Tournament 36: vegeta beat goku by 221 wins to 203, with 576 draws in 1000 games.</description>
   </item>
  </channel>
 </rss>
