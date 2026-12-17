@@ -6,7 +6,14 @@
   <atom:link href="https://kajjeb.github.io/tic-tac-toe-stadium/feed-fr.xml" rel="self" type="application/rss+xml"/>
   <description>Résultats des tournois de deux cerveaux ESP32 qui évoluent.</description>
   <language>fr</language>
-  <lastBuildDate>Thu, 17 Dec 2026 04:54:22 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 05:54:32 GMT</lastBuildDate>
+  <item>
+   <title>Tournoi 4 : Geza gagne (Geza 347 – Geta 359 – Laea 163 – Ibby 174 – Loza 141)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/17/05.json</guid>
+   <pubDate>Thu, 17 Dec 2026 05:54:32 GMT</pubDate>
+   <description>Tournoi de la Puissance 4 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale.</description>
+  </item>
   <item>
    <title>Tournoi 3 : Geza gagne (Geza 357 – Geta 277 – Ibby 275 – Laea 170 – Loza 186)</title>
    <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
@@ -209,13 +216,6 @@
    <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/16/06.json</guid>
    <pubDate>Wed, 16 Dec 2026 06:43:17 GMT</pubDate>
    <description>Tournoi 28 : goku bat vegeta par 225 victoires à 196, avec 579 nuls en 1000 parties.</description>
-  </item>
-  <item>
-   <title>Tournoi 27 : goku gagne (goku 224 – vegeta 175)</title>
-   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
-   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/16/05.json</guid>
-   <pubDate>Wed, 16 Dec 2026 05:43:14 GMT</pubDate>
-   <description>Tournoi 27 : goku bat vegeta par 224 victoires à 175, avec 601 nuls en 1000 parties.</description>
   </item>
  </channel>
 </rss>

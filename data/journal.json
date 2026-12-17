@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/17/05.json",
+   "tournament": 4,
+   "start": "2026-12-17T05:45:45Z",
+   "end": "2026-12-17T05:54:32Z",
+   "winner": "Geza",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Geza",
+     "won": 347,
+     "drawn": 808,
+     "lost": 245,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 359,
+     "drawn": 1180,
+     "lost": 361,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 163,
+     "drawn": 565,
+     "lost": 172,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 174,
+     "drawn": 520,
+     "lost": 206,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 141,
+     "drawn": 559,
+     "lost": 200,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 4: Geza is the champion after 3000 games among 5 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 4 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Geza",
+    "streak": 3,
+    "mood": 97,
+    "text": {
+     "en": "I am going to be King of the Pirates, and Geta just watched me start. 347 wins, 808 draws and 245 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. Who wants to try next?",
+     "fr": "Je serai le Roi des Pirates, et Geta vient de me voir commencer. 347 victoires, 808 nuls et 245 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/17/04.json",
    "tournament": 3,
    "start": "2026-12-17T04:45:45Z",
@@ -1690,35 +1748,6 @@
    "story": {
     "en": "Tournament 8: goku beat vegeta by 216 wins to 189, with 595 draws in 1000 games.",
     "fr": "Tournoi 8 : goku bat vegeta par 216 victoires à 189, avec 595 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/15/09.json",
-   "tournament": 7,
-   "start": "2026-12-15T09:40:41Z",
-   "end": "2026-12-15T09:43:19Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 209,
-     "drawn": 593,
-     "lost": 198,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 198,
-     "drawn": 593,
-     "lost": 209,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 7: goku beat vegeta by 209 wins to 198, with 593 draws in 1000 games.",
-    "fr": "Tournoi 7 : goku bat vegeta par 209 victoires à 198, avec 593 nuls en 1000 parties."
    },
    "interview": null
   }
