@@ -2,6 +2,56 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/17/00.json",
+   "tournament": 1,
+   "start": "2026-12-17T00:53:42Z",
+   "end": "2026-12-17T00:54:54Z",
+   "winner": null,
+   "gameCount": 421,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 55,
+     "drawn": 123,
+     "lost": 22,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 29,
+     "drawn": 139,
+     "lost": 32,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 31,
+     "drawn": 92,
+     "lost": 77,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 40,
+     "drawn": 58,
+     "lost": 23,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 19,
+     "drawn": 82,
+     "lost": 20,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 1: 5 players, 421 games, cut short before a champion could be crowned.",
+    "fr": "Tournoi de la Puissance 1 : 5 joueurs, 421 parties, interrompu avant le sacre d'un champion."
+   },
+   "interview": null
+  },
+  {
    "file": "2026/12/16/23.json",
    "tournament": 1,
    "start": "2026-12-16T23:51:14Z",
@@ -1553,35 +1603,6 @@
    "story": {
     "en": "Tournament 3: vegeta beat goku by 210 wins to 196, with 594 draws in 1000 games.",
     "fr": "Tournoi 3 : vegeta bat goku par 210 victoires à 196, avec 594 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/15/04.json",
-   "tournament": 2,
-   "start": "2026-12-15T04:40:41Z",
-   "end": "2026-12-15T04:43:19Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 218,
-     "drawn": 585,
-     "lost": 197,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 197,
-     "drawn": 585,
-     "lost": 218,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 2: goku beat vegeta by 218 wins to 197, with 585 draws in 1000 games.",
-    "fr": "Tournoi 2 : goku bat vegeta par 218 victoires à 197, avec 585 nuls en 1000 parties."
    },
    "interview": null
   }
