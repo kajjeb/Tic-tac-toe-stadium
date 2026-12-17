@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/17/06.json",
+   "tournament": 5,
+   "start": "2026-12-17T06:45:45Z",
+   "end": "2026-12-17T06:54:21Z",
+   "winner": "Geza",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Geza",
+     "won": 319,
+     "drawn": 813,
+     "lost": 268,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 303,
+     "drawn": 806,
+     "lost": 291,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 250,
+     "drawn": 888,
+     "lost": 262,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 164,
+     "drawn": 546,
+     "lost": 190,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 147,
+     "drawn": 581,
+     "lost": 172,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 5: Geza is the champion after 3000 games among 5 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 5 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Geza",
+    "streak": 4,
+    "mood": 100,
+    "text": {
+     "en": "It is over, Geta. I have the high ground. 319 wins, 813 draws and 268 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 4 tournaments in a row. Who wants to try next?",
+     "fr": "C'est terminé, Geta. J'ai l'avantage du terrain. 319 victoires, 813 nuls et 268 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 4 tournois d'affilée. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/17/05.json",
    "tournament": 4,
    "start": "2026-12-17T05:45:45Z",
@@ -1719,35 +1777,6 @@
    "story": {
     "en": "Tournament 9: goku beat vegeta by 203 wins to 196, with 601 draws in 1000 games.",
     "fr": "Tournoi 9 : goku bat vegeta par 203 victoires à 196, avec 601 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/15/10.json",
-   "tournament": 8,
-   "start": "2026-12-15T10:40:42Z",
-   "end": "2026-12-15T10:43:19Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 216,
-     "drawn": 595,
-     "lost": 189,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 189,
-     "drawn": 595,
-     "lost": 216,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 8: goku beat vegeta by 216 wins to 189, with 595 draws in 1000 games.",
-    "fr": "Tournoi 8 : goku bat vegeta par 216 victoires à 189, avec 595 nuls en 1000 parties."
    },
    "interview": null
   }
