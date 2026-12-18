@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/18/23.json",
+   "tournament": 26,
+   "start": "2026-12-18T23:06:09Z",
+   "end": "2026-12-18T23:14:07Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 304,
+     "drawn": 852,
+     "lost": 244,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 273,
+     "drawn": 842,
+     "lost": 285,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 247,
+     "drawn": 884,
+     "lost": 269,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 173,
+     "drawn": 555,
+     "lost": 172,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 155,
+     "drawn": 563,
+     "lost": 182,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 26: Ibby is the champion after 3000 games among 5 players, beating Loza in the final.",
+    "fr": "Tournoi de la Puissance 26 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Loza en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 2,
+    "mood": 74,
+    "text": {
+     "en": "I would say I felt sorry for Loza, but I did not. 304 wins, 852 draws and 244 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. I'll be back.",
+     "fr": "Je dirais que Loza me fait pitié, mais non. 304 victoires, 852 nuls et 244 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Je reviendrai."
+    }
+   }
+  },
+  {
    "file": "2026/12/18/22.json",
    "tournament": 25,
    "start": "2026-12-18T22:06:09Z",
@@ -2783,43 +2841,6 @@
     "text": {
      "en": "My power level is over 9000, Loza. 214 wins, 596 draws and 190 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
      "fr": "Mon niveau de puissance dépasse 9000, Loza. 214 victoires, 596 nuls et 190 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
-    }
-   }
-  },
-  {
-   "file": "2026/12/16/20.json",
-   "tournament": 2,
-   "start": "2026-12-16T20:58:21Z",
-   "end": "2026-12-16T21:01:40Z",
-   "winner": "Loza",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "Loza",
-     "won": 204,
-     "drawn": 622,
-     "lost": 174,
-     "missed": 1
-    },
-    {
-     "name": "Ibby",
-     "won": 174,
-     "drawn": 622,
-     "lost": 204,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 2: Loza beat Ibby by 204 wins to 174, with 622 draws in 1000 games.",
-    "fr": "Tournoi 2 : Loza bat Ibby par 204 victoires à 174, avec 622 nuls en 1000 parties."
-   },
-   "interview": {
-    "name": "Loza",
-    "streak": 1,
-    "mood": 28,
-    "text": {
-     "en": "I would say I felt sorry for Ibby, but I did not. 204 wins, 622 draws and 174 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
-     "fr": "Je dirais que Ibby me fait pitié, mais non. 204 victoires, 622 nuls et 174 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
   }
