@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/18/01.json",
+   "tournament": 4,
+   "start": "2026-12-18T01:06:09Z",
+   "end": "2026-12-18T01:14:12Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 304,
+     "drawn": 819,
+     "lost": 277,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 414,
+     "drawn": 1109,
+     "lost": 377,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 173,
+     "drawn": 547,
+     "lost": 180,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 181,
+     "drawn": 515,
+     "lost": 204,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 159,
+     "drawn": 548,
+     "lost": 193,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 4: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 4 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 20,
+    "text": {
+     "en": "I am going to be King of the Pirates, and Laea just watched me start. 304 wins, 819 draws and 277 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "Je serai le Roi des Pirates, et Laea vient de me voir commencer. 304 victoires, 819 nuls et 277 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/18/00.json",
    "tournament": 3,
    "start": "2026-12-18T00:06:09Z",
@@ -2241,35 +2299,6 @@
    "story": {
     "en": "Tournament 27: goku beat vegeta by 224 wins to 175, with 601 draws in 1000 games.",
     "fr": "Tournoi 27 : goku bat vegeta par 224 victoires à 175, avec 601 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/16/04.json",
-   "tournament": 26,
-   "start": "2026-12-16T04:40:41Z",
-   "end": "2026-12-16T04:43:16Z",
-   "winner": "vegeta",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "vegeta",
-     "won": 225,
-     "drawn": 580,
-     "lost": 195,
-     "missed": 0
-    },
-    {
-     "name": "goku",
-     "won": 195,
-     "drawn": 580,
-     "lost": 225,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 26: vegeta beat goku by 225 wins to 195, with 580 draws in 1000 games.",
-    "fr": "Tournoi 26 : vegeta bat goku par 225 victoires à 195, avec 580 nuls en 1000 parties."
    },
    "interview": null
   }
