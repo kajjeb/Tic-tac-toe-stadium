@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/18/13.json",
+   "tournament": 16,
+   "start": "2026-12-18T13:06:08Z",
+   "end": "2026-12-18T13:14:13Z",
+   "winner": "Loza",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Loza",
+     "won": 376,
+     "drawn": 1162,
+     "lost": 362,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 268,
+     "drawn": 850,
+     "lost": 282,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 184,
+     "drawn": 544,
+     "lost": 172,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 177,
+     "drawn": 554,
+     "lost": 169,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 168,
+     "drawn": 544,
+     "lost": 188,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 16: Loza is the champion after 3000 games among 5 players, beating Ibby in the final.",
+    "fr": "Tournoi de la Puissance 16 : Loza est sacré champion après 3000 parties entre 5 joueurs, en battant Ibby en finale."
+   },
+   "interview": {
+    "name": "Loza",
+    "streak": 1,
+    "mood": 12,
+    "text": {
+     "en": "A good day's work against Ibby. 376 wins, 1162 draws and 362 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. I will keep learning.",
+     "fr": "Une bonne journée de travail contre Ibby. 376 victoires, 1162 nuls et 362 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je continue d'apprendre."
+    }
+   }
+  },
+  {
    "file": "2026/12/18/12.json",
    "tournament": 15,
    "start": "2026-12-18T12:06:09Z",
@@ -2573,43 +2631,6 @@
     "text": {
      "en": "That was close, and goku deserves credit. 209 wins, 594 draws and 197 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. I will train harder before the next one.",
      "fr": "C'était serré, et goku mérite du crédit. 209 victoires, 594 nuls et 197 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je m'entraînerai plus avant la prochaine."
-    }
-   }
-  },
-  {
-   "file": "2026/12/16/15.json",
-   "tournament": 2,
-   "start": "2026-12-16T15:50:18Z",
-   "end": "2026-12-16T15:52:56Z",
-   "winner": "vegeta",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "vegeta",
-     "won": 212,
-     "drawn": 579,
-     "lost": 209,
-     "missed": 0
-    },
-    {
-     "name": "goku",
-     "won": 209,
-     "drawn": 579,
-     "lost": 212,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 2: vegeta beat goku by 212 wins to 209, with 579 draws in 1000 games.",
-    "fr": "Tournoi 2 : vegeta bat goku par 212 victoires à 209, avec 579 nuls en 1000 parties."
-   },
-   "interview": {
-    "name": "vegeta",
-    "streak": 1,
-    "mood": null,
-    "text": {
-     "en": "Luck helped a little against goku, I admit it. 212 wins, 579 draws and 209 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. I will train harder before the next one.",
-     "fr": "La chance m'a un peu aidé contre goku, je l'avoue. 212 victoires, 579 nuls et 209 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je m'entraînerai plus avant la prochaine."
     }
    }
   }
