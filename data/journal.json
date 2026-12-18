@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/18/02.json",
+   "tournament": 5,
+   "start": "2026-12-18T02:06:09Z",
+   "end": "2026-12-18T02:14:17Z",
+   "winner": "Geta",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 319,
+     "drawn": 830,
+     "lost": 251,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 277,
+     "drawn": 856,
+     "lost": 267,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 269,
+     "drawn": 830,
+     "lost": 301,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 159,
+     "drawn": 569,
+     "lost": 172,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 162,
+     "drawn": 543,
+     "lost": 195,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 5: Geta is the champion after 3000 games among 5 players, beating Ibby in the final.",
+    "fr": "Tournoi de la Puissance 5 : Geta est sacré champion après 3000 parties entre 5 joueurs, en battant Ibby en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 1,
+    "mood": 24,
+    "text": {
+     "en": "It is over, Ibby. I have the high ground. 319 wins, 830 draws and 251 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "C'est terminé, Ibby. J'ai l'avantage du terrain. 319 victoires, 830 nuls et 251 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/18/01.json",
    "tournament": 4,
    "start": "2026-12-18T01:06:09Z",
@@ -2270,35 +2328,6 @@
    "story": {
     "en": "Tournament 28: goku beat vegeta by 225 wins to 196, with 579 draws in 1000 games.",
     "fr": "Tournoi 28 : goku bat vegeta par 225 victoires à 196, avec 579 nuls en 1000 parties."
-   },
-   "interview": null
-  },
-  {
-   "file": "2026/12/16/05.json",
-   "tournament": 27,
-   "start": "2026-12-16T05:40:41Z",
-   "end": "2026-12-16T05:43:14Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 224,
-     "drawn": 601,
-     "lost": 175,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 175,
-     "drawn": 601,
-     "lost": 224,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 27: goku beat vegeta by 224 wins to 175, with 601 draws in 1000 games.",
-    "fr": "Tournoi 27 : goku bat vegeta par 224 victoires à 175, avec 601 nuls en 1000 parties."
    },
    "interview": null
   }
