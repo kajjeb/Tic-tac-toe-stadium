@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/18/10.json",
+   "tournament": 13,
+   "start": "2026-12-18T10:06:09Z",
+   "end": "2026-12-18T10:14:11Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 276,
+     "drawn": 864,
+     "lost": 260,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 360,
+     "drawn": 1178,
+     "lost": 362,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 169,
+     "drawn": 561,
+     "lost": 170,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 173,
+     "drawn": 549,
+     "lost": 178,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 166,
+     "drawn": 560,
+     "lost": 174,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 13: Ibby is the champion after 3000 games among 5 players, beating Geza in the final.",
+    "fr": "Tournoi de la Puissance 13 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Geza en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 32,
+    "text": {
+     "en": "It is over, Geza. I have the high ground. 276 wins, 864 draws and 260 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
+     "fr": "C'est terminé, Geza. J'ai l'avantage du terrain. 276 victoires, 864 nuls et 260 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/18/09.json",
    "tournament": 12,
    "start": "2026-12-18T09:06:09Z",
@@ -2504,35 +2562,6 @@
      "fr": "C'était serré, et vegeta mérite du crédit. 198 victoires, 605 nuls et 197 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je m'entraînerai plus avant la prochaine."
     }
    }
-  },
-  {
-   "file": "2026/12/16/13.json",
-   "tournament": 35,
-   "start": "2026-12-16T13:40:41Z",
-   "end": "2026-12-16T13:43:19Z",
-   "winner": "vegeta",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "vegeta",
-     "won": 211,
-     "drawn": 588,
-     "lost": 201,
-     "missed": 0
-    },
-    {
-     "name": "goku",
-     "won": 201,
-     "drawn": 588,
-     "lost": 211,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 35: vegeta beat goku by 211 wins to 201, with 588 draws in 1000 games.",
-    "fr": "Tournoi 35 : vegeta bat goku par 211 victoires à 201, avec 588 nuls en 1000 parties."
-   },
-   "interview": null
   }
  ]
 }
