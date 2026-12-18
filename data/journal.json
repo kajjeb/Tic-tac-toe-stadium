@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/18/16.json",
+   "tournament": 19,
+   "start": "2026-12-18T16:06:09Z",
+   "end": "2026-12-18T16:14:16Z",
+   "winner": "Laea",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 282,
+     "drawn": 877,
+     "lost": 241,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 283,
+     "drawn": 832,
+     "lost": 285,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 267,
+     "drawn": 842,
+     "lost": 291,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 173,
+     "drawn": 551,
+     "lost": 176,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 162,
+     "drawn": 564,
+     "lost": 174,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 19: Laea is the champion after 3000 games among 5 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 19 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 2,
+    "mood": 72,
+    "text": {
+     "en": "My power level is over 9000, Geta. 282 wins, 877 draws and 241 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. The crowd loves me, and so do I.",
+     "fr": "Mon niveau de puissance dépasse 9000, Geta. 282 victoires, 877 nuls et 241 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. La foule m'adore, et moi aussi."
+    }
+   }
+  },
+  {
    "file": "2026/12/18/15.json",
    "tournament": 18,
    "start": "2026-12-18T15:06:09Z",
@@ -2636,43 +2694,6 @@
     "text": {
      "en": "Luck helped a little against vegeta, I admit it. 194 wins, 620 draws and 186 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. I will train harder before the next one.",
      "fr": "La chance m'a un peu aidé contre vegeta, je l'avoue. 194 victoires, 620 nuls et 186 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je m'entraînerai plus avant la prochaine."
-    }
-   }
-  },
-  {
-   "file": "2026/12/16/1631.json",
-   "tournament": 1,
-   "start": "2026-12-16T16:31:40Z",
-   "end": "2026-12-16T16:34:17Z",
-   "winner": "vegeta",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "vegeta",
-     "won": 226,
-     "drawn": 587,
-     "lost": 187,
-     "missed": 0
-    },
-    {
-     "name": "goku",
-     "won": 187,
-     "drawn": 587,
-     "lost": 226,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 1: vegeta beat goku by 226 wins to 187, with 587 draws in 1000 games.",
-    "fr": "Tournoi 1 : vegeta bat goku par 226 victoires à 187, avec 587 nuls en 1000 parties."
-   },
-   "interview": {
-    "name": "vegeta",
-    "streak": 1,
-    "mood": 40,
-    "text": {
-     "en": "Write it down: the arena is mine, and goku knows it. 226 wins, 587 draws and 187 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
-     "fr": "Notez-le : l'arène est à moi, et goku le sait. 226 victoires, 587 nuls et 187 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
   }
