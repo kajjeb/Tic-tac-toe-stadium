@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/18/11.json",
+   "tournament": 14,
+   "start": "2026-12-18T11:06:09Z",
+   "end": "2026-12-18T11:14:06Z",
+   "winner": "Geta",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 312,
+     "drawn": 821,
+     "lost": 267,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 285,
+     "drawn": 832,
+     "lost": 283,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 272,
+     "drawn": 836,
+     "lost": 292,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 180,
+     "drawn": 539,
+     "lost": 181,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 175,
+     "drawn": 524,
+     "lost": 201,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 14: Geta is the champion after 3000 games among 5 players, beating Loza in the final.",
+    "fr": "Tournoi de la Puissance 14 : Geta est sacré champion après 3000 parties entre 5 joueurs, en battant Loza en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 1,
+    "mood": 43,
+    "text": {
+     "en": "Resistance is futile, Loza. 312 wins, 821 draws and 267 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
+     "fr": "La résistance est inutile, Loza. 312 victoires, 821 nuls et 267 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/18/10.json",
    "tournament": 13,
    "start": "2026-12-18T10:06:09Z",
@@ -2525,43 +2583,6 @@
     "fr": "Tournoi 36 : vegeta bat goku par 221 victoires à 203, avec 576 nuls en 1000 parties."
    },
    "interview": null
-  },
-  {
-   "file": "2026/12/16/1435.json",
-   "tournament": 1,
-   "start": "2026-12-16T14:35:03Z",
-   "end": "2026-12-16T14:37:42Z",
-   "winner": "goku",
-   "gameCount": 1000,
-   "standings": [
-    {
-     "name": "goku",
-     "won": 198,
-     "drawn": 605,
-     "lost": 197,
-     "missed": 0
-    },
-    {
-     "name": "vegeta",
-     "won": 197,
-     "drawn": 605,
-     "lost": 198,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament 1: goku beat vegeta by 198 wins to 197, with 605 draws in 1000 games.",
-    "fr": "Tournoi 1 : goku bat vegeta par 198 victoires à 197, avec 605 nuls en 1000 parties."
-   },
-   "interview": {
-    "name": "goku",
-    "streak": 1,
-    "mood": null,
-    "text": {
-     "en": "That was close, and vegeta deserves credit. 198 wins, 605 draws and 197 losses in 1000 games. I like to open in the centre. Quickest win: 5 moves. I will train harder before the next one.",
-     "fr": "C'était serré, et vegeta mérite du crédit. 198 victoires, 605 nuls et 197 défaites en 1000 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je m'entraînerai plus avant la prochaine."
-    }
-   }
   }
  ]
 }
