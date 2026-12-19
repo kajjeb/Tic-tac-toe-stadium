@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/19/01.json",
+   "tournament": 28,
+   "start": "2026-12-19T01:06:08Z",
+   "end": "2026-12-19T01:14:04Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 293,
+     "drawn": 868,
+     "lost": 239,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 267,
+     "drawn": 871,
+     "lost": 262,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 276,
+     "drawn": 832,
+     "lost": 292,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 162,
+     "drawn": 563,
+     "lost": 175,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 168,
+     "drawn": 534,
+     "lost": 198,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 28: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 28 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 59,
+    "text": {
+     "en": "I am going to be King of the Pirates, and Laea just watched me start. 293 wins, 868 draws and 239 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
+     "fr": "Je serai le Roi des Pirates, et Laea vient de me voir commencer. 293 victoires, 868 nuls et 239 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
+    }
+   }
+  },
+  {
    "file": "2026/12/19/00.json",
    "tournament": 27,
    "start": "2026-12-19T00:06:09Z",
@@ -2818,50 +2876,6 @@
     "text": {
      "en": "Write it down: the arena is mine, and Loza knows it. 276 wins, 715 draws and 209 losses in 1200 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
      "fr": "Notez-le : l'arène est à moi, et Loza le sait. 276 victoires, 715 nuls et 209 défaites en 1200 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
-    }
-   }
-  },
-  {
-   "file": "2026/12/16/22.json",
-   "tournament": 4,
-   "start": "2026-12-16T22:41:58Z",
-   "end": "2026-12-16T22:45:22Z",
-   "winner": "Ibby",
-   "gameCount": 1300,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 345,
-     "drawn": 690,
-     "lost": 165,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 158,
-     "drawn": 422,
-     "lost": 120,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 56,
-     "drawn": 370,
-     "lost": 274,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 4: Ibby is the champion after 1300 games among 3 players, beating Loza in the final.",
-    "fr": "Tournoi de la Puissance 4 : Ibby est sacré champion après 1300 parties entre 3 joueurs, en battant Loza en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 2,
-    "mood": 60,
-    "text": {
-     "en": "I am going to be King of the Pirates, and Loza just watched me start. 345 wins, 690 draws and 165 losses in 1200 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Who wants to try next?",
-     "fr": "Je serai le Roi des Pirates, et Loza vient de me voir commencer. 345 victoires, 690 nuls et 165 défaites en 1200 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Qui veut essayer ensuite ?"
     }
    }
   }
