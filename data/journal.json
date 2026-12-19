@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/19/22.json",
+   "tournament": 49,
+   "start": "2026-12-19T22:06:08Z",
+   "end": "2026-12-19T22:14:33Z",
+   "winner": "Loza",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Loza",
+     "won": 393,
+     "drawn": 1128,
+     "lost": 379,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 272,
+     "drawn": 861,
+     "lost": 267,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 171,
+     "drawn": 559,
+     "lost": 170,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 161,
+     "drawn": 574,
+     "lost": 165,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 178,
+     "drawn": 528,
+     "lost": 194,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 49: Loza is the champion after 3000 games among 5 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 49 : Loza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Loza",
+    "streak": 2,
+    "mood": 20,
+    "text": {
+     "en": "Write it down: the arena is mine, and Geta knows it. 393 wins, 1128 draws and 379 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Call me the chosen one of tic-tac-toe.",
+     "fr": "Notez-le : l'arène est à moi, et Geta le sait. 393 victoires, 1128 nuls et 379 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Appelez-moi l'élu du morpion."
+    }
+   }
+  },
+  {
    "file": "2026/12/19/21.json",
    "tournament": 48,
    "start": "2026-12-19T21:06:08Z",
@@ -2840,64 +2898,6 @@
     "text": {
      "en": "My power level is over 9000, Geta. 301 wins, 844 draws and 255 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. The crowd loves me, and so do I.",
      "fr": "Mon niveau de puissance dépasse 9000, Geta. 301 victoires, 844 nuls et 255 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. La foule m'adore, et moi aussi."
-    }
-   }
-  },
-  {
-   "file": "2026/12/17/19.json",
-   "tournament": 18,
-   "start": "2026-12-17T19:45:45Z",
-   "end": "2026-12-17T19:53:42Z",
-   "winner": "Ibby",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 283,
-     "drawn": 869,
-     "lost": 248,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 373,
-     "drawn": 1148,
-     "lost": 379,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 189,
-     "drawn": 535,
-     "lost": 176,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 153,
-     "drawn": 571,
-     "lost": 176,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 164,
-     "drawn": 553,
-     "lost": 183,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 18: Ibby is the champion after 3000 games among 5 players, beating Geza in the final.",
-    "fr": "Tournoi de la Puissance 18 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Geza en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 3,
-    "mood": 92,
-    "text": {
-     "en": "I would say I felt sorry for Geza, but I did not. 283 wins, 869 draws and 248 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. The crowd loves me, and so do I.",
-     "fr": "Je dirais que Geza me fait pitié, mais non. 283 victoires, 869 nuls et 248 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. La foule m'adore, et moi aussi."
     }
    }
   }
