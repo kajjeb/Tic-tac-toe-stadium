@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/19/08.json",
+   "tournament": 35,
+   "start": "2026-12-19T08:06:08Z",
+   "end": "2026-12-19T08:14:07Z",
+   "winner": "Laea",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 317,
+     "drawn": 806,
+     "lost": 277,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 387,
+     "drawn": 1137,
+     "lost": 376,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 173,
+     "drawn": 553,
+     "lost": 174,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 180,
+     "drawn": 532,
+     "lost": 188,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 154,
+     "drawn": 550,
+     "lost": 196,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 35: Laea is the champion after 3000 games among 5 players, beating Ibby in the final.",
+    "fr": "Tournoi de la Puissance 35 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Ibby en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 2,
+    "mood": 57,
+    "text": {
+     "en": "My power level is over 9000, Ibby. 317 wins, 806 draws and 277 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. That was only the warm-up. Wait for the main event.",
+     "fr": "Mon niveau de puissance dépasse 9000, Ibby. 317 victoires, 806 nuls et 277 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Ce n'était que l'échauffement. Attendez le grand final."
+    }
+   }
+  },
+  {
    "file": "2026/12/19/07.json",
    "tournament": 34,
    "start": "2026-12-19T07:06:08Z",
@@ -2840,64 +2898,6 @@
     "text": {
      "en": "It is over, Geta. I have the high ground. 319 wins, 813 draws and 268 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 4 tournaments in a row. Who wants to try next?",
      "fr": "C'est terminé, Geta. J'ai l'avantage du terrain. 319 victoires, 813 nuls et 268 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 4 tournois d'affilée. Qui veut essayer ensuite ?"
-    }
-   }
-  },
-  {
-   "file": "2026/12/17/05.json",
-   "tournament": 4,
-   "start": "2026-12-17T05:45:45Z",
-   "end": "2026-12-17T05:54:32Z",
-   "winner": "Geza",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Geza",
-     "won": 347,
-     "drawn": 808,
-     "lost": 245,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 359,
-     "drawn": 1180,
-     "lost": 361,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 163,
-     "drawn": 565,
-     "lost": 172,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 174,
-     "drawn": 520,
-     "lost": 206,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 141,
-     "drawn": 559,
-     "lost": 200,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 4: Geza is the champion after 3000 games among 5 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 4 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Geza",
-    "streak": 3,
-    "mood": 97,
-    "text": {
-     "en": "I am going to be King of the Pirates, and Geta just watched me start. 347 wins, 808 draws and 245 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. Who wants to try next?",
-     "fr": "Je serai le Roi des Pirates, et Geta vient de me voir commencer. 347 victoires, 808 nuls et 245 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Qui veut essayer ensuite ?"
     }
    }
   }
