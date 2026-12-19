@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/19/04.json",
+   "tournament": 31,
+   "start": "2026-12-19T04:06:09Z",
+   "end": "2026-12-19T04:14:05Z",
+   "winner": "Geta",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 305,
+     "drawn": 808,
+     "lost": 287,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 386,
+     "drawn": 1132,
+     "lost": 382,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 184,
+     "drawn": 534,
+     "lost": 182,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 183,
+     "drawn": 533,
+     "lost": 184,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 175,
+     "drawn": 527,
+     "lost": 198,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 31: Geta is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 31 : Geta est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 1,
+    "mood": 5,
+    "text": {
+     "en": "Training pays off, even against Laea. 305 wins, 808 draws and 287 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Every game is a lesson.",
+     "fr": "L'entraînement paie, même contre Laea. 305 victoires, 808 nuls et 287 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Chaque partie est une leçon."
+    }
+   }
+  },
+  {
    "file": "2026/12/19/03.json",
    "tournament": 30,
    "start": "2026-12-19T03:06:09Z",
@@ -2840,64 +2898,6 @@
     "text": {
      "en": "Write it down: the arena is mine, and Geta knows it. 430 wins, 683 draws and 287 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
      "fr": "Notez-le : l'arène est à moi, et Geta le sait. 430 victoires, 683 nuls et 287 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
-    }
-   }
-  },
-  {
-   "file": "2026/12/17/0056.json",
-   "tournament": 2,
-   "start": "2026-12-17T00:56:50Z",
-   "end": "2026-12-17T01:05:18Z",
-   "winner": "Geta",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Geta",
-     "won": 306,
-     "drawn": 961,
-     "lost": 133,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 206,
-     "drawn": 942,
-     "lost": 252,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 293,
-     "drawn": 815,
-     "lost": 292,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 113,
-     "drawn": 642,
-     "lost": 145,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 159,
-     "drawn": 486,
-     "lost": 255,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 2: Geta is the champion after 3000 games among 5 players, beating Geza in the final.",
-    "fr": "Tournoi de la Puissance 2 : Geta est sacré champion après 3000 parties entre 5 joueurs, en battant Geza en finale."
-   },
-   "interview": {
-    "name": "Geta",
-    "streak": 1,
-    "mood": 40,
-    "text": {
-     "en": "I would say I felt sorry for Geza, but I did not. 306 wins, 961 draws and 133 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
-     "fr": "Je dirais que Geza me fait pitié, mais non. 306 victoires, 961 nuls et 133 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
   }
