@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/19/03.json",
+   "tournament": 30,
+   "start": "2026-12-19T03:06:09Z",
+   "end": "2026-12-19T03:14:09Z",
+   "winner": "Laea",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 392,
+     "drawn": 1172,
+     "lost": 336,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 248,
+     "drawn": 904,
+     "lost": 248,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 162,
+     "drawn": 573,
+     "lost": 165,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 176,
+     "drawn": 541,
+     "lost": 183,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 154,
+     "drawn": 546,
+     "lost": 200,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 30: Laea is the champion after 3000 games among 5 players, beating Geza in the final.",
+    "fr": "Tournoi de la Puissance 30 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Geza en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 1,
+    "mood": 33,
+    "text": {
+     "en": "Resistance is futile, Geza. 392 wins, 1172 draws and 336 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
+     "fr": "La résistance est inutile, Geza. 392 victoires, 1172 nuls et 336 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
+    }
+   }
+  },
+  {
    "file": "2026/12/19/02.json",
    "tournament": 29,
    "start": "2026-12-19T02:06:08Z",
@@ -2842,56 +2900,6 @@
      "fr": "Je dirais que Geza me fait pitié, mais non. 306 victoires, 961 nuls et 133 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
-  },
-  {
-   "file": "2026/12/17/00.json",
-   "tournament": 1,
-   "start": "2026-12-17T00:53:42Z",
-   "end": "2026-12-17T00:54:54Z",
-   "winner": null,
-   "gameCount": 421,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 55,
-     "drawn": 123,
-     "lost": 22,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 29,
-     "drawn": 139,
-     "lost": 32,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 31,
-     "drawn": 92,
-     "lost": 77,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 40,
-     "drawn": 58,
-     "lost": 23,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 19,
-     "drawn": 82,
-     "lost": 20,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 1: 5 players, 421 games, cut short before a champion could be crowned.",
-    "fr": "Tournoi de la Puissance 1 : 5 joueurs, 421 parties, interrompu avant le sacre d'un champion."
-   },
-   "interview": null
   }
  ]
 }
