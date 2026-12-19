@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/19/02.json",
+   "tournament": 29,
+   "start": "2026-12-19T02:06:08Z",
+   "end": "2026-12-19T02:13:58Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 316,
+     "drawn": 818,
+     "lost": 266,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 371,
+     "drawn": 1135,
+     "lost": 394,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 180,
+     "drawn": 547,
+     "lost": 173,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 175,
+     "drawn": 542,
+     "lost": 183,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 167,
+     "drawn": 540,
+     "lost": 193,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 29: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 29 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 2,
+    "mood": 79,
+    "text": {
+     "en": "It is over, Laea. I have the high ground. 316 wins, 818 draws and 266 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. I'll be back.",
+     "fr": "C'est terminé, Laea. J'ai l'avantage du terrain. 316 victoires, 818 nuls et 266 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Je reviendrai."
+    }
+   }
+  },
+  {
    "file": "2026/12/19/01.json",
    "tournament": 28,
    "start": "2026-12-19T01:06:08Z",
@@ -2834,50 +2892,6 @@
     "fr": "Tournoi de la Puissance 1 : 5 joueurs, 421 parties, interrompu avant le sacre d'un champion."
    },
    "interview": null
-  },
-  {
-   "file": "2026/12/16/23.json",
-   "tournament": 1,
-   "start": "2026-12-16T23:51:14Z",
-   "end": "2026-12-16T23:54:39Z",
-   "winner": "Ibby",
-   "gameCount": 1300,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 276,
-     "drawn": 715,
-     "lost": 209,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 127,
-     "drawn": 438,
-     "lost": 135,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 114,
-     "drawn": 413,
-     "lost": 173,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 1: Ibby is the champion after 1300 games among 3 players, beating Loza in the final.",
-    "fr": "Tournoi de la Puissance 1 : Ibby est sacré champion après 1300 parties entre 3 joueurs, en battant Loza en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 40,
-    "text": {
-     "en": "Write it down: the arena is mine, and Loza knows it. 276 wins, 715 draws and 209 losses in 1200 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
-     "fr": "Notez-le : l'arène est à moi, et Loza le sait. 276 victoires, 715 nuls et 209 défaites en 1200 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
-    }
-   }
   }
  ]
 }
