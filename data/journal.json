@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/19/12.json",
+   "tournament": 39,
+   "start": "2026-12-19T12:06:08Z",
+   "end": "2026-12-19T12:14:00Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 298,
+     "drawn": 831,
+     "lost": 271,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 372,
+     "drawn": 1163,
+     "lost": 365,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 175,
+     "drawn": 558,
+     "lost": 167,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 178,
+     "drawn": 537,
+     "lost": 185,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 166,
+     "drawn": 533,
+     "lost": 201,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 39: Ibby is the champion after 3000 games among 5 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 39 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 2,
+    "mood": 43,
+    "text": {
+     "en": "Roll the credits. Geta had a good run, and it is over. 298 wins, 831 draws and 271 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. That was only the warm-up. Wait for the main event.",
+     "fr": "Générique de fin. Geta a bien couru, c'est fini. 298 victoires, 831 nuls et 271 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Ce n'était que l'échauffement. Attendez le grand final."
+    }
+   }
+  },
+  {
    "file": "2026/12/19/11.json",
    "tournament": 38,
    "start": "2026-12-19T11:06:08Z",
@@ -2840,64 +2898,6 @@
     "text": {
      "en": "Write it down: the arena is mine, and Ibby knows it. 317 wins, 801 draws and 282 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
      "fr": "Notez-le : l'arène est à moi, et Ibby le sait. 317 victoires, 801 nuls et 282 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
-    }
-   }
-  },
-  {
-   "file": "2026/12/17/09.json",
-   "tournament": 8,
-   "start": "2026-12-17T09:45:44Z",
-   "end": "2026-12-17T09:54:22Z",
-   "winner": "Ibby",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 271,
-     "drawn": 876,
-     "lost": 253,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 386,
-     "drawn": 1131,
-     "lost": 383,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 196,
-     "drawn": 518,
-     "lost": 186,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 151,
-     "drawn": 576,
-     "lost": 173,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 171,
-     "drawn": 549,
-     "lost": 180,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 8: Ibby is the champion after 3000 games among 5 players, beating Geza in the final.",
-    "fr": "Tournoi de la Puissance 8 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Geza en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": -8,
-    "text": {
-     "en": "Phew. Geza made me work for every point. 271 wins, 876 draws and 253 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Next time I want a wider gap.",
-     "fr": "Ouf. Geza m'a fait travailler chaque point. 271 victoires, 876 nuls et 253 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. La prochaine fois, je veux un meilleur écart."
     }
    }
   }
