@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/19/13.json",
+   "tournament": 40,
+   "start": "2026-12-19T13:06:09Z",
+   "end": "2026-12-19T13:13:57Z",
+   "winner": "Laea",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 325,
+     "drawn": 787,
+     "lost": 288,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 289,
+     "drawn": 828,
+     "lost": 283,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 266,
+     "drawn": 858,
+     "lost": 276,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 196,
+     "drawn": 506,
+     "lost": 198,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 158,
+     "drawn": 553,
+     "lost": 189,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 40: Laea is the champion after 3000 games among 5 players, beating Ibby in the final.",
+    "fr": "Tournoi de la Puissance 40 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Ibby en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 1,
+    "mood": 45,
+    "text": {
+     "en": "Too easy. Ibby never had a chance. 325 wins, 787 draws and 288 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. I am inevitable.",
+     "fr": "Trop facile. Ibby n'a jamais eu sa chance. 325 victoires, 787 nuls et 288 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je suis inévitable."
+    }
+   }
+  },
+  {
    "file": "2026/12/19/12.json",
    "tournament": 39,
    "start": "2026-12-19T12:06:08Z",
@@ -2840,64 +2898,6 @@
     "text": {
      "en": "I would say I felt sorry for Loza, but I did not. 270 wins, 893 draws and 237 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
      "fr": "Je dirais que Loza me fait pitié, mais non. 270 victoires, 893 nuls et 237 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
-    }
-   }
-  },
-  {
-   "file": "2026/12/17/10.json",
-   "tournament": 9,
-   "start": "2026-12-17T10:45:45Z",
-   "end": "2026-12-17T10:54:19Z",
-   "winner": "Geza",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Geza",
-     "won": 317,
-     "drawn": 801,
-     "lost": 282,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 284,
-     "drawn": 860,
-     "lost": 256,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 302,
-     "drawn": 804,
-     "lost": 294,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 158,
-     "drawn": 561,
-     "lost": 181,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 144,
-     "drawn": 564,
-     "lost": 192,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 9: Geza is the champion after 3000 games among 5 players, beating Ibby in the final.",
-    "fr": "Tournoi de la Puissance 9 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Ibby en finale."
-   },
-   "interview": {
-    "name": "Geza",
-    "streak": 1,
-    "mood": 61,
-    "text": {
-     "en": "Write it down: the arena is mine, and Ibby knows it. 317 wins, 801 draws and 282 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
-     "fr": "Notez-le : l'arène est à moi, et Ibby le sait. 317 victoires, 801 nuls et 282 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
     }
    }
   }
