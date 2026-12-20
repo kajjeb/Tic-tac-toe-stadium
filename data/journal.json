@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/20/23.json",
+   "tournament": 11,
+   "start": "2026-12-20T23:50:29Z",
+   "end": "2026-12-20T23:58:58Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 304,
+     "drawn": 845,
+     "lost": 251,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 281,
+     "drawn": 833,
+     "lost": 286,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 260,
+     "drawn": 879,
+     "lost": 261,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 171,
+     "drawn": 533,
+     "lost": 196,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 153,
+     "drawn": 572,
+     "lost": 175,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 11: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 11 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 50,
+    "text": {
+     "en": "My power level is over 9000, Laea. 304 wins, 845 draws and 251 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
+     "fr": "Mon niveau de puissance dépasse 9000, Laea. 304 victoires, 845 nuls et 251 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/20/22.json",
    "tournament": 10,
    "start": "2026-12-20T22:50:29Z",
@@ -2832,64 +2890,6 @@
     "text": {
      "en": "Write it down: the arena is mine, and Laea knows it. 332 wins, 824 draws and 244 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
      "fr": "Notez-le : l'arène est à moi, et Laea le sait. 332 victoires, 824 nuls et 244 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
-    }
-   }
-  },
-  {
-   "file": "2026/12/18/21.json",
-   "tournament": 24,
-   "start": "2026-12-18T21:06:09Z",
-   "end": "2026-12-18T21:14:08Z",
-   "winner": "Geza",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Geza",
-     "won": 390,
-     "drawn": 1135,
-     "lost": 375,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 293,
-     "drawn": 830,
-     "lost": 277,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 186,
-     "drawn": 535,
-     "lost": 179,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 173,
-     "drawn": 550,
-     "lost": 177,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 167,
-     "drawn": 532,
-     "lost": 201,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 24: Geza is the champion after 3000 games among 5 players, beating Ibby in the final.",
-    "fr": "Tournoi de la Puissance 24 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Ibby en finale."
-   },
-   "interview": {
-    "name": "Geza",
-    "streak": 1,
-    "mood": 1,
-    "text": {
-     "en": "A good day's work against Ibby. 390 wins, 1135 draws and 375 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. Every game is a lesson.",
-     "fr": "Une bonne journée de travail contre Ibby. 390 victoires, 1135 nuls et 375 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Chaque partie est une leçon."
     }
    }
   }
