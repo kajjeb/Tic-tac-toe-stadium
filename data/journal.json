@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/20/05.json",
+   "tournament": 56,
+   "start": "2026-12-20T05:06:09Z",
+   "end": "2026-12-20T05:14:40Z",
+   "winner": "Geta",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 293,
+     "drawn": 854,
+     "lost": 253,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 276,
+     "drawn": 848,
+     "lost": 276,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 259,
+     "drawn": 889,
+     "lost": 252,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 173,
+     "drawn": 554,
+     "lost": 173,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 132,
+     "drawn": 589,
+     "lost": 179,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 56: Geta is the champion after 3000 games among 5 players, beating Ibby in the final.",
+    "fr": "Tournoi de la Puissance 56 : Geta est sacré champion après 3000 parties entre 5 joueurs, en battant Ibby en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 2,
+    "mood": 47,
+    "text": {
+     "en": "Too easy. Ibby never had a chance. 293 wins, 854 draws and 253 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Do not blame the player, blame the weights. Mine are perfect.",
+     "fr": "Trop facile. Ibby n'a jamais eu sa chance. 293 victoires, 854 nuls et 253 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Ne blâmez pas le joueur, blâmez les poids. Les miens sont parfaits."
+    }
+   }
+  },
+  {
    "file": "2026/12/20/04.json",
    "tournament": 55,
    "start": "2026-12-20T04:06:08Z",
@@ -2832,64 +2890,6 @@
     "text": {
      "en": "Roll the credits. Geza had a good run, and it is over. 286 wins, 858 draws and 256 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
      "fr": "Générique de fin. Geza a bien couru, c'est fini. 286 victoires, 858 nuls et 256 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
-    }
-   }
-  },
-  {
-   "file": "2026/12/18/03.json",
-   "tournament": 6,
-   "start": "2026-12-18T03:06:09Z",
-   "end": "2026-12-18T03:14:09Z",
-   "winner": "Geta",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Geta",
-     "won": 293,
-     "drawn": 836,
-     "lost": 271,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 276,
-     "drawn": 848,
-     "lost": 276,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 270,
-     "drawn": 865,
-     "lost": 265,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 181,
-     "drawn": 539,
-     "lost": 180,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 157,
-     "drawn": 558,
-     "lost": 185,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 6: Geta is the champion after 3000 games among 5 players, beating Geza in the final.",
-    "fr": "Tournoi de la Puissance 6 : Geta est sacré champion après 3000 parties entre 5 joueurs, en battant Geza en finale."
-   },
-   "interview": {
-    "name": "Geta",
-    "streak": 2,
-    "mood": 45,
-    "text": {
-     "en": "Resistance is futile, Geza. 293 wins, 836 draws and 271 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Who wants to try next?",
-     "fr": "La résistance est inutile, Geza. 293 victoires, 836 nuls et 271 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Qui veut essayer ensuite ?"
     }
    }
   }
