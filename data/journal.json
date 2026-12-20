@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/20/02.json",
+   "tournament": 53,
+   "start": "2026-12-20T02:06:08Z",
+   "end": "2026-12-20T02:14:33Z",
+   "winner": "Loza",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Loza",
+     "won": 286,
+     "drawn": 847,
+     "lost": 267,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 303,
+     "drawn": 807,
+     "lost": 290,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 298,
+     "drawn": 800,
+     "lost": 302,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 170,
+     "drawn": 553,
+     "lost": 177,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 163,
+     "drawn": 553,
+     "lost": 184,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 53: Loza is the champion after 3000 games among 5 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 53 : Loza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Loza",
+    "streak": 2,
+    "mood": 31,
+    "text": {
+     "en": "It is over, Geta. I have the high ground. 286 wins, 847 draws and 267 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Call me the chosen one of tic-tac-toe.",
+     "fr": "C'est terminé, Geta. J'ai l'avantage du terrain. 286 victoires, 847 nuls et 267 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Appelez-moi l'élu du morpion."
+    }
+   }
+  },
+  {
    "file": "2026/12/20/01.json",
    "tournament": 52,
    "start": "2026-12-20T01:06:08Z",
@@ -2832,64 +2890,6 @@
     "text": {
      "en": "I am going to be King of the Pirates, and Laea just watched me start. 304 wins, 819 draws and 277 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
      "fr": "Je serai le Roi des Pirates, et Laea vient de me voir commencer. 304 victoires, 819 nuls et 277 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
-    }
-   }
-  },
-  {
-   "file": "2026/12/18/00.json",
-   "tournament": 3,
-   "start": "2026-12-18T00:06:09Z",
-   "end": "2026-12-18T00:14:07Z",
-   "winner": "Laea",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Laea",
-     "won": 314,
-     "drawn": 862,
-     "lost": 224,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 281,
-     "drawn": 842,
-     "lost": 277,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 249,
-     "drawn": 846,
-     "lost": 305,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 166,
-     "drawn": 550,
-     "lost": 184,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 173,
-     "drawn": 534,
-     "lost": 193,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 3: Laea is the champion after 3000 games among 5 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 3 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Laea",
-    "streak": 1,
-    "mood": 37,
-    "text": {
-     "en": "My power level is over 9000, Geta. 314 wins, 862 draws and 224 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
-     "fr": "Mon niveau de puissance dépasse 9000, Geta. 314 victoires, 862 nuls et 224 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
   }
