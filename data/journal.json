@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/20/00.json",
+   "tournament": 51,
+   "start": "2026-12-20T00:06:08Z",
+   "end": "2026-12-20T00:14:39Z",
+   "winner": "Geza",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Geza",
+     "won": 274,
+     "drawn": 860,
+     "lost": 266,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 375,
+     "drawn": 1175,
+     "lost": 350,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 175,
+     "drawn": 551,
+     "lost": 174,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 178,
+     "drawn": 538,
+     "lost": 184,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 167,
+     "drawn": 538,
+     "lost": 195,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 51: Geza is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 51 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Geza",
+    "streak": 2,
+    "mood": 18,
+    "text": {
+     "en": "My power level is over 9000, Laea. 274 wins, 860 draws and 266 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Call me the chosen one of tic-tac-toe.",
+     "fr": "Mon niveau de puissance dépasse 9000, Laea. 274 victoires, 860 nuls et 266 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Appelez-moi l'élu du morpion."
+    }
+   }
+  },
+  {
    "file": "2026/12/19/23.json",
    "tournament": 50,
    "start": "2026-12-19T23:06:09Z",
@@ -2832,64 +2890,6 @@
     "text": {
      "en": "I would say I felt sorry for Laea, but I did not. 291 wins, 846 draws and 263 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
      "fr": "Je dirais que Laea me fait pitié, mais non. 291 victoires, 846 nuls et 263 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
-    }
-   }
-  },
-  {
-   "file": "2026/12/17/22.json",
-   "tournament": 1,
-   "start": "2026-12-17T22:06:09Z",
-   "end": "2026-12-17T22:14:10Z",
-   "winner": "Geza",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Geza",
-     "won": 378,
-     "drawn": 1163,
-     "lost": 359,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 276,
-     "drawn": 845,
-     "lost": 279,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 188,
-     "drawn": 538,
-     "lost": 174,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 184,
-     "drawn": 533,
-     "lost": 183,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 158,
-     "drawn": 553,
-     "lost": 189,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 1: Geza is the champion after 3000 games among 5 players, beating Laea in the final.",
-    "fr": "Tournoi de la Puissance 1 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
-   },
-   "interview": {
-    "name": "Geza",
-    "streak": 1,
-    "mood": 15,
-    "text": {
-     "en": "Write it down: the arena is mine, and Laea knows it. 378 wins, 1163 draws and 359 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
-     "fr": "Notez-le : l'arène est à moi, et Laea le sait. 378 victoires, 1163 nuls et 359 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
   }
