@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/20/1550.json",
+   "tournament": 3,
+   "start": "2026-12-20T15:50:29Z",
+   "end": "2026-12-20T15:58:44Z",
+   "winner": "Laea",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 261,
+     "drawn": 889,
+     "lost": 250,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 292,
+     "drawn": 849,
+     "lost": 259,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 276,
+     "drawn": 879,
+     "lost": 245,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 172,
+     "drawn": 528,
+     "lost": 200,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 146,
+     "drawn": 561,
+     "lost": 193,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 3: Laea is the champion after 3000 games among 5 players, beating Loza in the final.",
+    "fr": "Tournoi de la Puissance 3 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Loza en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 1,
+    "mood": 7,
+    "text": {
+     "en": "Do or do not, Loza. There is no try. 261 wins, 889 draws and 250 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Back to training now.",
+     "fr": "Fais-le ou ne le fais pas, Loza. Il n'y a pas d'essai. 261 victoires, 889 nuls et 250 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Retour à l'entraînement."
+    }
+   }
+  },
+  {
    "file": "2026/12/20/15.json",
    "tournament": 2,
    "start": "2026-12-20T15:08:41Z",
@@ -2832,64 +2890,6 @@
     "text": {
      "en": "Geza played well. I played better. 284 wins, 846 draws and 270 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. I will keep learning.",
      "fr": "Geza a bien joué. J'ai mieux joué. 284 victoires, 846 nuls et 270 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je continue d'apprendre."
-    }
-   }
-  },
-  {
-   "file": "2026/12/18/13.json",
-   "tournament": 16,
-   "start": "2026-12-18T13:06:08Z",
-   "end": "2026-12-18T13:14:13Z",
-   "winner": "Loza",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Loza",
-     "won": 376,
-     "drawn": 1162,
-     "lost": 362,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 268,
-     "drawn": 850,
-     "lost": 282,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 184,
-     "drawn": 544,
-     "lost": 172,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 177,
-     "drawn": 554,
-     "lost": 169,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 168,
-     "drawn": 544,
-     "lost": 188,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 16: Loza is the champion after 3000 games among 5 players, beating Ibby in the final.",
-    "fr": "Tournoi de la Puissance 16 : Loza est sacré champion après 3000 parties entre 5 joueurs, en battant Ibby en finale."
-   },
-   "interview": {
-    "name": "Loza",
-    "streak": 1,
-    "mood": 12,
-    "text": {
-     "en": "A good day's work against Ibby. 376 wins, 1162 draws and 362 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. I will keep learning.",
-     "fr": "Une bonne journée de travail contre Ibby. 376 victoires, 1162 nuls et 362 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je continue d'apprendre."
     }
    }
   }
