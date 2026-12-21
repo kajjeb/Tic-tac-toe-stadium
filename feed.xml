@@ -6,7 +6,14 @@
   <atom:link href="https://kajjeb.github.io/tic-tac-toe-stadium/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tournament results from two evolving ESP32 brains.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 21 Dec 2026 00:58:58 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:58:56 GMT</lastBuildDate>
+  <item>
+   <title>Tournament 13: Laea wins (Laea 283 – Geta 288 – Loza 267 – Geza 186 – Ibby 178)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/21/01.json</guid>
+   <pubDate>Mon, 21 Dec 2026 01:58:56 GMT</pubDate>
+   <description>Tournament of Power 13: Laea is the champion after 3000 games among 5 players, beating Geta in the final.</description>
+  </item>
   <item>
    <title>Tournament 12: Geza wins (Geza 264 – Geta 372 – Laea 160 – Ibby 181 – Loza 173)</title>
    <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
@@ -209,13 +216,6 @@
    <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/19/20.json</guid>
    <pubDate>Sat, 19 Dec 2026 20:14:33 GMT</pubDate>
    <description>Tournament of Power 47: Ibby is the champion after 3000 games among 5 players, beating Loza in the final.</description>
-  </item>
-  <item>
-   <title>Tournament 46: Ibby wins (Ibby 376 – Laea 290 – Geta 180 – Geza 190 – Loza 152)</title>
-   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
-   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/19/19.json</guid>
-   <pubDate>Sat, 19 Dec 2026 19:14:42 GMT</pubDate>
-   <description>Tournament of Power 46: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.</description>
   </item>
  </channel>
 </rss>
