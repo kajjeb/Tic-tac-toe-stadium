@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/21/19.json",
+   "tournament": 31,
+   "start": "2026-12-21T19:50:29Z",
+   "end": "2026-12-21T19:58:52Z",
+   "winner": "Laea",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 294,
+     "drawn": 829,
+     "lost": 277,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 283,
+     "drawn": 853,
+     "lost": 264,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 255,
+     "drawn": 885,
+     "lost": 260,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 168,
+     "drawn": 563,
+     "lost": 169,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 153,
+     "drawn": 564,
+     "lost": 183,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 31: Laea is the champion after 3000 games among 5 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 31 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 1,
+    "mood": 23,
+    "text": {
+     "en": "Roll the credits. Geta had a good run, and it is over. 294 wins, 829 draws and 277 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
+     "fr": "Générique de fin. Geta a bien couru, c'est fini. 294 victoires, 829 nuls et 277 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
+    }
+   }
+  },
+  {
    "file": "2026/12/21/18.json",
    "tournament": 30,
    "start": "2026-12-21T18:50:29Z",
@@ -2824,64 +2882,6 @@
     "text": {
      "en": "It is over, Geza. I have the high ground. 269 wins, 871 draws and 260 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. I am inevitable.",
      "fr": "C'est terminé, Geza. J'ai l'avantage du terrain. 269 victoires, 871 nuls et 260 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Je suis inévitable."
-    }
-   }
-  },
-  {
-   "file": "2026/12/19/17.json",
-   "tournament": 44,
-   "start": "2026-12-19T17:06:08Z",
-   "end": "2026-12-19T17:14:31Z",
-   "winner": "Ibby",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 279,
-     "drawn": 862,
-     "lost": 259,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 281,
-     "drawn": 868,
-     "lost": 251,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 250,
-     "drawn": 876,
-     "lost": 274,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 173,
-     "drawn": 546,
-     "lost": 181,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 167,
-     "drawn": 548,
-     "lost": 185,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 44: Ibby is the champion after 3000 games among 5 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 44 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 14,
-    "text": {
-     "en": "Captain's log: the match against Geta went to plan. 279 wins, 862 draws and 259 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Make it so.",
-     "fr": "Journal de bord : le match contre Geta s'est déroulé comme prévu. 279 victoires, 862 nuls et 259 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qu'il en soit ainsi."
     }
    }
   }
