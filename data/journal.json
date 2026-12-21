@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/21/20.json",
+   "tournament": 32,
+   "start": "2026-12-21T20:50:29Z",
+   "end": "2026-12-21T20:59:07Z",
+   "winner": "Ibby",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 298,
+     "drawn": 833,
+     "lost": 269,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 295,
+     "drawn": 836,
+     "lost": 269,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 287,
+     "drawn": 826,
+     "lost": 287,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 161,
+     "drawn": 553,
+     "lost": 186,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 174,
+     "drawn": 522,
+     "lost": 204,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 32: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 32 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 33,
+    "text": {
+     "en": "Too easy. Laea never had a chance. 298 wins, 833 draws and 269 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That was only the warm-up. Wait for the main event.",
+     "fr": "Trop facile. Laea n'a jamais eu sa chance. 298 victoires, 833 nuls et 269 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Ce n'était que l'échauffement. Attendez le grand final."
+    }
+   }
+  },
+  {
    "file": "2026/12/21/19.json",
    "tournament": 31,
    "start": "2026-12-21T19:50:29Z",
@@ -2824,64 +2882,6 @@
     "text": {
      "en": "Resistance is futile, Laea. 376 wins, 1179 draws and 345 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. I am inevitable.",
      "fr": "La résistance est inutile, Laea. 376 victoires, 1179 nuls et 345 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Je suis inévitable."
-    }
-   }
-  },
-  {
-   "file": "2026/12/19/18.json",
-   "tournament": 45,
-   "start": "2026-12-19T18:06:08Z",
-   "end": "2026-12-19T18:14:34Z",
-   "winner": "Ibby",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 269,
-     "drawn": 871,
-     "lost": 260,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 351,
-     "drawn": 1218,
-     "lost": 331,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 171,
-     "drawn": 552,
-     "lost": 177,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 139,
-     "drawn": 607,
-     "lost": 154,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 160,
-     "drawn": 572,
-     "lost": 168,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 45: Ibby is the champion after 3000 games among 5 players, beating Geza in the final.",
-    "fr": "Tournoi de la Puissance 45 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Geza en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 2,
-    "mood": 27,
-    "text": {
-     "en": "It is over, Geza. I have the high ground. 269 wins, 871 draws and 260 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. I am inevitable.",
-     "fr": "C'est terminé, Geza. J'ai l'avantage du terrain. 269 victoires, 871 nuls et 260 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Je suis inévitable."
     }
    }
   }
