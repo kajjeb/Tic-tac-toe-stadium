@@ -2,6 +2,64 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/21/18.json",
+   "tournament": 30,
+   "start": "2026-12-21T18:50:29Z",
+   "end": "2026-12-21T18:59:00Z",
+   "winner": "Geza",
+   "gameCount": 3000,
+   "standings": [
+    {
+     "name": "Geza",
+     "won": 353,
+     "drawn": 1199,
+     "lost": 348,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 283,
+     "drawn": 840,
+     "lost": 277,
+     "missed": 0
+    },
+    {
+     "name": "Loza",
+     "won": 168,
+     "drawn": 574,
+     "lost": 158,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 170,
+     "drawn": 557,
+     "lost": 173,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 152,
+     "drawn": 578,
+     "lost": 170,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 30: Geza is the champion after 3000 games among 5 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 30 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Geza",
+    "streak": 1,
+    "mood": -6,
+    "text": {
+     "en": "A win is a win, but Laea nearly had me. 353 wins, 1199 draws and 348 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. That is my ninja way. Back to training.",
+     "fr": "Une victoire reste une victoire, mais Laea a failli m'avoir. 353 victoires, 1199 nuls et 348 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. C'est ma voie de ninja. Retour à l'entraînement."
+    }
+   }
+  },
+  {
    "file": "2026/12/21/17.json",
    "tournament": 29,
    "start": "2026-12-21T17:50:28Z",
@@ -2824,64 +2882,6 @@
     "text": {
      "en": "Captain's log: the match against Geta went to plan. 279 wins, 862 draws and 259 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Make it so.",
      "fr": "Journal de bord : le match contre Geta s'est déroulé comme prévu. 279 victoires, 862 nuls et 259 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qu'il en soit ainsi."
-    }
-   }
-  },
-  {
-   "file": "2026/12/19/16.json",
-   "tournament": 43,
-   "start": "2026-12-19T16:06:08Z",
-   "end": "2026-12-19T16:14:01Z",
-   "winner": "Laea",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Laea",
-     "won": 268,
-     "drawn": 878,
-     "lost": 254,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 275,
-     "drawn": 865,
-     "lost": 260,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 262,
-     "drawn": 870,
-     "lost": 268,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 170,
-     "drawn": 557,
-     "lost": 173,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 163,
-     "drawn": 554,
-     "lost": 183,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 43: Laea is the champion after 3000 games among 5 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 43 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Laea",
-    "streak": 1,
-    "mood": 3,
-    "text": {
-     "en": "Do or do not, Geta. There is no try. 268 wins, 878 draws and 254 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Make it so.",
-     "fr": "Fais-le ou ne le fais pas, Geta. Il n'y a pas d'essai. 268 victoires, 878 nuls et 254 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qu'il en soit ainsi."
     }
    }
   }
