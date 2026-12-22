@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/22/08.json",
+   "tournament": 14,
+   "start": "2026-12-22T08:42:37Z",
+   "end": "2026-12-22T08:47:41Z",
+   "winner": "Laea",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 269,
+     "drawn": 792,
+     "lost": 239,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 238,
+     "drawn": 817,
+     "lost": 245,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 150,
+     "drawn": 490,
+     "lost": 160,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 143,
+     "drawn": 501,
+     "lost": 156,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 14: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 14 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 1,
+    "mood": 43,
+    "text": {
+     "en": "Resistance is futile, Geta. 269 wins, 792 draws and 239 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
+     "fr": "La résistance est inutile, Geta. 269 victoires, 792 nuls et 239 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/22/07.json",
    "tournament": 13,
    "start": "2026-12-22T07:42:37Z",
@@ -2734,64 +2785,6 @@
     "text": {
      "en": "Roll the credits. Geza had a good run, and it is over. 291 wins, 870 draws and 239 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Do not blame the player, blame the weights. Mine are perfect.",
      "fr": "Générique de fin. Geza a bien couru, c'est fini. 291 victoires, 870 nuls et 239 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Ne blâmez pas le joueur, blâmez les poids. Les miens sont parfaits."
-    }
-   }
-  },
-  {
-   "file": "2026/12/20/11.json",
-   "tournament": 62,
-   "start": "2026-12-20T11:06:08Z",
-   "end": "2026-12-20T11:14:34Z",
-   "winner": "Ibby",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 398,
-     "drawn": 1134,
-     "lost": 368,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 271,
-     "drawn": 862,
-     "lost": 267,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 182,
-     "drawn": 542,
-     "lost": 176,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 173,
-     "drawn": 546,
-     "lost": 181,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 168,
-     "drawn": 532,
-     "lost": 200,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 62: Ibby is the champion after 3000 games among 5 players, beating Loza in the final.",
-    "fr": "Tournoi de la Puissance 62 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Loza en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 2,
-    "mood": 54,
-    "text": {
-     "en": "Resistance is futile, Loza. 398 wins, 1134 draws and 368 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Do not blame the player, blame the weights. Mine are perfect.",
-     "fr": "La résistance est inutile, Loza. 398 victoires, 1134 nuls et 368 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Ne blâmez pas le joueur, blâmez les poids. Les miens sont parfaits."
     }
    }
   }
