@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/22/11.json",
+   "tournament": 17,
+   "start": "2026-12-22T11:42:37Z",
+   "end": "2026-12-22T11:47:42Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 227,
+     "drawn": 852,
+     "lost": 221,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 257,
+     "drawn": 785,
+     "lost": 258,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 166,
+     "drawn": 468,
+     "lost": 166,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 145,
+     "drawn": 505,
+     "lost": 150,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 17: Ibby is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 17 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": -2,
+    "text": {
+     "en": "Geta played well. I played better. 227 wins, 852 draws and 221 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I will keep learning.",
+     "fr": "Geta a bien joué. J'ai mieux joué. 227 victoires, 852 nuls et 221 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je continue d'apprendre."
+    }
+   }
+  },
+  {
    "file": "2026/12/22/10.json",
    "tournament": 16,
    "start": "2026-12-22T10:42:37Z",
@@ -2713,64 +2764,6 @@
     "text": {
      "en": "Do or do not, Loza. There is no try. 261 wins, 889 draws and 250 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Back to training now.",
      "fr": "Fais-le ou ne le fais pas, Loza. Il n'y a pas d'essai. 261 victoires, 889 nuls et 250 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Retour à l'entraînement."
-    }
-   }
-  },
-  {
-   "file": "2026/12/20/15.json",
-   "tournament": 2,
-   "start": "2026-12-20T15:08:41Z",
-   "end": "2026-12-20T15:17:09Z",
-   "winner": "Ibby",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 292,
-     "drawn": 865,
-     "lost": 243,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 275,
-     "drawn": 849,
-     "lost": 276,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 259,
-     "drawn": 850,
-     "lost": 291,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 187,
-     "drawn": 531,
-     "lost": 182,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 163,
-     "drawn": 553,
-     "lost": 184,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 2: Ibby is the champion after 3000 games among 5 players, beating Laea in the final.",
-    "fr": "Tournoi de la Puissance 2 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 37,
-    "text": {
-     "en": "I would say I felt sorry for Laea, but I did not. 292 wins, 865 draws and 243 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
-     "fr": "Je dirais que Laea me fait pitié, mais non. 292 victoires, 865 nuls et 243 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
   }
