@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/22/22.json",
+   "tournament": 28,
+   "start": "2026-12-22T22:42:37Z",
+   "end": "2026-12-22T22:47:37Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 274,
+     "drawn": 768,
+     "lost": 258,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 244,
+     "drawn": 811,
+     "lost": 245,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 167,
+     "drawn": 465,
+     "lost": 168,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 157,
+     "drawn": 472,
+     "lost": 171,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 28: Ibby is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 28 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 31,
+    "text": {
+     "en": "I am going to be King of the Pirates, and Laea just watched me start. 274 wins, 768 draws and 258 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
+     "fr": "Je serai le Roi des Pirates, et Laea vient de me voir commencer. 274 victoires, 768 nuls et 258 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
+    }
+   }
+  },
+  {
    "file": "2026/12/22/21.json",
    "tournament": 27,
    "start": "2026-12-22T21:42:37Z",
@@ -2636,64 +2687,6 @@
     "text": {
      "en": "Resistance is futile, Geta. 314 wins, 822 draws and 264 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
      "fr": "La résistance est inutile, Geta. 314 victoires, 822 nuls et 264 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
-    }
-   }
-  },
-  {
-   "file": "2026/12/21/01.json",
-   "tournament": 13,
-   "start": "2026-12-21T01:50:29Z",
-   "end": "2026-12-21T01:58:56Z",
-   "winner": "Laea",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Laea",
-     "won": 283,
-     "drawn": 879,
-     "lost": 238,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 288,
-     "drawn": 826,
-     "lost": 286,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 267,
-     "drawn": 843,
-     "lost": 290,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 186,
-     "drawn": 515,
-     "lost": 199,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 178,
-     "drawn": 533,
-     "lost": 189,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 13: Laea is the champion after 3000 games among 5 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 13 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Laea",
-    "streak": 1,
-    "mood": 41,
-    "text": {
-     "en": "It is over, Geta. I have the high ground. 283 wins, 879 draws and 238 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
-     "fr": "C'est terminé, Geta. J'ai l'avantage du terrain. 283 victoires, 879 nuls et 238 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
     }
    }
   }
