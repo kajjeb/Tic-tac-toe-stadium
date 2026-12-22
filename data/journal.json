@@ -2,6 +2,50 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/22/00.json",
+   "tournament": 1,
+   "start": "2026-12-22T00:09:42Z",
+   "end": "2026-12-22T00:13:08Z",
+   "winner": "Laea",
+   "gameCount": 1300,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 233,
+     "drawn": 751,
+     "lost": 216,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 130,
+     "drawn": 446,
+     "lost": 124,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 128,
+     "drawn": 421,
+     "lost": 151,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 1: Laea is the champion after 1300 games among 3 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 1 : Laea est sacré champion après 1300 parties entre 3 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 1,
+    "mood": 22,
+    "text": {
+     "en": "Write it down: the arena is mine, and Geta knows it. 233 wins, 751 draws and 216 losses in 1200 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "Notez-le : l'arène est à moi, et Geta le sait. 233 victoires, 751 nuls et 216 défaites en 1200 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/21/23.json",
    "tournament": 35,
    "start": "2026-12-21T23:50:29Z",
@@ -2826,64 +2870,6 @@
     "fr": "Tournoi de la Puissance 50 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Laea en finale."
    },
    "interview": null
-  },
-  {
-   "file": "2026/12/19/22.json",
-   "tournament": 49,
-   "start": "2026-12-19T22:06:08Z",
-   "end": "2026-12-19T22:14:33Z",
-   "winner": "Loza",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Loza",
-     "won": 393,
-     "drawn": 1128,
-     "lost": 379,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 272,
-     "drawn": 861,
-     "lost": 267,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 171,
-     "drawn": 559,
-     "lost": 170,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 161,
-     "drawn": 574,
-     "lost": 165,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 178,
-     "drawn": 528,
-     "lost": 194,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 49: Loza is the champion after 3000 games among 5 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 49 : Loza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Loza",
-    "streak": 2,
-    "mood": 20,
-    "text": {
-     "en": "Write it down: the arena is mine, and Geta knows it. 393 wins, 1128 draws and 379 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Call me the chosen one of tic-tac-toe.",
-     "fr": "Notez-le : l'arène est à moi, et Geta le sait. 393 victoires, 1128 nuls et 379 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Appelez-moi l'élu du morpion."
-    }
-   }
   }
  ]
 }
