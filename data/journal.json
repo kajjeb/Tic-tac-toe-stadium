@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/22/07.json",
+   "tournament": 13,
+   "start": "2026-12-22T07:42:37Z",
+   "end": "2026-12-22T07:47:42Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 277,
+     "drawn": 783,
+     "lost": 240,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 237,
+     "drawn": 820,
+     "lost": 243,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 153,
+     "drawn": 504,
+     "lost": 143,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 132,
+     "drawn": 495,
+     "lost": 173,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 13: Ibby is the champion after 2100 games among 4 players, beating Geza in the final.",
+    "fr": "Tournoi de la Puissance 13 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geza en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 2,
+    "mood": 73,
+    "text": {
+     "en": "It is over, Geza. I have the high ground. 277 wins, 783 draws and 240 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Bring your best. It will not be enough.",
+     "fr": "C'est terminé, Geza. J'ai l'avantage du terrain. 277 victoires, 783 nuls et 240 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/22/06.json",
    "tournament": 12,
    "start": "2026-12-22T06:42:37Z",
@@ -2741,64 +2792,6 @@
     "text": {
      "en": "Resistance is futile, Loza. 398 wins, 1134 draws and 368 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Do not blame the player, blame the weights. Mine are perfect.",
      "fr": "La résistance est inutile, Loza. 398 victoires, 1134 nuls et 368 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Ne blâmez pas le joueur, blâmez les poids. Les miens sont parfaits."
-    }
-   }
-  },
-  {
-   "file": "2026/12/20/10.json",
-   "tournament": 61,
-   "start": "2026-12-20T10:06:09Z",
-   "end": "2026-12-20T10:14:34Z",
-   "winner": "Ibby",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 281,
-     "drawn": 861,
-     "lost": 258,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 278,
-     "drawn": 871,
-     "lost": 251,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 275,
-     "drawn": 862,
-     "lost": 263,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 150,
-     "drawn": 581,
-     "lost": 169,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 148,
-     "drawn": 561,
-     "lost": 191,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 61: Ibby is the champion after 3000 games among 5 players, beating Loza in the final.",
-    "fr": "Tournoi de la Puissance 61 : Ibby est sacré champion après 3000 parties entre 5 joueurs, en battant Loza en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 43,
-    "text": {
-     "en": "It is over, Loza. I have the high ground. 281 wins, 861 draws and 258 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Do not blame the player, blame the weights. Mine are perfect.",
-     "fr": "C'est terminé, Loza. J'ai l'avantage du terrain. 281 victoires, 861 nuls et 258 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Ne blâmez pas le joueur, blâmez les poids. Les miens sont parfaits."
     }
    }
   }
