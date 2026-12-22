@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/22/0042.json",
+   "tournament": 6,
+   "start": "2026-12-22T00:42:37Z",
+   "end": "2026-12-22T00:47:22Z",
+   "winner": "Laea",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 260,
+     "drawn": 802,
+     "lost": 238,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 266,
+     "drawn": 788,
+     "lost": 246,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 145,
+     "drawn": 500,
+     "lost": 155,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 139,
+     "drawn": 490,
+     "lost": 171,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 6: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 6 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 1,
+    "mood": 26,
+    "text": {
+     "en": "Resistance is futile, Geta. 260 wins, 802 draws and 238 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "La résistance est inutile, Geta. 260 victoires, 802 nuls et 238 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/22/0033.json",
    "tournament": 5,
    "start": "2026-12-22T00:33:59Z",
@@ -2790,64 +2841,6 @@
     "text": {
      "en": "We had a problem against Loza. We fixed it, barely. 380 wins, 1150 draws and 370 losses in 1900 games. I like to open in the centre. Quickest win: 5 moves. A close win teaches more than an easy one.",
      "fr": "On a eu un problème contre Loza. On l'a réglé, de justesse. 380 victoires, 1150 nuls et 370 défaites en 1900 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Une victoire serrée apprend plus qu'une facile."
-    }
-   }
-  },
-  {
-   "file": "2026/12/20/03.json",
-   "tournament": 54,
-   "start": "2026-12-20T03:06:08Z",
-   "end": "2026-12-20T03:14:37Z",
-   "winner": "Laea",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Laea",
-     "won": 290,
-     "drawn": 846,
-     "lost": 264,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 289,
-     "drawn": 825,
-     "lost": 286,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 274,
-     "drawn": 844,
-     "lost": 282,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 178,
-     "drawn": 543,
-     "lost": 179,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 170,
-     "drawn": 540,
-     "lost": 190,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 54: Laea is the champion after 3000 games among 5 players, beating Ibby in the final.",
-    "fr": "Tournoi de la Puissance 54 : Laea est sacré champion après 3000 parties entre 5 joueurs, en battant Ibby en finale."
-   },
-   "interview": {
-    "name": "Laea",
-    "streak": 1,
-    "mood": 14,
-    "text": {
-     "en": "Like water, I took the shape of Ibby's game, then ended it. 290 wins, 846 draws and 264 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. May the Force be with you.",
-     "fr": "Comme l'eau, j'ai pris la forme du jeu de Ibby, puis j'y ai mis fin. 290 victoires, 846 nuls et 264 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Que la Force soit avec vous."
     }
    }
   }
