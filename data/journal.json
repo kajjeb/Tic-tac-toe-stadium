@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/23/09.json",
+   "tournament": 39,
+   "start": "2026-12-23T09:42:37Z",
+   "end": "2026-12-23T09:47:30Z",
+   "winner": "Laea",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 287,
+     "drawn": 778,
+     "lost": 235,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 260,
+     "drawn": 771,
+     "lost": 269,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 160,
+     "drawn": 469,
+     "lost": 171,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 139,
+     "drawn": 490,
+     "lost": 171,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 39: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 39 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 2,
+    "mood": 51,
+    "text": {
+     "en": "Roll the credits. Geta had a good run, and it is over. 287 wins, 778 draws and 235 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. That was only the warm-up. Wait for the main event.",
+     "fr": "Générique de fin. Geta a bien couru, c'est fini. 287 victoires, 778 nuls et 235 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Ce n'était que l'échauffement. Attendez le grand final."
+    }
+   }
+  },
+  {
    "file": "2026/12/23/08.json",
    "tournament": 38,
    "start": "2026-12-23T08:42:37Z",
@@ -2559,64 +2610,6 @@
     "text": {
      "en": "Write it down: the arena is mine, and Loza knows it. 276 wins, 877 draws and 247 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
      "fr": "Notez-le : l'arène est à moi, et Loza le sait. 276 victoires, 877 nuls et 247 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
-    }
-   }
-  },
-  {
-   "file": "2026/12/21/12.json",
-   "tournament": 24,
-   "start": "2026-12-21T12:50:29Z",
-   "end": "2026-12-21T12:59:10Z",
-   "winner": "Geza",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Geza",
-     "won": 281,
-     "drawn": 867,
-     "lost": 252,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 367,
-     "drawn": 1140,
-     "lost": 393,
-     "missed": 0
-    },
-    {
-     "name": "Loza",
-     "won": 178,
-     "drawn": 557,
-     "lost": 165,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 164,
-     "drawn": 561,
-     "lost": 175,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 182,
-     "drawn": 531,
-     "lost": 187,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 24: Geza is the champion after 3000 games among 5 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 24 : Geza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Geza",
-    "streak": 1,
-    "mood": -2,
-    "text": {
-     "en": "A good day's work against Geta. 281 wins, 867 draws and 252 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. Every game is a lesson.",
-     "fr": "Une bonne journée de travail contre Geta. 281 victoires, 867 nuls et 252 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Chaque partie est une leçon."
     }
    }
   }
