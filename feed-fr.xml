@@ -6,7 +6,14 @@
   <atom:link href="https://kajjeb.github.io/tic-tac-toe-stadium/feed-fr.xml" rel="self" type="application/rss+xml"/>
   <description>Résultats des tournois de deux cerveaux ESP32 qui évoluent.</description>
   <language>fr</language>
-  <lastBuildDate>Wed, 23 Dec 2026 06:47:36 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 07:47:38 GMT</lastBuildDate>
+  <item>
+   <title>Tournoi 37 : Ibby gagne (Ibby 258 – Geza 245 – Laea 150 – Geta 156)</title>
+   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
+   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/23/07.json</guid>
+   <pubDate>Wed, 23 Dec 2026 07:47:38 GMT</pubDate>
+   <description>Tournoi de la Puissance 37 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geza en finale.</description>
+  </item>
   <item>
    <title>Tournoi 36 : Ibby gagne (Ibby 281 – Laea 264 – Geza 149 – Geta 159)</title>
    <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
@@ -209,13 +216,6 @@
    <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/22/02.json</guid>
    <pubDate>Tue, 22 Dec 2026 02:47:56 GMT</pubDate>
    <description>Tournoi de la Puissance 8 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale.</description>
-  </item>
-  <item>
-   <title>Tournoi 7 : Ibby gagne (Ibby 264 – Laea 272 – Geta 158 – Geza 124)</title>
-   <link>https://kajjeb.github.io/tic-tac-toe-stadium/</link>
-   <guid isPermaLink="false">tic-tac-toe-stadium-2026/12/22/01.json</guid>
-   <pubDate>Tue, 22 Dec 2026 01:47:42 GMT</pubDate>
-   <description>Tournoi de la Puissance 7 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale.</description>
   </item>
  </channel>
 </rss>
