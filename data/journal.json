@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/23/23.json",
+   "tournament": 1,
+   "start": "2026-12-23T23:41:40Z",
+   "end": "2026-12-23T23:47:27Z",
+   "winner": "Geta",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 297,
+     "drawn": 739,
+     "lost": 264,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 244,
+     "drawn": 789,
+     "lost": 267,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 155,
+     "drawn": 492,
+     "lost": 153,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 160,
+     "drawn": 468,
+     "lost": 172,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 1: Geta is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 1 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 1,
+    "mood": 35,
+    "text": {
+     "en": "Write it down: the arena is mine, and Laea knows it. 297 wins, 739 draws and 264 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "Notez-le : l'arène est à moi, et Laea le sait. 297 victoires, 739 nuls et 264 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/23/21.json",
    "tournament": 51,
    "start": "2026-12-23T21:42:37Z",
@@ -2489,57 +2540,6 @@
     "text": {
      "en": "My power level is over 9000, Geta. 282 wins, 773 draws and 245 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
      "fr": "Mon niveau de puissance dépasse 9000, Geta. 282 victoires, 773 nuls et 245 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
-    }
-   }
-  },
-  {
-   "file": "2026/12/22/0014.json",
-   "tournament": 2,
-   "start": "2026-12-22T00:14:25Z",
-   "end": "2026-12-22T00:20:00Z",
-   "winner": "Geta",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Geta",
-     "won": 256,
-     "drawn": 811,
-     "lost": 233,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 264,
-     "drawn": 775,
-     "lost": 261,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 151,
-     "drawn": 489,
-     "lost": 160,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 139,
-     "drawn": 505,
-     "lost": 156,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 2: Geta is the champion after 2100 games among 4 players, beating Ibby in the final.",
-    "fr": "Tournoi de la Puissance 2 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Ibby en finale."
-   },
-   "interview": {
-    "name": "Geta",
-    "streak": 1,
-    "mood": 35,
-    "text": {
-     "en": "I would say I felt sorry for Ibby, but I did not. 256 wins, 811 draws and 233 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
-     "fr": "Je dirais que Ibby me fait pitié, mais non. 256 victoires, 811 nuls et 233 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
   }
