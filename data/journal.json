@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/23/13.json",
+   "tournament": 43,
+   "start": "2026-12-23T13:42:37Z",
+   "end": "2026-12-23T13:47:37Z",
+   "winner": "Laea",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 251,
+     "drawn": 823,
+     "lost": 226,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 254,
+     "drawn": 797,
+     "lost": 249,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 148,
+     "drawn": 500,
+     "lost": 152,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 123,
+     "drawn": 528,
+     "lost": 149,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 43: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 43 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 1,
+    "mood": 30,
+    "text": {
+     "en": "My power level is over 9000, Geta. 251 wins, 823 draws and 226 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I am inevitable.",
+     "fr": "Mon niveau de puissance dépasse 9000, Geta. 251 victoires, 823 nuls et 226 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je suis inévitable."
+    }
+   }
+  },
+  {
    "file": "2026/12/23/12.json",
    "tournament": 42,
    "start": "2026-12-23T12:42:37Z",
@@ -2541,56 +2592,6 @@
      "fr": "C'est terminé, Laea. J'ai l'avantage du terrain. 273 victoires, 886 nuls et 241 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
     }
    }
-  },
-  {
-   "file": "2026/12/21/16.json",
-   "tournament": 28,
-   "start": "2026-12-21T16:50:29Z",
-   "end": "2026-12-21T16:58:36Z",
-   "winner": "Loza",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Loza",
-     "won": 370,
-     "drawn": 1155,
-     "lost": 375,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 275,
-     "drawn": 857,
-     "lost": 268,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 180,
-     "drawn": 555,
-     "lost": 165,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 179,
-     "drawn": 541,
-     "lost": 180,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 160,
-     "drawn": 564,
-     "lost": 176,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 28: Loza is the champion after 3000 games among 5 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 28 : Loza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
-   },
-   "interview": null
   }
  ]
 }
