@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/23/12.json",
+   "tournament": 42,
+   "start": "2026-12-23T12:42:37Z",
+   "end": "2026-12-23T12:47:38Z",
+   "winner": "Geta",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 243,
+     "drawn": 832,
+     "lost": 225,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 237,
+     "drawn": 800,
+     "lost": 263,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 178,
+     "drawn": 464,
+     "lost": 158,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 150,
+     "drawn": 488,
+     "lost": 162,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 42: Geta is the champion after 2100 games among 4 players, beating Geza in the final.",
+    "fr": "Tournoi de la Puissance 42 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Geza en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 3,
+    "mood": 71,
+    "text": {
+     "en": "I would say I felt sorry for Geza, but I did not. 243 wins, 832 draws and 225 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. I am inevitable.",
+     "fr": "Je dirais que Geza me fait pitié, mais non. 243 victoires, 832 nuls et 225 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Je suis inévitable."
+    }
+   }
+  },
+  {
    "file": "2026/12/23/11.json",
    "tournament": 41,
    "start": "2026-12-23T11:42:37Z",
@@ -2540,64 +2591,6 @@
     "fr": "Tournoi de la Puissance 28 : Loza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
    },
    "interview": null
-  },
-  {
-   "file": "2026/12/21/15.json",
-   "tournament": 27,
-   "start": "2026-12-21T15:50:28Z",
-   "end": "2026-12-21T15:59:14Z",
-   "winner": "Loza",
-   "gameCount": 3000,
-   "standings": [
-    {
-     "name": "Loza",
-     "won": 295,
-     "drawn": 843,
-     "lost": 262,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 297,
-     "drawn": 825,
-     "lost": 278,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 287,
-     "drawn": 811,
-     "lost": 302,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 171,
-     "drawn": 543,
-     "lost": 186,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 184,
-     "drawn": 510,
-     "lost": 206,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 27: Loza is the champion after 3000 games among 5 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 27 : Loza est sacré champion après 3000 parties entre 5 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Loza",
-    "streak": 1,
-    "mood": 25,
-    "text": {
-     "en": "My power level is over 9000, Geta. 295 wins, 843 draws and 262 losses in 1400 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
-     "fr": "Mon niveau de puissance dépasse 9000, Geta. 295 victoires, 843 nuls et 262 défaites en 1400 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
-    }
-   }
   }
  ]
 }
