@@ -2,6 +2,49 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/24/03.json",
+   "tournament": 5,
+   "start": "2026-12-24T03:41:40Z",
+   "end": "2026-12-24T03:47:27Z",
+   "winner": "Geza",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geza",
+     "won": 245,
+     "drawn": 799,
+     "lost": 256,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 241,
+     "drawn": 810,
+     "lost": 249,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 164,
+     "drawn": 493,
+     "lost": 143,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 145,
+     "drawn": 508,
+     "lost": 147,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 5: Geza is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 5 : Geza est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": null
+  },
+  {
    "file": "2026/12/24/02.json",
    "tournament": 4,
    "start": "2026-12-24T02:41:41Z",
@@ -2489,57 +2532,6 @@
     "text": {
      "en": "Training pays off, even against Laea. 264 wins, 777 draws and 259 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Back to training now.",
      "fr": "L'entraînement paie, même contre Laea. 264 victoires, 777 nuls et 259 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Retour à l'entraînement."
-    }
-   }
-  },
-  {
-   "file": "2026/12/22/0042.json",
-   "tournament": 6,
-   "start": "2026-12-22T00:42:37Z",
-   "end": "2026-12-22T00:47:22Z",
-   "winner": "Laea",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Laea",
-     "won": 260,
-     "drawn": 802,
-     "lost": 238,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 266,
-     "drawn": 788,
-     "lost": 246,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 145,
-     "drawn": 500,
-     "lost": 155,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 139,
-     "drawn": 490,
-     "lost": 171,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 6: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 6 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Laea",
-    "streak": 1,
-    "mood": 26,
-    "text": {
-     "en": "Resistance is futile, Geta. 260 wins, 802 draws and 238 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
-     "fr": "La résistance est inutile, Geta. 260 victoires, 802 nuls et 238 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
   }
