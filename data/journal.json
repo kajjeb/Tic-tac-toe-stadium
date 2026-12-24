@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/24/16.json",
+   "tournament": 18,
+   "start": "2026-12-24T16:41:40Z",
+   "end": "2026-12-24T16:47:14Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 278,
+     "drawn": 771,
+     "lost": 251,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 276,
+     "drawn": 746,
+     "lost": 278,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 161,
+     "drawn": 466,
+     "lost": 173,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 165,
+     "drawn": 457,
+     "lost": 178,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 18: Ibby is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 18 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 2,
+    "mood": 59,
+    "text": {
+     "en": "I would say I felt sorry for Laea, but I did not. 278 wins, 771 draws and 251 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. The crowd loves me, and so do I.",
+     "fr": "Je dirais que Laea me fait pitié, mais non. 278 victoires, 771 nuls et 251 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. La foule m'adore, et moi aussi."
+    }
+   }
+  },
+  {
    "file": "2026/12/24/15.json",
    "tournament": 17,
    "start": "2026-12-24T15:41:40Z",
@@ -2473,57 +2524,6 @@
     "text": {
      "en": "I am going to be King of the Pirates, and Geta just watched me start. 261 wins, 807 draws and 232 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. The crowd loves me, and so do I.",
      "fr": "Je serai le Roi des Pirates, et Geta vient de me voir commencer. 261 victoires, 807 nuls et 232 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. La foule m'adore, et moi aussi."
-    }
-   }
-  },
-  {
-   "file": "2026/12/22/13.json",
-   "tournament": 19,
-   "start": "2026-12-22T13:42:37Z",
-   "end": "2026-12-22T13:47:44Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 272,
-     "drawn": 774,
-     "lost": 254,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 276,
-     "drawn": 769,
-     "lost": 255,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 168,
-     "drawn": 460,
-     "lost": 172,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 142,
-     "drawn": 481,
-     "lost": 177,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 19: Ibby is the champion after 2100 games among 4 players, beating Geza in the final.",
-    "fr": "Tournoi de la Puissance 19 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geza en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 13,
-    "text": {
-     "en": "Do or do not, Geza. There is no try. 272 wins, 774 draws and 254 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I will keep learning.",
-     "fr": "Fais-le ou ne le fais pas, Geza. Il n'y a pas d'essai. 272 victoires, 774 nuls et 254 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je continue d'apprendre."
     }
    }
   }
