@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/24/14.json",
+   "tournament": 16,
+   "start": "2026-12-24T14:41:40Z",
+   "end": "2026-12-24T14:47:21Z",
+   "winner": "Geta",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 266,
+     "drawn": 781,
+     "lost": 253,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 252,
+     "drawn": 816,
+     "lost": 232,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 171,
+     "drawn": 456,
+     "lost": 173,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 138,
+     "drawn": 493,
+     "lost": 169,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 16: Geta is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 16 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 1,
+    "mood": 9,
+    "text": {
+     "en": "A good day's work against Laea. 266 wins, 781 draws and 253 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I will keep learning.",
+     "fr": "Une bonne journée de travail contre Laea. 266 victoires, 781 nuls et 253 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je continue d'apprendre."
+    }
+   }
+  },
+  {
    "file": "2026/12/24/13.json",
    "tournament": 15,
    "start": "2026-12-24T13:41:40Z",
@@ -2473,57 +2524,6 @@
     "text": {
      "en": "I would say I felt sorry for Geta, but I did not. 265 wins, 791 draws and 244 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. The crowd loves me, and so do I.",
      "fr": "Je dirais que Geta me fait pitié, mais non. 265 victoires, 791 nuls et 244 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. La foule m'adore, et moi aussi."
-    }
-   }
-  },
-  {
-   "file": "2026/12/22/11.json",
-   "tournament": 17,
-   "start": "2026-12-22T11:42:37Z",
-   "end": "2026-12-22T11:47:42Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 227,
-     "drawn": 852,
-     "lost": 221,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 257,
-     "drawn": 785,
-     "lost": 258,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 166,
-     "drawn": 468,
-     "lost": 166,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 145,
-     "drawn": 505,
-     "lost": 150,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 17: Ibby is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 17 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": -2,
-    "text": {
-     "en": "Geta played well. I played better. 227 wins, 852 draws and 221 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I will keep learning.",
-     "fr": "Geta a bien joué. J'ai mieux joué. 227 victoires, 852 nuls et 221 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je continue d'apprendre."
     }
    }
   }
