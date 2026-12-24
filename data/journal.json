@@ -2,6 +2,49 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/24/12.json",
+   "tournament": 14,
+   "start": "2026-12-24T12:41:40Z",
+   "end": "2026-12-24T12:47:20Z",
+   "winner": "Geza",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geza",
+     "won": 231,
+     "drawn": 830,
+     "lost": 239,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 232,
+     "drawn": 841,
+     "lost": 227,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 154,
+     "drawn": 495,
+     "lost": 151,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 146,
+     "drawn": 508,
+     "lost": 146,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 14: Geza is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 14 : Geza est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": null
+  },
+  {
    "file": "2026/12/24/11.json",
    "tournament": 13,
    "start": "2026-12-24T11:41:40Z",
@@ -2481,57 +2524,6 @@
     "text": {
      "en": "Too easy. Geta never had a chance. 268 wins, 800 draws and 232 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. The crowd loves me, and so do I.",
      "fr": "Trop facile. Geta n'a jamais eu sa chance. 268 victoires, 800 nuls et 232 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. La foule m'adore, et moi aussi."
-    }
-   }
-  },
-  {
-   "file": "2026/12/22/09.json",
-   "tournament": 15,
-   "start": "2026-12-22T09:42:37Z",
-   "end": "2026-12-22T09:47:45Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 251,
-     "drawn": 824,
-     "lost": 225,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 242,
-     "drawn": 805,
-     "lost": 253,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 162,
-     "drawn": 483,
-     "lost": 155,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 136,
-     "drawn": 506,
-     "lost": 158,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 15: Ibby is the champion after 2100 games among 4 players, beating Geza in the final.",
-    "fr": "Tournoi de la Puissance 15 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geza en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 40,
-    "text": {
-     "en": "Roll the credits. Geza had a good run, and it is over. 251 wins, 824 draws and 225 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
-     "fr": "Générique de fin. Geza a bien couru, c'est fini. 251 victoires, 824 nuls et 225 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
     }
    }
   }
