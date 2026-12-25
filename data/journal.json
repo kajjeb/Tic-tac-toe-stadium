@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/25/03.json",
+   "tournament": 4,
+   "start": "2026-12-25T03:30:54Z",
+   "end": "2026-12-25T03:36:14Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 238,
+     "drawn": 836,
+     "lost": 226,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 215,
+     "drawn": 849,
+     "lost": 236,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 151,
+     "drawn": 503,
+     "lost": 146,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 149,
+     "drawn": 506,
+     "lost": 145,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 4: Ibby is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 4 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 10,
+    "text": {
+     "en": "Captain's log: the match against Geta went to plan. 238 wins, 836 draws and 226 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Back to training now.",
+     "fr": "Journal de bord : le match contre Geta s'est déroulé comme prévu. 238 victoires, 836 nuls et 226 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Retour à l'entraînement."
+    }
+   }
+  },
+  {
    "file": "2026/12/25/02.json",
    "tournament": 3,
    "start": "2026-12-25T02:30:53Z",
@@ -2473,57 +2524,6 @@
     "text": {
      "en": "It is over, Geta. I have the high ground. 260 wins, 791 draws and 249 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. I'll be back.",
      "fr": "C'est terminé, Geta. J'ai l'avantage du terrain. 260 victoires, 791 nuls et 249 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Je reviendrai."
-    }
-   }
-  },
-  {
-   "file": "2026/12/22/22.json",
-   "tournament": 28,
-   "start": "2026-12-22T22:42:37Z",
-   "end": "2026-12-22T22:47:37Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 274,
-     "drawn": 768,
-     "lost": 258,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 244,
-     "drawn": 811,
-     "lost": 245,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 167,
-     "drawn": 465,
-     "lost": 168,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 157,
-     "drawn": 472,
-     "lost": 171,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 28: Ibby is the champion after 2100 games among 4 players, beating Laea in the final.",
-    "fr": "Tournoi de la Puissance 28 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 31,
-    "text": {
-     "en": "I am going to be King of the Pirates, and Laea just watched me start. 274 wins, 768 draws and 258 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
-     "fr": "Je serai le Roi des Pirates, et Laea vient de me voir commencer. 274 victoires, 768 nuls et 258 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
     }
    }
   }
