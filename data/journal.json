@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/25/05.json",
+   "tournament": 6,
+   "start": "2026-12-25T05:30:53Z",
+   "end": "2026-12-25T05:36:13Z",
+   "winner": "Geza",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geza",
+     "won": 257,
+     "drawn": 794,
+     "lost": 249,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 239,
+     "drawn": 813,
+     "lost": 248,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 145,
+     "drawn": 516,
+     "lost": 139,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 155,
+     "drawn": 485,
+     "lost": 160,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 6: Geza is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 6 : Geza est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Geza",
+    "streak": 1,
+    "mood": -12,
+    "text": {
+     "en": "A win is a win, but Laea nearly had me. 257 wins, 794 draws and 249 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I will train harder before the next one.",
+     "fr": "Une victoire reste une victoire, mais Laea a failli m'avoir. 257 victoires, 794 nuls et 249 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je m'entraînerai plus avant la prochaine."
+    }
+   }
+  },
+  {
    "file": "2026/12/25/04.json",
    "tournament": 5,
    "start": "2026-12-25T04:30:53Z",
@@ -2473,57 +2524,6 @@
     "text": {
      "en": "Roll the credits. Laea had a good run, and it is over. 267 wins, 778 draws and 255 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 4 tournaments in a row. I'll be back.",
      "fr": "Générique de fin. Laea a bien couru, c'est fini. 267 victoires, 778 nuls et 255 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 4 tournois d'affilée. Je reviendrai."
-    }
-   }
-  },
-  {
-   "file": "2026/12/23/00.json",
-   "tournament": 30,
-   "start": "2026-12-23T00:42:37Z",
-   "end": "2026-12-23T00:48:03Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 263,
-     "drawn": 800,
-     "lost": 237,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 236,
-     "drawn": 845,
-     "lost": 219,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 153,
-     "drawn": 484,
-     "lost": 163,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 122,
-     "drawn": 523,
-     "lost": 155,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 30: Ibby is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 30 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 3,
-    "mood": 69,
-    "text": {
-     "en": "Resistance is futile, Geta. 263 wins, 800 draws and 237 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. I'll be back.",
-     "fr": "La résistance est inutile, Geta. 263 victoires, 800 nuls et 237 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Je reviendrai."
     }
    }
   }
