@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/25/09.json",
+   "tournament": 2,
+   "start": "2026-12-25T09:30:55Z",
+   "end": "2026-12-25T09:36:23Z",
+   "winner": "Geta",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 260,
+     "drawn": 807,
+     "lost": 233,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 265,
+     "drawn": 793,
+     "lost": 242,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 143,
+     "drawn": 496,
+     "lost": 161,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 140,
+     "drawn": 488,
+     "lost": 172,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 2: Geta is the champion after 2100 games among 4 players, beating Ibby in the final.",
+    "fr": "Tournoi de la Puissance 2 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Ibby en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 1,
+    "mood": 29,
+    "text": {
+     "en": "I would say I felt sorry for Ibby, but I did not. 260 wins, 807 draws and 233 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "Je dirais que Ibby me fait pitié, mais non. 260 victoires, 807 nuls et 233 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/25/08.json",
    "tournament": 1,
    "start": "2026-12-25T08:30:55Z",
@@ -2473,57 +2524,6 @@
     "text": {
      "en": "Steady hands beat Ibby again. 251 wins, 800 draws and 249 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Live long and prosper.",
      "fr": "Des mains sûres ont battu Ibby. 251 victoires, 800 nuls et 249 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Longue vie et prospérité."
-    }
-   }
-  },
-  {
-   "file": "2026/12/23/03.json",
-   "tournament": 33,
-   "start": "2026-12-23T03:42:37Z",
-   "end": "2026-12-23T03:47:41Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 283,
-     "drawn": 780,
-     "lost": 237,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 269,
-     "drawn": 776,
-     "lost": 255,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 143,
-     "drawn": 490,
-     "lost": 167,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 132,
-     "drawn": 500,
-     "lost": 168,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 33: Ibby is the champion after 2100 games among 4 players, beating Laea in the final.",
-    "fr": "Tournoi de la Puissance 33 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 57,
-    "text": {
-     "en": "Write it down: the arena is mine, and Laea knows it. 283 wins, 780 draws and 237 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That was only the warm-up. Wait for the main event.",
-     "fr": "Notez-le : l'arène est à moi, et Laea le sait. 283 victoires, 780 nuls et 237 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Ce n'était que l'échauffement. Attendez le grand final."
     }
    }
   }
