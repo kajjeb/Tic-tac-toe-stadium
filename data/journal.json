@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/25/02.json",
+   "tournament": 3,
+   "start": "2026-12-25T02:30:53Z",
+   "end": "2026-12-25T02:36:13Z",
+   "winner": "Geta",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 272,
+     "drawn": 798,
+     "lost": 230,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 257,
+     "drawn": 777,
+     "lost": 266,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 151,
+     "drawn": 487,
+     "lost": 162,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 159,
+     "drawn": 460,
+     "lost": 181,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 3: Geta is the champion after 2100 games among 4 players, beating Geza in the final.",
+    "fr": "Tournoi de la Puissance 3 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Geza en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 1,
+    "mood": 23,
+    "text": {
+     "en": "My power level is over 9000, Geza. 272 wins, 798 draws and 230 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "Mon niveau de puissance dépasse 9000, Geza. 272 victoires, 798 nuls et 230 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/25/01.json",
    "tournament": 2,
    "start": "2026-12-25T01:30:53Z",
@@ -2473,57 +2524,6 @@
     "text": {
      "en": "I am going to be King of the Pirates, and Laea just watched me start. 274 wins, 768 draws and 258 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
      "fr": "Je serai le Roi des Pirates, et Laea vient de me voir commencer. 274 victoires, 768 nuls et 258 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
-    }
-   }
-  },
-  {
-   "file": "2026/12/22/21.json",
-   "tournament": 27,
-   "start": "2026-12-22T21:42:37Z",
-   "end": "2026-12-22T21:47:42Z",
-   "winner": "Laea",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Laea",
-     "won": 273,
-     "drawn": 810,
-     "lost": 217,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 249,
-     "drawn": 803,
-     "lost": 248,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 156,
-     "drawn": 482,
-     "lost": 162,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 121,
-     "drawn": 507,
-     "lost": 172,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 27: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 27 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Laea",
-    "streak": 1,
-    "mood": 28,
-    "text": {
-     "en": "My power level is over 9000, Geta. 273 wins, 810 draws and 217 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I'll be back.",
-     "fr": "Mon niveau de puissance dépasse 9000, Geta. 273 victoires, 810 nuls et 217 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je reviendrai."
     }
    }
   }
