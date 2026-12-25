@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/25/19.json",
+   "tournament": 6,
+   "start": "2026-12-25T19:36:26Z",
+   "end": "2026-12-25T19:41:54Z",
+   "winner": "Geta",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 275,
+     "drawn": 789,
+     "lost": 236,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 256,
+     "drawn": 780,
+     "lost": 264,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 144,
+     "drawn": 505,
+     "lost": 151,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 140,
+     "drawn": 496,
+     "lost": 164,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 6: Geta is the champion after 2100 games among 4 players, beating Ibby in the final.",
+    "fr": "Tournoi de la Puissance 6 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Ibby en finale."
+   },
+   "interview": {
+    "name": "Geta",
+    "streak": 1,
+    "mood": 35,
+    "text": {
+     "en": "Resistance is futile, Ibby. 275 wins, 789 draws and 236 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "La résistance est inutile, Ibby. 275 victoires, 789 nuls et 236 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/25/18.json",
    "tournament": 5,
    "start": "2026-12-25T18:36:26Z",
@@ -2473,57 +2524,6 @@
     "text": {
      "en": "My power level is over 9000, Geta. 251 wins, 823 draws and 226 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I am inevitable.",
      "fr": "Mon niveau de puissance dépasse 9000, Geta. 251 victoires, 823 nuls et 226 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je suis inévitable."
-    }
-   }
-  },
-  {
-   "file": "2026/12/23/12.json",
-   "tournament": 42,
-   "start": "2026-12-23T12:42:37Z",
-   "end": "2026-12-23T12:47:38Z",
-   "winner": "Geta",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Geta",
-     "won": 243,
-     "drawn": 832,
-     "lost": 225,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 237,
-     "drawn": 800,
-     "lost": 263,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 178,
-     "drawn": 464,
-     "lost": 158,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 150,
-     "drawn": 488,
-     "lost": 162,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 42: Geta is the champion after 2100 games among 4 players, beating Geza in the final.",
-    "fr": "Tournoi de la Puissance 42 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Geza en finale."
-   },
-   "interview": {
-    "name": "Geta",
-    "streak": 3,
-    "mood": 71,
-    "text": {
-     "en": "I would say I felt sorry for Geza, but I did not. 243 wins, 832 draws and 225 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. I am inevitable.",
-     "fr": "Je dirais que Geza me fait pitié, mais non. 243 victoires, 832 nuls et 225 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Je suis inévitable."
     }
    }
   }
