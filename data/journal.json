@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/25/16.json",
+   "tournament": 3,
+   "start": "2026-12-25T16:36:26Z",
+   "end": "2026-12-25T16:41:49Z",
+   "winner": "Laea",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 259,
+     "drawn": 791,
+     "lost": 250,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 231,
+     "drawn": 836,
+     "lost": 233,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 155,
+     "drawn": 487,
+     "lost": 158,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 126,
+     "drawn": 544,
+     "lost": 130,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 3: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 3 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 2,
+    "mood": 40,
+    "text": {
+     "en": "My power level is over 9000, Geta. 259 wins, 791 draws and 250 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Who wants to try next?",
+     "fr": "Mon niveau de puissance dépasse 9000, Geta. 259 victoires, 791 nuls et 250 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/25/15.json",
    "tournament": 2,
    "start": "2026-12-25T15:36:26Z",
@@ -2473,57 +2524,6 @@
     "text": {
      "en": "Too easy. Geza never had a chance. 264 wins, 800 draws and 236 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I am inevitable.",
      "fr": "Trop facile. Geza n'a jamais eu sa chance. 264 victoires, 800 nuls et 236 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je suis inévitable."
-    }
-   }
-  },
-  {
-   "file": "2026/12/23/09.json",
-   "tournament": 39,
-   "start": "2026-12-23T09:42:37Z",
-   "end": "2026-12-23T09:47:30Z",
-   "winner": "Laea",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Laea",
-     "won": 287,
-     "drawn": 778,
-     "lost": 235,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 260,
-     "drawn": 771,
-     "lost": 269,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 160,
-     "drawn": 469,
-     "lost": 171,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 139,
-     "drawn": 490,
-     "lost": 171,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 39: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 39 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Laea",
-    "streak": 2,
-    "mood": 51,
-    "text": {
-     "en": "Roll the credits. Geta had a good run, and it is over. 287 wins, 778 draws and 235 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. That was only the warm-up. Wait for the main event.",
-     "fr": "Générique de fin. Geta a bien couru, c'est fini. 287 victoires, 778 nuls et 235 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Ce n'était que l'échauffement. Attendez le grand final."
     }
    }
   }
