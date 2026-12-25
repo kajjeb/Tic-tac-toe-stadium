@@ -2,6 +2,49 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/25/21.json",
+   "tournament": 8,
+   "start": "2026-12-25T21:36:26Z",
+   "end": "2026-12-25T21:41:52Z",
+   "winner": "Geta",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Geta",
+     "won": 221,
+     "drawn": 847,
+     "lost": 232,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 261,
+     "drawn": 791,
+     "lost": 248,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 149,
+     "drawn": 504,
+     "lost": 147,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 167,
+     "drawn": 462,
+     "lost": 171,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 8: Geta is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 8 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": null
+  },
+  {
    "file": "2026/12/25/20.json",
    "tournament": 7,
    "start": "2026-12-25T20:36:26Z",
@@ -2475,57 +2518,6 @@
     "fr": "Tournoi de la Puissance 45 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
    },
    "interview": null
-  },
-  {
-   "file": "2026/12/23/14.json",
-   "tournament": 44,
-   "start": "2026-12-23T14:42:37Z",
-   "end": "2026-12-23T14:47:35Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 265,
-     "drawn": 789,
-     "lost": 246,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 251,
-     "drawn": 806,
-     "lost": 243,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 146,
-     "drawn": 498,
-     "lost": 156,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 135,
-     "drawn": 513,
-     "lost": 152,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 44: Ibby is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 44 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 22,
-    "text": {
-     "en": "I am going to be King of the Pirates, and Geta just watched me start. 265 wins, 789 draws and 246 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I am inevitable.",
-     "fr": "Je serai le Roi des Pirates, et Geta vient de me voir commencer. 265 victoires, 789 nuls et 246 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je suis inévitable."
-    }
-   }
   }
  ]
 }
