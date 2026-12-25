@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/25/22.json",
+   "tournament": 9,
+   "start": "2026-12-25T22:36:26Z",
+   "end": "2026-12-25T22:41:52Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 260,
+     "drawn": 805,
+     "lost": 235,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 247,
+     "drawn": 819,
+     "lost": 234,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 151,
+     "drawn": 485,
+     "lost": 164,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 127,
+     "drawn": 521,
+     "lost": 152,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 9: Ibby is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 9 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 23,
+    "text": {
+     "en": "Write it down: the arena is mine, and Geta knows it. 260 wins, 805 draws and 235 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
+     "fr": "Notez-le : l'arène est à moi, et Geta le sait. 260 victoires, 805 nuls et 235 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/25/21.json",
    "tournament": 8,
    "start": "2026-12-25T21:36:26Z",
@@ -2475,49 +2526,6 @@
      "fr": "La résistance est inutile, Geza. 261 victoires, 808 nuls et 231 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Je suis inévitable."
     }
    }
-  },
-  {
-   "file": "2026/12/23/15.json",
-   "tournament": 45,
-   "start": "2026-12-23T15:42:36Z",
-   "end": "2026-12-23T15:47:38Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 252,
-     "drawn": 796,
-     "lost": 252,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 267,
-     "drawn": 787,
-     "lost": 246,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 153,
-     "drawn": 493,
-     "lost": 154,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 147,
-     "drawn": 486,
-     "lost": 167,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 45: Ibby is the champion after 2100 games among 4 players, beating Laea in the final.",
-    "fr": "Tournoi de la Puissance 45 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
-   },
-   "interview": null
   }
  ]
 }
