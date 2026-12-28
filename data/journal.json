@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/28/12.json",
+   "tournament": 8,
+   "start": "2026-12-28T12:23:42Z",
+   "end": "2026-12-28T12:29:05Z",
+   "winner": "Laea",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 261,
+     "drawn": 794,
+     "lost": 245,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 248,
+     "drawn": 813,
+     "lost": 239,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 142,
+     "drawn": 508,
+     "lost": 150,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 140,
+     "drawn": 503,
+     "lost": 157,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 8: Laea is the champion after 2100 games among 4 players, beating Ibby in the final.",
+    "fr": "Tournoi de la Puissance 8 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Ibby en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 3,
+    "mood": 68,
+    "text": {
+     "en": "Too easy. Ibby never had a chance. 261 wins, 794 draws and 245 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. Bring your best. It will not be enough.",
+     "fr": "Trop facile. Ibby n'a jamais eu sa chance. 261 victoires, 794 nuls et 245 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/28/11.json",
    "tournament": 7,
    "start": "2026-12-28T11:23:42Z",
@@ -2475,57 +2526,6 @@
     "fr": "Tournoi de la Puissance 5 : Geza est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
    },
    "interview": null
-  },
-  {
-   "file": "2026/12/24/02.json",
-   "tournament": 4,
-   "start": "2026-12-24T02:41:41Z",
-   "end": "2026-12-24T02:47:16Z",
-   "winner": "Laea",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Laea",
-     "won": 253,
-     "drawn": 840,
-     "lost": 207,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 230,
-     "drawn": 804,
-     "lost": 266,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 158,
-     "drawn": 491,
-     "lost": 151,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 133,
-     "drawn": 517,
-     "lost": 150,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 4: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 4 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Laea",
-    "streak": 1,
-    "mood": 14,
-    "text": {
-     "en": "Captain's log: the match against Geta went to plan. 253 wins, 840 draws and 207 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Back to training now.",
-     "fr": "Journal de bord : le match contre Geta s'est déroulé comme prévu. 253 victoires, 840 nuls et 207 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Retour à l'entraînement."
-    }
-   }
   }
  ]
 }
