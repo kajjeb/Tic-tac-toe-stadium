@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/28/06.json",
+   "tournament": 2,
+   "start": "2026-12-28T06:23:42Z",
+   "end": "2026-12-28T06:29:05Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 289,
+     "drawn": 768,
+     "lost": 243,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 265,
+     "drawn": 776,
+     "lost": 259,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 149,
+     "drawn": 488,
+     "lost": 163,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 143,
+     "drawn": 476,
+     "lost": 181,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 2: Ibby is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 2 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 38,
+    "text": {
+     "en": "I would say I felt sorry for Laea, but I did not. 289 wins, 768 draws and 243 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Who wants to try next?",
+     "fr": "Je dirais que Laea me fait pitié, mais non. 289 victoires, 768 nuls et 243 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/28/05.json",
    "tournament": 1,
    "start": "2026-12-28T05:23:42Z",
@@ -2473,57 +2524,6 @@
     "text": {
      "en": "Steady hands beat Geta again. 279 wins, 752 draws and 269 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. May the Force be with you.",
      "fr": "Des mains sûres ont battu Geta. 279 victoires, 752 nuls et 269 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Que la Force soit avec vous."
-    }
-   }
-  },
-  {
-   "file": "2026/12/23/19.json",
-   "tournament": 49,
-   "start": "2026-12-23T19:42:37Z",
-   "end": "2026-12-23T19:47:20Z",
-   "winner": "Geza",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Geza",
-     "won": 278,
-     "drawn": 749,
-     "lost": 273,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 278,
-     "drawn": 740,
-     "lost": 282,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 172,
-     "drawn": 461,
-     "lost": 167,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 168,
-     "drawn": 458,
-     "lost": 174,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 49: Geza is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 49 : Geza est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Geza",
-    "streak": 1,
-    "mood": -1,
-    "text": {
-     "en": "Geta played well. I played better. 278 wins, 749 draws and 273 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. May the Force be with you.",
-     "fr": "Geta a bien joué. J'ai mieux joué. 278 victoires, 749 nuls et 273 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Que la Force soit avec vous."
     }
    }
   }
