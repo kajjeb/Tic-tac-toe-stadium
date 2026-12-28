@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/28/21.json",
+   "tournament": 17,
+   "start": "2026-12-28T21:23:42Z",
+   "end": "2026-12-28T21:29:04Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 272,
+     "drawn": 769,
+     "lost": 259,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 246,
+     "drawn": 807,
+     "lost": 247,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 140,
+     "drawn": 519,
+     "lost": 141,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 155,
+     "drawn": 479,
+     "lost": 166,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 17: Ibby is the champion after 2100 games among 4 players, beating Geza in the final.",
+    "fr": "Tournoi de la Puissance 17 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geza en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 2,
+    "mood": 33,
+    "text": {
+     "en": "Write it down: the arena is mine, and Geza knows it. 272 wins, 769 draws and 259 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. The crowd loves me, and so do I.",
+     "fr": "Notez-le : l'arène est à moi, et Geza le sait. 272 victoires, 769 nuls et 259 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. La foule m'adore, et moi aussi."
+    }
+   }
+  },
+  {
    "file": "2026/12/28/20.json",
    "tournament": 16,
    "start": "2026-12-28T20:23:41Z",
@@ -2475,57 +2526,6 @@
     "fr": "Tournoi de la Puissance 14 : Geza est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
    },
    "interview": null
-  },
-  {
-   "file": "2026/12/24/11.json",
-   "tournament": 13,
-   "start": "2026-12-24T11:41:40Z",
-   "end": "2026-12-24T11:47:21Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 242,
-     "drawn": 846,
-     "lost": 212,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 220,
-     "drawn": 829,
-     "lost": 251,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 153,
-     "drawn": 499,
-     "lost": 148,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 135,
-     "drawn": 526,
-     "lost": 139,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 13: Ibby is the champion after 2100 games among 4 players, beating Laea in the final.",
-    "fr": "Tournoi de la Puissance 13 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 1,
-    "mood": 64,
-    "text": {
-     "en": "It is over, Laea. I have the high ground. 242 wins, 846 draws and 212 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. Bring your best. It will not be enough.",
-     "fr": "C'est terminé, Laea. J'ai l'avantage du terrain. 242 victoires, 846 nuls et 212 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
-    }
-   }
   }
  ]
 }
