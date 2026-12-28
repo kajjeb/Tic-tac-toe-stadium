@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/28/13.json",
+   "tournament": 9,
+   "start": "2026-12-28T13:23:42Z",
+   "end": "2026-12-28T13:29:03Z",
+   "winner": "Laea",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 258,
+     "drawn": 805,
+     "lost": 237,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 258,
+     "drawn": 790,
+     "lost": 252,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 156,
+     "drawn": 476,
+     "lost": 168,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 146,
+     "drawn": 493,
+     "lost": 161,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 9: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 9 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 4,
+    "mood": 89,
+    "text": {
+     "en": "Write it down: the arena is mine, and Geta knows it. 258 wins, 805 draws and 237 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 4 tournaments in a row. Bring your best. It will not be enough.",
+     "fr": "Notez-le : l'arène est à moi, et Geta le sait. 258 victoires, 805 nuls et 237 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 4 tournois d'affilée. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/28/12.json",
    "tournament": 8,
    "start": "2026-12-28T12:23:42Z",
@@ -2483,49 +2534,6 @@
      "fr": "La résistance est inutile, Geza. 278 victoires, 768 nuls et 254 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Qui veut essayer ensuite ?"
     }
    }
-  },
-  {
-   "file": "2026/12/24/03.json",
-   "tournament": 5,
-   "start": "2026-12-24T03:41:40Z",
-   "end": "2026-12-24T03:47:27Z",
-   "winner": "Geza",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Geza",
-     "won": 245,
-     "drawn": 799,
-     "lost": 256,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 241,
-     "drawn": 810,
-     "lost": 249,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 164,
-     "drawn": 493,
-     "lost": 143,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 145,
-     "drawn": 508,
-     "lost": 147,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 5: Geza is the champion after 2100 games among 4 players, beating Laea in the final.",
-    "fr": "Tournoi de la Puissance 5 : Geza est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
-   },
-   "interview": null
   }
  ]
 }
