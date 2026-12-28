@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/28/17.json",
+   "tournament": 13,
+   "start": "2026-12-28T17:23:42Z",
+   "end": "2026-12-28T17:29:03Z",
+   "winner": "Laea",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 274,
+     "drawn": 759,
+     "lost": 267,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 255,
+     "drawn": 783,
+     "lost": 262,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 148,
+     "drawn": 507,
+     "lost": 145,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 167,
+     "drawn": 463,
+     "lost": 170,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 13: Laea is the champion after 2100 games among 4 players, beating Geza in the final.",
+    "fr": "Tournoi de la Puissance 13 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geza en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 3,
+    "mood": 64,
+    "text": {
+     "en": "It is over, Geza. I have the high ground. 274 wins, 759 draws and 267 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. Bring your best. It will not be enough.",
+     "fr": "C'est terminé, Geza. J'ai l'avantage du terrain. 274 victoires, 759 nuls et 267 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Apportez votre meilleur jeu. Ça ne suffira pas."
+    }
+   }
+  },
+  {
    "file": "2026/12/28/16.json",
    "tournament": 12,
    "start": "2026-12-28T16:23:42Z",
@@ -2481,57 +2532,6 @@
     "text": {
      "en": "I would say I felt sorry for Laea, but I did not. 269 wins, 793 draws and 238 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 4 tournaments in a row. Bring your best. It will not be enough.",
      "fr": "Je dirais que Laea me fait pitié, mais non. 269 victoires, 793 nuls et 238 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 4 tournois d'affilée. Apportez votre meilleur jeu. Ça ne suffira pas."
-    }
-   }
-  },
-  {
-   "file": "2026/12/24/07.json",
-   "tournament": 9,
-   "start": "2026-12-24T07:41:40Z",
-   "end": "2026-12-24T07:47:18Z",
-   "winner": "Ibby",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Ibby",
-     "won": 264,
-     "drawn": 795,
-     "lost": 241,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 261,
-     "drawn": 789,
-     "lost": 250,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 136,
-     "drawn": 513,
-     "lost": 151,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 134,
-     "drawn": 513,
-     "lost": 153,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 9: Ibby is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 9 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Ibby",
-    "streak": 3,
-    "mood": 75,
-    "text": {
-     "en": "Write it down: the arena is mine, and Geta knows it. 264 wins, 795 draws and 241 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. Bring your best. It will not be enough.",
-     "fr": "Notez-le : l'arène est à moi, et Geta le sait. 264 victoires, 795 nuls et 241 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. Apportez votre meilleur jeu. Ça ne suffira pas."
     }
    }
   }
