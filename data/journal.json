@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/28/22.json",
+   "tournament": 18,
+   "start": "2026-12-28T22:23:41Z",
+   "end": "2026-12-28T22:29:07Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 278,
+     "drawn": 789,
+     "lost": 233,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 255,
+     "drawn": 808,
+     "lost": 237,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 136,
+     "drawn": 506,
+     "lost": 158,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 142,
+     "drawn": 475,
+     "lost": 183,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 18: Ibby is the champion after 2100 games among 4 players, beating Laea in the final.",
+    "fr": "Tournoi de la Puissance 18 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 3,
+    "mood": 76,
+    "text": {
+     "en": "I would say I felt sorry for Laea, but I did not. 278 wins, 789 draws and 233 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 3 tournaments in a row. The crowd loves me, and so do I.",
+     "fr": "Je dirais que Laea me fait pitié, mais non. 278 victoires, 789 nuls et 233 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 3 tournois d'affilée. La foule m'adore, et moi aussi."
+    }
+   }
+  },
+  {
    "file": "2026/12/28/21.json",
    "tournament": 17,
    "start": "2026-12-28T21:23:42Z",
@@ -2483,49 +2534,6 @@
      "fr": "Générique de fin. Ibby a bien couru, c'est fini. 261 victoires, 827 nuls et 212 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Apportez votre meilleur jeu. Ça ne suffira pas."
     }
    }
-  },
-  {
-   "file": "2026/12/24/12.json",
-   "tournament": 14,
-   "start": "2026-12-24T12:41:40Z",
-   "end": "2026-12-24T12:47:20Z",
-   "winner": "Geza",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Geza",
-     "won": 231,
-     "drawn": 830,
-     "lost": 239,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 232,
-     "drawn": 841,
-     "lost": 227,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 154,
-     "drawn": 495,
-     "lost": 151,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 146,
-     "drawn": 508,
-     "lost": 146,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 14: Geza is the champion after 2100 games among 4 players, beating Laea in the final.",
-    "fr": "Tournoi de la Puissance 14 : Geza est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
-   },
-   "interview": null
   }
  ]
 }
