@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/29/00.json",
+   "tournament": 20,
+   "start": "2026-12-29T00:23:42Z",
+   "end": "2026-12-29T00:29:03Z",
+   "winner": "Ibby",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Ibby",
+     "won": 273,
+     "drawn": 798,
+     "lost": 229,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 255,
+     "drawn": 791,
+     "lost": 254,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 141,
+     "drawn": 511,
+     "lost": 148,
+     "missed": 0
+    },
+    {
+     "name": "Laea",
+     "won": 123,
+     "drawn": 516,
+     "lost": 161,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 20: Ibby is the champion after 2100 games among 4 players, beating Geta in the final.",
+    "fr": "Tournoi de la Puissance 20 : Ibby est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
+   },
+   "interview": {
+    "name": "Ibby",
+    "streak": 1,
+    "mood": 54,
+    "text": {
+     "en": "I am going to be King of the Pirates, and Geta just watched me start. 273 wins, 798 draws and 229 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. The crowd loves me, and so do I.",
+     "fr": "Je serai le Roi des Pirates, et Geta vient de me voir commencer. 273 victoires, 798 nuls et 229 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. La foule m'adore, et moi aussi."
+    }
+   }
+  },
+  {
    "file": "2026/12/28/23.json",
    "tournament": 19,
    "start": "2026-12-28T23:23:42Z",
@@ -2481,57 +2532,6 @@
     "text": {
      "en": "Write it down: the arena is mine, and Geza knows it. 274 wins, 785 draws and 241 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. The crowd loves me, and so do I.",
      "fr": "Notez-le : l'arène est à moi, et Geza le sait. 274 victoires, 785 nuls et 241 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. La foule m'adore, et moi aussi."
-    }
-   }
-  },
-  {
-   "file": "2026/12/24/14.json",
-   "tournament": 16,
-   "start": "2026-12-24T14:41:40Z",
-   "end": "2026-12-24T14:47:21Z",
-   "winner": "Geta",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Geta",
-     "won": 266,
-     "drawn": 781,
-     "lost": 253,
-     "missed": 0
-    },
-    {
-     "name": "Laea",
-     "won": 252,
-     "drawn": 816,
-     "lost": 232,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 171,
-     "drawn": 456,
-     "lost": 173,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 138,
-     "drawn": 493,
-     "lost": 169,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 16: Geta is the champion after 2100 games among 4 players, beating Laea in the final.",
-    "fr": "Tournoi de la Puissance 16 : Geta est sacré champion après 2100 parties entre 4 joueurs, en battant Laea en finale."
-   },
-   "interview": {
-    "name": "Geta",
-    "streak": 1,
-    "mood": 9,
-    "text": {
-     "en": "A good day's work against Laea. 266 wins, 781 draws and 253 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. I will keep learning.",
-     "fr": "Une bonne journée de travail contre Laea. 266 victoires, 781 nuls et 253 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Je continue d'apprendre."
     }
    }
   }
