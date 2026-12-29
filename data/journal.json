@@ -2,6 +2,57 @@
  "format": 1,
  "entries": [
   {
+   "file": "2026/12/29/02.json",
+   "tournament": 2,
+   "start": "2026-12-29T02:25:04Z",
+   "end": "2026-12-29T02:31:04Z",
+   "winner": "Laea",
+   "gameCount": 2100,
+   "standings": [
+    {
+     "name": "Laea",
+     "won": 273,
+     "drawn": 822,
+     "lost": 205,
+     "missed": 0
+    },
+    {
+     "name": "Ibby",
+     "won": 253,
+     "drawn": 797,
+     "lost": 250,
+     "missed": 0
+    },
+    {
+     "name": "Geta",
+     "won": 139,
+     "drawn": 499,
+     "lost": 162,
+     "missed": 0
+    },
+    {
+     "name": "Geza",
+     "won": 116,
+     "drawn": 520,
+     "lost": 164,
+     "missed": 0
+    }
+   ],
+   "story": {
+    "en": "Tournament of Power 2: Laea is the champion after 2100 games among 4 players, beating Ibby in the final.",
+    "fr": "Tournoi de la Puissance 2 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Ibby en finale."
+   },
+   "interview": {
+    "name": "Laea",
+    "streak": 2,
+    "mood": 61,
+    "text": {
+     "en": "I would say I felt sorry for Ibby, but I did not. 273 wins, 822 draws and 205 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. That is 2 tournaments in a row. Who wants to try next?",
+     "fr": "Je dirais que Ibby me fait pitié, mais non. 273 victoires, 822 nuls et 205 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. Déjà 2 tournois d'affilée. Qui veut essayer ensuite ?"
+    }
+   }
+  },
+  {
    "file": "2026/12/29/0125.json",
    "tournament": 1,
    "start": "2026-12-29T01:25:04Z",
@@ -2466,57 +2517,6 @@
     "text": {
      "en": "I am going to be King of the Pirates, and Laea just watched me start. 285 wins, 788 draws and 227 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. The crowd loves me, and so do I.",
      "fr": "Je serai le Roi des Pirates, et Laea vient de me voir commencer. 285 victoires, 788 nuls et 227 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. La foule m'adore, et moi aussi."
-    }
-   }
-  },
-  {
-   "file": "2026/12/24/17.json",
-   "tournament": 19,
-   "start": "2026-12-24T17:41:40Z",
-   "end": "2026-12-24T17:47:27Z",
-   "winner": "Laea",
-   "gameCount": 2100,
-   "standings": [
-    {
-     "name": "Laea",
-     "won": 262,
-     "drawn": 792,
-     "lost": 246,
-     "missed": 0
-    },
-    {
-     "name": "Geta",
-     "won": 256,
-     "drawn": 806,
-     "lost": 238,
-     "missed": 0
-    },
-    {
-     "name": "Ibby",
-     "won": 155,
-     "drawn": 491,
-     "lost": 154,
-     "missed": 0
-    },
-    {
-     "name": "Geza",
-     "won": 134,
-     "drawn": 497,
-     "lost": 169,
-     "missed": 0
-    }
-   ],
-   "story": {
-    "en": "Tournament of Power 19: Laea is the champion after 2100 games among 4 players, beating Geta in the final.",
-    "fr": "Tournoi de la Puissance 19 : Laea est sacré champion après 2100 parties entre 4 joueurs, en battant Geta en finale."
-   },
-   "interview": {
-    "name": "Laea",
-    "streak": 1,
-    "mood": 21,
-    "text": {
-     "en": "My power level is over 9000, Geta. 262 wins, 792 draws and 246 losses in 1300 games. I like to open in the centre. Quickest win: 5 moves. The crowd loves me, and so do I.",
-     "fr": "Mon niveau de puissance dépasse 9000, Geta. 262 victoires, 792 nuls et 246 défaites en 1300 parties. J'aime ouvrir par le centre. Victoire la plus rapide : 5 coups. La foule m'adore, et moi aussi."
     }
    }
   }
